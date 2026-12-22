@@ -1,0 +1,8 @@
+node_modules
+dist
+.venv
+__pycache__
+.pytest_cache
+pipeline/content.sqlite
+.env*
+.DS_Store
