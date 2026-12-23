@@ -1,0 +1,404 @@
+- title: Getting to know people
+  goal: Say who you are, where you come from and what you speak.
+  grammar:
+    - heading: The verb changes with the person
+      text: Take the ending -en off the verb and add the ending for the person. Sein (to be) is irregular, so learn it by heart.
+      table:
+        - ["", kommen, heißen, sein]
+        - [ich, komme, heiße, bin]
+        - [du, kommst, heißt, bist]
+        - ["er, sie, es", kommt, heißt, ist]
+        - [wir, kommen, heißen, sind]
+        - [ihr, kommt, heißt, seid]
+        - ["sie, Sie", kommen, heißen, sind]
+      examples:
+        - "Ich heiße Lena. = My name is Lena."
+        - "Er kommt aus Polen. = He comes from Poland."
+    - heading: The verb is in second place
+      text: In a statement or a W-question, the verb is the second element. In a yes or no question, the verb comes first. Use du with friends and children, and Sie with adults you do not know.
+      examples:
+        - "Wo wohnst du? = Where do you live?"
+        - "Sprechen Sie Englisch? = Do you speak English?"
+  words:
+    nouns: [Name = name, Mann = man, Frau = woman, Kind = child, "Leute [plural only] = people", Freund = friend (male), Freundin = friend (female), Sprache = language, Land = country]
+    verbs: [sein = to be, heißen = to be called, kommen = to come, wohnen = to live (somewhere), sprechen = to speak, lernen = to learn]
+    other: ["ja = yes", "nein = no", "bitte = please, you’re welcome", danke = thank you, gut = good]
+  exercises:
+    - {gap: "Ich ___ Anna.", hint: heißen, a: heiße, why: "With ich, the verb ends in -e."}
+    - {gap: "Wir ___ aus Berlin.", hint: sein, a: sind, why: "Sein is irregular: wir sind."}
+    - {choose: "Woher ___ du?", of: [kommst, kommt, kommen], why: "With du, the verb ends in -st."}
+    - {choose: "___ ihr Deutsch?", of: [Lernt, Lernen, Lernst], why: "With ihr, the verb ends in -t."}
+    - {choose: "You are talking to a new neighbour, an adult. What do you ask?", of: ["Wie heißen Sie?", "Wie heißt du?", "Wie heißt ihr?"], why: "Sie is the polite form for adults you do not know."}
+    - {order: "Wo wohnt deine Freundin?", en: "Where does your friend live?", why: "The question word comes first and the verb second."}
+    - {order: "Ich lerne Deutsch und Englisch.", en: "I am learning German and English.", also: ["Ich lerne Englisch und Deutsch."], why: "The verb is in second place."}
+    - {gap: "Lena und Paul ___ in Hamburg.", hint: wohnen, a: wohnen, why: "Lena und Paul is the same as sie (they), so the verb ends in -en."}
+  reading:
+    title: Im Deutschkurs
+    text:
+      - "Hallo! Ich heiße Maria. Ich komme aus Spanien und wohne jetzt in Köln. Ich spreche Spanisch und Englisch. Jetzt lerne ich Deutsch."
+      - "Mein Freund heißt Tomek. Er kommt aus Polen und wohnt auch in Köln. Er spricht sehr gut Deutsch. Unsere Lehrerin heißt Frau Weber. Sie ist sehr nett."
+    help: [jetzt = now, auch = also, sehr nett = very nice]
+    questions:
+      - {q: "Where does Maria live now?", of: [In Cologne, In Spain, In Poland]}
+      - {q: "Who speaks German very well?", of: [Tomek, Maria, Nobody in the text]}
+      - {q: "Who is Frau Weber?", of: [The teacher, Tomek’s mother, Maria’s neighbour]}
+  writing:
+    task: Introduce yourself in four or five sentences. Say your name, where you come from, where you live and which languages you speak.
+    check: ["Does every sentence have the verb in second place?", "Do your verbs with ich end in -e? Remember that sein is different.", "Do names of languages start with a capital letter?"]
+    model: "Hallo! Ich heiße Ana. Ich komme aus Portugal. Ich wohne in Bremen. Ich spreche Portugiesisch und Englisch. Jetzt lerne ich Deutsch."
+
+- title: Home and family
+  goal: Talk about your family and your home.
+  grammar:
+    - heading: Every noun is der, die or das
+      text: The article often cannot be guessed, so learn it together with the noun. All nouns start with a capital letter. In the plural, the article is always die.
+      table:
+        - ["", masculine, feminine, neuter, plural]
+        - [the, der Tisch, die Tür, das Bett, die Betten]
+        - [a, ein Tisch, eine Tür, ein Bett, Betten]
+        - [not a, kein Tisch, keine Tür, kein Bett, keine Betten]
+        - [my, mein Tisch, meine Tür, mein Bett, meine Betten]
+      examples:
+        - "Das ist meine Schwester. = This is my sister."
+        - "Die Küche ist klein. = The kitchen is small."
+    - heading: Haben
+      text: "Haben (to have) loses its b with du and er: ich habe, du hast, er hat, wir haben, ihr habt, sie haben."
+      examples:
+        - "Hast du Kinder? = Do you have children?"
+        - "Wir haben zwei Zimmer. = We have two rooms."
+  words:
+    nouns: [Mutter = mother, Vater = father, Bruder = brother, Schwester = sister, Familie = family, Haus = house, "Wohnung = flat, apartment", Zimmer = room, Küche = kitchen, Bad = bathroom, Tisch = table, Stuhl = chair, Bett = bed, Tür = door, Fenster = window]
+    verbs: [haben = to have]
+    other: ["groß = big, tall", "klein = small, short", neu = new, alt = old]
+  exercises:
+    - {gap: "Meine Schwester ___ zwei Kinder.", hint: haben, a: hat, why: "Er, sie, es: hat."}
+    - {choose: "Das ist ___ Mutter.", of: [meine, mein, meinen], why: "Mutter is feminine, so mein gets an -e."}
+    - {choose: "Das ist ___ Tisch. Das ist ein Stuhl!", of: [kein, keine, nicht], why: "Kein replaces ein. Tisch is masculine, so there is no ending."}
+    - {gap: "Das Haus hat vier ___.", hint: Zimmer (plural), a: Zimmer, why: "Zimmer stays the same in the plural."}
+    - {gap: "Wir haben sechs ___.", hint: Stuhl (plural), a: Stühle, why: "Many masculine nouns add -e and an umlaut."}
+    - {choose: "Die Küche ist nicht groß. Sie ist ___.", of: [klein, alt, neu], why: "Klein is the opposite of groß."}
+    - {order: "Hast du einen Bruder?", en: "Do you have a brother?", why: "In a yes or no question, the verb comes first."}
+    - {order: "Meine Eltern haben ein Haus.", en: "My parents have a house.", why: "The verb is in second place."}
+  reading:
+    title: Meine Familie
+    text:
+      - "Ich heiße Jonas und wohne in Leipzig. Meine Familie ist groß. Ich habe zwei Schwestern und einen Bruder. Meine Schwestern heißen Mia und Laura. Mein Bruder heißt Finn. Er ist erst fünf Jahre alt."
+      - "Unsere Wohnung hat vier Zimmer, eine Küche und ein Bad. Mein Zimmer ist klein, aber das Fenster ist groß. Die Küche ist neu. Der Tisch in der Küche ist alt. Er ist von Oma."
+    help: [erst = only, unsere = our, aber = but, von Oma = from Grandma]
+    questions:
+      - {q: "How many brothers and sisters does Jonas have?", of: [Three, Two, Four]}
+      - {q: "What is big in Jonas’s room?", of: [The window, The bed, The table]}
+      - {q: "What is old?", of: [The kitchen table, The kitchen, The bathroom]}
+  writing:
+    task: Describe your family and your home in five or six sentences. Who is in your family? How many rooms are there? What is big, small, old or new?
+    check: ["Does mein have an -e before feminine and plural nouns?", "Do all nouns start with a capital letter?", "Did you write hat (not habt) for he or she?"]
+    model: "Meine Familie ist klein. Ich habe eine Schwester. Sie heißt Eva. Unsere Wohnung hat drei Zimmer. Die Küche ist groß und neu. Mein Zimmer ist klein, aber schön."
+
+- title: Food and shopping
+  goal: Order food and buy what you need.
+  grammar:
+    - heading: The accusative changes only der
+      text: The person who acts is in the nominative. The thing they buy, eat or have is in the accusative. Only masculine articles change. Feminine, neuter and plural stay the same.
+      table:
+        - ["", masculine, feminine, neuter, plural]
+        - [nominative, der, die, das, die]
+        - [accusative, den, die, das, die]
+        - [accusative (a), einen, eine, ein, no article]
+        - [accusative (not a), keinen, keine, kein, keine]
+      examples:
+        - "Ich kaufe einen Apfel. = I am buying an apple."
+        - "Wir haben keine Milch. = We have no milk."
+    - heading: Ich möchte
+      text: "Möchte is the polite way to say what you would like. It has no ending with er: ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten."
+      examples:
+        - "Ich möchte einen Kaffee, bitte. = I would like a coffee, please."
+        - "Was möchten Sie trinken? = What would you like to drink?"
+  words:
+    nouns: [Brot = bread, "Wasser [no plural] = water", "Kaffee [m, no plural] = coffee", "Tee [m, no plural] = tea", "Milch [no plural] = milk", Apfel = apple, Ei = egg, "Fleisch [no plural] = meat", Fisch = fish, "Obst [no plural] = fruit", "Gemüse [no plural] = vegetables", Supermarkt = supermarket, Restaurant = restaurant, "Rechnung = bill, invoice", "Geld [no plural] = money"]
+    verbs: [essen = to eat, trinken = to drink, kaufen = to buy, brauchen = to need]
+  exercises:
+    - {choose: "Ich kaufe ___ Fisch.", of: [den, der, das], why: "Fisch is masculine. In the accusative, der becomes den."}
+    - {choose: "Ich möchte ___ Kaffee, bitte.", of: [einen, ein, eine], why: "Kaffee is masculine, so ein becomes einen."}
+    - {gap: "Wir brauchen ___ Ei.", hint: a, a: ein, why: "Ei is neuter, and neuter does not change in the accusative."}
+    - {gap: "Er isst ___ Fleisch.", hint: no / not any, a: kein, why: "Fleisch is neuter, so kein has no ending."}
+    - {gap: "Was ___ du trinken?", hint: möchten, a: möchtest, why: "With du, möchten ends in -test."}
+    - {choose: "Die Milch ist da, aber ich sehe ___ Apfel.", of: [keinen, kein, keine], why: "Apfel is masculine and in the accusative here."}
+    - {order: "Ich möchte die Rechnung, bitte.", en: "I would like the bill, please.", why: "Möchte is in second place."}
+    - {order: "Trinkst du Tee oder Kaffee?", en: "Do you drink tea or coffee?", also: ["Trinkst du Kaffee oder Tee?"], why: "The verb comes first in a yes or no question."}
+  reading:
+    title: Im Restaurant
+    text:
+      - "Kellner: Guten Abend! Was möchten Sie trinken?"
+      - "Frau Klein: Ich nehme ein Wasser, bitte."
+      - "Herr Klein: Und ich möchte einen Tee."
+      - "Kellner: Gern. Und was möchten Sie essen?"
+      - "Frau Klein: Ich möchte den Fisch mit Gemüse."
+      - "Herr Klein: Ich esse keinen Fisch. Haben Sie eine Suppe?"
+      - "Kellner: Ja, heute haben wir eine Tomatensuppe. Das Brot ist frisch."
+      - "Herr Klein: Sehr gut, dann nehme ich die Suppe mit Brot."
+    help: ["der Kellner = waiter", "ich nehme = I’ll have (nehmen, to take)", "gern = with pleasure", "frisch = fresh"]
+    questions:
+      - {q: "What does Frau Klein drink?", of: [Water, Tea, Coffee]}
+      - {q: "Why does Herr Klein not order fish?", of: [He does not eat fish, The fish is not fresh, There is no fish today]}
+      - {q: "What does Herr Klein eat?", of: [Tomato soup with bread, Fish with vegetables, Only bread]}
+  writing:
+    task: Write a shopping note to a flatmate. Say what you need, what you still have, and what you do not have. Use at least four foods.
+    check: ["Did you write einen or keinen before masculine nouns?", "Did you use kein, not nicht, before a noun without an article?", "Is the verb in second place?"]
+    model: "Hallo Tim, wir brauchen Brot, Milch und Gemüse. Wir haben noch Tee, aber wir haben keinen Kaffee. Ich möchte auch einen Fisch. Bitte kauf kein Fleisch, ich esse kein Fleisch. Danke!"
+
+- title: My day
+  goal: Tell the time and describe your daily routine.
+  grammar:
+    - heading: Separable verbs split in two
+      text: Verbs such as aufstehen have a front part that can come off. In a normal sentence, that part goes to the very end.
+      table:
+        - [verb, sentence]
+        - [aufstehen, "Ich stehe um sieben Uhr auf."]
+        - [einkaufen, "Er kauft heute ein."]
+        - [anfangen, "Die Arbeit fängt um neun Uhr an."]
+      examples:
+        - "Wann stehst du auf? = When do you get up?"
+        - "Wir kaufen am Montag ein. = We go shopping on Monday."
+    - heading: Um, am, im
+      text: Use um with clock times, am with days and parts of the day, and im with months and seasons. Night is an exception (in der Nacht). If the time comes first, the verb still stays second, so the person moves behind it.
+      examples:
+        - "Am Abend lese ich. = In the evening I read."
+        - "Um acht Uhr frühstücken wir. = We have breakfast at eight."
+        - "Im Mai habe ich Urlaub. = I have holidays in May."
+  words:
+    nouns: ["Tag [m] = day", Woche = week, "Monat [m] = month", Jahr = year, "Uhr = clock, watch", Stunde = hour, Abend = evening, Montag = Monday, Frühstück = breakfast, "Arbeit [no plural] = work"]
+    verbs: [aufstehen = to get up, "anfangen = to start, to begin", einkaufen = to go shopping, arbeiten = to work, schlafen = to sleep]
+    other: [heute = today, morgen = tomorrow, früh = early, spät = late]
+  exercises:
+    - {gap: "Ich stehe um sechs Uhr ___.", hint: aufstehen, a: auf, why: "The front part of a separable verb goes to the end."}
+    - {gap: "Der Kurs ___ um zehn Uhr an.", hint: anfangen, a: fängt, why: "Anfangen changes a to ä with er, sie and es."}
+    - {choose: "___ Montag arbeite ich nicht.", of: [Am, Um, Im], why: "Am is used with days."}
+    - {choose: "Der Film beginnt ___ acht Uhr.", of: [um, am, im], why: "Um is used with clock times."}
+    - {choose: "Which sentence is correct?", of: ["Heute kaufe ich ein.", "Heute ich kaufe ein.", "Heute ich einkaufe."], why: "The verb stays in second place, and ein goes to the end."}
+    - {gap: "Meine Frau ___ heute lange.", hint: schlafen, a: schläft, why: "Schlafen changes a to ä with er, sie and es."}
+    - {order: "Am Abend kauft er ein.", en: "In the evening he goes shopping.", why: "Time first, verb second, person third."}
+    - {order: "Wann fängt die Arbeit an?", en: "When does work start?", why: "An goes to the end of the question."}
+  reading:
+    title: Ein Tag mit Sofia
+    text:
+      - "Sofia arbeitet in einem Krankenhaus. Sie steht sehr früh auf, um fünf Uhr. Sie trinkt einen Kaffee und isst ein Brot. Um sechs Uhr fängt die Arbeit an."
+      - "Um zwei Uhr geht sie nach Hause. Am Nachmittag schläft sie eine Stunde. Dann kauft sie ein und kocht."
+      - "Am Abend liest Sofia oder sieht einen Film. Sie geht um neun Uhr ins Bett. Am Wochenende arbeitet sie nicht. Dann steht sie spät auf."
+    help: [das Krankenhaus = hospital, nach Hause = home, der Nachmittag = afternoon, dann = then]
+    questions:
+      - {q: "What time does Sofia start work?", of: [At six, At five, At nine]}
+      - {q: "What does she do first in the afternoon?", of: [She sleeps for an hour, She goes shopping, She cooks]}
+      - {q: "What is different at the weekend?", of: [She gets up late, She works longer, She goes to bed at nine]}
+  writing:
+    task: Describe a normal weekday in six sentences. Use at least two separable verbs and three times.
+    check: ["Is the front part of each separable verb at the end?", "Did you use um for clock times and am for parts of the day?", "When a time comes first, is the verb still second?"]
+    model: "Ich stehe um halb sieben auf. Dann trinke ich einen Tee. Um acht Uhr fängt die Arbeit an. Am Nachmittag kaufe ich ein. Am Abend koche ich und sehe einen Film. Um elf Uhr gehe ich ins Bett."
+
+- title: At the station
+  goal: Travel, and say what you can, must and want to do.
+  grammar:
+    - heading: Modal verbs send the other verb to the end
+      text: Können (can), müssen (must) and wollen (want to) are in second place. The other verb goes to the end, in its basic form. Ich and er have the same form, with no ending.
+      table:
+        - ["", können, müssen, wollen]
+        - ["ich, er, sie, es", kann, muss, will]
+        - [du, kannst, musst, willst]
+        - ["wir, sie, Sie", können, müssen, wollen]
+        - [ihr, könnt, müsst, wollt]
+      examples:
+        - "Ich muss eine Fahrkarte kaufen. = I have to buy a ticket."
+        - "Können Sie mir helfen? = Can you help me?"
+    - heading: Müssen with nicht
+      text: Nicht müssen means that something is not necessary. It does not mean must not.
+      examples:
+        - "Du musst nicht warten. = You don’t have to wait."
+  words:
+    nouns: [Bahnhof = train station, Zug = train, "Bus [m] = bus", Auto = car, Fahrrad = bicycle, Flughafen = airport, Fahrkarte = ticket (for travel), Schlüssel = key, "Koffer = suitcase", Reise = trip]
+    verbs: ["fahren = to drive, to travel", "gehen = to go, to walk", sehen = to see, hören = to hear, warten = to wait, suchen = to look for]
+    other: [schnell = fast, langsam = slow, hier = here]
+  exercises:
+    - {gap: "Ich ___ heute nach Bonn fahren.", hint: müssen, a: muss, why: "Ich muss has no ending."}
+    - {gap: "___ du Fahrrad fahren?", hint: können, a: Kannst, why: "Du kannst. The verb comes first in this question."}
+    - {choose: "Er ___ den Zug sehen.", of: [kann, kannt, könnt], why: "Er has no ending with modal verbs: er kann."}
+    - {choose: "Which sentence is correct?", of: ["Wir wollen ein Auto kaufen.", "Wir wollen kaufen ein Auto.", "Wir ein Auto wollen kaufen."], why: "The second verb goes to the end."}
+    - {choose: "What does this mean? Du musst nicht kommen.", of: [You don’t have to come., You must not come., You cannot come.], why: "Nicht müssen means that it is not necessary."}
+    - {gap: "Ihr ___ hier warten.", hint: können, a: könnt, why: "With ihr, the ending is -t: ihr könnt."}
+    - {order: "Ich will meinen Koffer suchen.", en: "I want to look for my suitcase.", why: "Suchen goes to the end."}
+    - {order: "Wo kann ich eine Fahrkarte kaufen?", en: "Where can I buy a ticket?", why: "Kann is second and kaufen is last."}
+  reading:
+    title: Am Schalter
+    text:
+      - "Kunde: Guten Morgen. Ich möchte nach München fahren. Wann fährt der nächste Zug?"
+      - "Frau: Um neun Uhr zwanzig. Sie müssen aber in Augsburg umsteigen."
+      - "Kunde: Kann ich auch direkt fahren?"
+      - "Frau: Ja, um zehn Uhr fährt ein Zug direkt nach München. Der ist aber teurer."
+      - "Kunde: Das ist kein Problem. Ich habe zwei Koffer und will nicht umsteigen."
+      - "Frau: Gut. Die Fahrkarte kostet 49 Euro. Der Zug fährt von Gleis sieben."
+    help: [der Schalter = ticket desk, der nächste Zug = the next train, umsteigen = to change trains, teurer = more expensive, das Gleis = platform]
+    questions:
+      - {q: "Which train does the man choose?", of: [The one at ten, The one at nine twenty, Neither]}
+      - {q: "Why does he choose it?", of: [He has two suitcases and does not want to change, It is cheaper, He wants to visit Augsburg]}
+      - {q: "Where does the train leave from?", of: [Platform seven, Platform nine, Platform ten]}
+  writing:
+    task: Write a message to a friend about a short trip. Say where you want to go, how you travel, what you have to buy or pack, and ask if your friend can come.
+    check: ["Is the second verb at the end after können, müssen and wollen?", "Did you write ich kann and ich muss without an ending?", "Did you use nach before the city?"]
+    model: "Hallo Nina, ich will am Samstag nach Dresden fahren. Ich fahre mit dem Zug. Ich muss noch eine Fahrkarte kaufen. Kannst du auch kommen? Wir können am Abend im Restaurant essen."
+
+- title: Around town
+  goal: Ask for the way and say where you are.
+  grammar:
+    - heading: The dative after certain prepositions
+      text: "After aus, bei, mit, nach, seit, von and zu, the article is always in the dative. In the plural, the noun also gets an -n where possible: mit den Kindern."
+      table:
+        - ["", masculine, feminine, neuter, plural]
+        - [nominative, der, die, das, die]
+        - [dative, dem, der, dem, den]
+        - [dative (a), einem, einer, einem, no article]
+      examples:
+        - "Ich fahre mit dem Bus. = I go by bus."
+        - "Sie kommt aus der Apotheke. = She is coming out of the pharmacy."
+    - heading: Short forms, and in with a place
+      text: "Some words join together: zu dem = zum, zu der = zur, bei dem = beim, von dem = vom, in dem = im. When in or an answers the question wo (where), it also takes the dative."
+      examples:
+        - "Wie komme ich zum Bahnhof? = How do I get to the station?"
+        - "Ich bin im Park. = I am in the park."
+        - "Wir wohnen in der Stadt. = We live in the city."
+  words:
+    nouns: ["Stadt = city, town", "Straße = street, road", Arzt = doctor (male), Apotheke = pharmacy, Krankenhaus = hospital, Park = park, Kirche = church, Weg = way, Platz = square, Brücke = bridge]
+    verbs: [fragen = to ask, finden = to find, nehmen = to take]
+    other: [links = left, rechts = right, geradeaus = straight ahead, weit = far, nah = near]
+  exercises:
+    - {gap: "Ich fahre mit ___ Zug.", hint: the, a: dem, why: "Zug is masculine. After mit, der becomes dem."}
+    - {gap: "Sie wohnt bei ___ Mutter.", hint: her, a: ihrer, why: "Mutter is feminine. After bei, the ending is -er."}
+    - {choose: "Wie komme ich ___ Apotheke?", of: [zur, zum, zu], why: "Apotheke is feminine: zu der becomes zur."}
+    - {choose: "Er ist ___ Arzt.", of: [beim, bei der, bei], why: "Arzt is masculine: bei dem becomes beim."}
+    - {gap: "Die Kinder spielen ___ Park.", hint: in + dem, a: im, why: "In dem is shortened to im."}
+    - {choose: "Wir spielen mit ___ Kindern.", of: [den, die, dem], why: "Kindern is a dative plural, so the article is den."}
+    - {order: "Wie komme ich zum Krankenhaus?", en: "How do I get to the hospital?", why: "Question word, verb, person, then the place."}
+    - {order: "Die Kirche ist in der Stadt.", en: "The church is in the city.", why: "In answers wo here, so die Stadt becomes der Stadt."}
+  reading:
+    title: Entschuldigung, wo ist …?
+    text:
+      - "Touristin: Entschuldigung, wie komme ich zum Museum?"
+      - "Mann: Zu Fuß oder mit dem Bus?"
+      - "Touristin: Ist es weit?"
+      - "Mann: Nein, nur zehn Minuten zu Fuß. Gehen Sie hier geradeaus bis zur Kirche. Dann gehen Sie links über die Brücke. Das Museum ist rechts, neben dem Park."
+      - "Touristin: Also geradeaus, an der Kirche links und dann rechts?"
+      - "Mann: Genau. Aber heute ist Montag. Am Montag ist das Museum geschlossen."
+    help: [zu Fuß = on foot, bis zur = as far as the, neben = next to, genau = exactly, geschlossen = closed]
+    questions:
+      - {q: "How far is the museum?", of: [Ten minutes on foot, Ten minutes by bus, Very far]}
+      - {q: "Where does she turn left?", of: [At the church, At the park, At the museum]}
+      - {q: "What is the problem?", of: [The museum is closed today, The bridge is closed, There is no bus]}
+  writing:
+    task: A friend is visiting you. Write directions from the station or bus stop to your home. Use at least four sentences.
+    check: ["Did you use the dative after mit, zu, von and bei?", "Did you use zum for masculine and neuter, and zur for feminine nouns?", "Is the verb first in instructions such as Geh geradeaus?"]
+    model: "Hallo Ben, du kommst am Bahnhof an. Geh geradeaus bis zur Kirche. Dann geh rechts über die Brücke. Meine Wohnung ist neben der Apotheke. Du kannst auch mit dem Bus fahren. Bis morgen!"
+
+- title: Work and school
+  goal: Talk about work, give instructions and say what belongs to whom.
+  grammar:
+    - heading: Instructions
+      text: "For du, take the du form, drop -st and drop du. For ihr, use the ihr form without ihr. For Sie, put the verb first and keep Sie."
+      table:
+        - [verb, du, ihr, Sie]
+        - [kommen, "Komm!", "Kommt!", "Kommen Sie!"]
+        - [lesen, "Lies!", "Lest!", "Lesen Sie!"]
+        - [warten, "Warte!", "Wartet!", "Warten Sie!"]
+        - [sein, "Sei leise!", "Seid leise!", "Seien Sie leise!"]
+      examples:
+        - "Öffnen Sie bitte das Fenster. = Please open the window."
+        - "Schreib mir eine E-Mail! = Write me an email!"
+    - heading: Whose is it?
+      text: Possessive words take the same endings as ein and kein. Sein goes with a man, a boy or a neuter noun. Ihr goes with a woman or several people. Ihr with a capital letter is the polite your.
+      table:
+        - [person, whose]
+        - [ich, mein]
+        - [du, dein]
+        - ["er, es", sein]
+        - [sie (she), ihr]
+        - [wir, unser]
+        - [ihr, euer]
+        - ["sie (they), Sie", "ihr, Ihr"]
+      examples:
+        - "Paul sucht sein Handy. = Paul is looking for his phone."
+        - "Anna sucht ihren Schlüssel. = Anna is looking for her key."
+  words:
+    nouns: [Büro = office, Schule = school, Lehrer = teacher (male), Buch = book, Handy = mobile phone, Frage = question, Antwort = answer, Computer = computer, Chef = boss (male), Pause = break, Kurs = course]
+    verbs: ["machen = to do, to make", lesen = to read, schreiben = to write, verstehen = to understand, öffnen = to open, helfen = to help]
+    other: [schlecht = bad, wichtig = important]
+  exercises:
+    - {gap: "___ bitte langsam, Paul!", hint: sprechen (du), a: Sprich, why: "Du sprichst, without -st and without du: sprich."}
+    - {gap: "___ Sie bitte hier.", hint: warten, a: Warten, why: "With Sie, the verb comes first in its basic form."}
+    - {choose: "Frau Koch sucht ___ Handy.", of: [ihr, sein, dein], why: "Frau Koch is a woman, so it is ihr."}
+    - {choose: "Herr Koch fragt ___ Chef.", of: [seinen, sein, ihren], why: "Herr Koch is a man (sein), and Chef is masculine accusative (-en)."}
+    - {gap: "Kinder, ___ leise!", hint: sein, a: seid, why: "You are talking to several children: seid."}
+    - {choose: "Wir lieben ___ Schule.", of: [unsere, unser, unseren], why: "Schule is feminine, so the ending is -e."}
+    - {order: "Lies bitte das Buch!", en: "Read the book, please!", also: ["Lies das Buch bitte!"], why: "An instruction starts with the verb."}
+    - {order: "Verstehen Sie meine Frage?", en: "Do you understand my question?", why: "The verb comes first in a yes or no question."}
+  reading:
+    title: Eine E-Mail von der Chefin
+    text:
+      - "Liebe Kolleginnen und Kollegen,"
+      - "am Donnerstag kommt unser neuer Kollege, Herr Yilmaz. Er arbeitet im Büro von Frau Lang. Sein Computer ist noch nicht da. Bitte helfen Sie ihm am ersten Tag."
+      - "Um zehn Uhr machen wir eine Pause und trinken zusammen Kaffee. Bringen Sie bitte gute Laune mit!"
+      - "Haben Sie Fragen? Schreiben Sie mir eine E-Mail. Ich bin am Mittwoch nicht im Büro."
+      - "Viele Grüße, Ihre Petra Hahn"
+    help: [die Kollegin = colleague (female), noch nicht = not yet, ihm = him, zusammen = together, gute Laune = good mood]
+    questions:
+      - {q: "Who starts on Thursday?", of: [Herr Yilmaz, Frau Lang, Petra Hahn]}
+      - {q: "What is missing?", of: [The new colleague’s computer, The coffee, The new colleague’s office]}
+      - {q: "When is Petra Hahn away?", of: [On Wednesday, On Thursday, On Friday]}
+  writing:
+    task: You are away tomorrow. Write a short, polite note to a colleague with three things to do. Use the Sie form.
+    check: ["Does each instruction start with the verb followed by Sie?", "Are Sie and Ihr written with a capital letter?", "Did you use bitte at least once?"]
+    model: "Liebe Frau Lang, ich bin morgen nicht im Büro. Bitte schreiben Sie Herrn Koch eine E-Mail. Öffnen Sie bitte auch die Briefe. Mein Schlüssel ist auf dem Tisch. Vielen Dank! Viele Grüße, Jan Berg"
+
+- title: The weekend
+  goal: Say what you did.
+  grammar:
+    - heading: The perfect tense
+      text: In conversation, Germans mostly use the perfect to talk about the past. Put haben in second place and the participle at the end. Regular verbs take ge- and -t. Irregular ones often take ge- and -en, and many change their vowel.
+      table:
+        - [verb, participle, sentence]
+        - [spielen, gespielt, "Wir haben Fußball gespielt."]
+        - [arbeiten, gearbeitet, "Er hat gestern gearbeitet."]
+        - [trinken, getrunken, "Ich habe Tee getrunken."]
+        - [einkaufen, eingekauft, "Sie hat eingekauft."]
+        - [besuchen, besucht, "Ich habe Oma besucht."]
+      examples:
+        - "Was hast du gemacht? = What did you do?"
+        - "Ich habe einen Film gesehen. = I saw a film."
+    - heading: Some verbs use sein
+      text: "Verbs of movement from one place to another use sein instead of haben. Bleiben (to stay) does too. Verbs that start with be-, ver- or er- have no ge-."
+      examples:
+        - "Ich bin ins Kino gegangen. = I went to the cinema."
+        - "Wir sind nach Köln gefahren. = We went to Cologne."
+  words:
+    nouns: [Wochenende = weekend, Kino = cinema, "Film = film, movie", Party = party, "Wetter [n, no plural] = weather", "Foto [n] = photo", "Musik [no plural] = music", "See [m] = lake"]
+    verbs: [spielen = to play, tanzen = to dance, besuchen = to visit, kochen = to cook, treffen = to meet]
+    other: [gestern = yesterday, nicht = not, schön = beautiful, müde = tired]
+  exercises:
+    - {gap: "Wir haben Musik ___.", hint: hören, a: gehört, why: "Hören is regular: ge- and -t."}
+    - {gap: "Ich habe einen Kaffee ___.", hint: trinken, a: getrunken, why: "Trinken is irregular: getrunken."}
+    - {choose: "Lena ___ nach Rom gefahren.", of: [ist, hat, kann], why: "Fahren is a movement to another place, so it uses sein."}
+    - {choose: "Wir ___ gestern lange getanzt.", of: [haben, sind, waren], why: "Tanzen here is an activity, not a trip to another place."}
+    - {gap: "Ich habe meine Tante ___.", hint: besuchen, a: besucht, why: "Verbs with be- have no ge-."}
+    - {choose: "Er hat im Supermarkt ___.", of: [eingekauft, geeinkauft, einkauft], why: "In separable verbs, ge- goes in the middle."}
+    - {order: "Gestern bin ich ins Kino gegangen.", en: "Yesterday I went to the cinema.", why: "Time first, then the verb, and the participle at the end."}
+    - {order: "Was hast du am Wochenende gemacht?", en: "What did you do at the weekend?", why: "The participle goes to the end."}
+  reading:
+    title: Mein Wochenende
+    text:
+      - "Am Samstag habe ich lange geschlafen. Dann habe ich mit meiner Schwester gefrühstückt. Das Wetter war schön, und wir sind mit dem Fahrrad zum See gefahren."
+      - "Dort haben wir Freunde getroffen. Wir haben Fotos gemacht und Musik gehört. Am Abend haben wir zusammen gekocht."
+      - "Am Sonntag hat es geregnet. Ich bin zu Hause geblieben und habe ein Buch gelesen. Am Abend war ich müde und bin früh ins Bett gegangen."
+    help: ["war = was", dort = there, es hat geregnet = it rained, zu Hause = at home]
+    questions:
+      - {q: "How did they get to the lake?", of: [By bicycle, By car, On foot]}
+      - {q: "What did they do on Saturday evening?", of: [They cooked together, They read, They went to the cinema]}
+      - {q: "Why did the person stay at home on Sunday?", of: [It rained, Friends came to visit, There was work to do]}
+  writing:
+    task: Write six sentences about your last weekend. Use at least one verb with sein.
+    check: ["Is each participle at the end?", "Did you use sein with gehen, fahren and bleiben?", "Did you leave out ge- in verbs such as besucht?"]
+    model: "Am Samstag habe ich eingekauft. Dann habe ich gekocht. Am Abend bin ich ins Kino gegangen. Der Film war gut. Am Sonntag habe ich meine Eltern besucht. Wir haben Kaffee getrunken und Fotos gemacht."

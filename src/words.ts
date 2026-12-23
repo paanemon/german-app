@@ -5,9 +5,15 @@ import type { Word } from './content'
 export const FILTERS = ['All', 'der', 'die', 'das', 'Verbs', 'Other'] as const
 export type Filter = (typeof FILTERS)[number]
 
-export function pluralText(word: Word): string | null {
+/** The line under a word: its plural, or the past forms of a verb. */
+export function wordDetail(word: Word): string | null {
   if (word.pluralOnly) return 'Always plural'
-  return word.plural ? `Plural: die ${word.plural}` : null
+  if (word.plural) return `Plural: die ${word.plural}`
+  return word.forms ? `Past: ${word.forms}` : null
+}
+
+export function withArticle(word: Word): string {
+  return word.article ? `${word.article} ${word.lemma}` : word.lemma
 }
 
 /** A fixed shuffle: every device gets the same order, and topics are mixed. */
@@ -42,16 +48,11 @@ export function findWords(words: Word[], search: string, filter: Filter): Word[]
       word.article === filter ||
       (filter === 'Verbs' && word.pos === 'verb') ||
       (filter === 'Other' && word.pos === 'other')
-    const german = [word.article, word.lemma].filter(Boolean).join(' ')
     return (
       inFilter &&
-      [german, word.plural ?? '', word.meaning].some((text) => simplify(text).includes(wanted))
+      [withArticle(word), word.plural ?? '', word.forms ?? '', word.meaning].some((text) =>
+        simplify(text).includes(wanted),
+      )
     )
   })
-}
-
-export function groupByTopic(words: Word[]): [string, Word[]][] {
-  const groups = new Map<string, Word[]>()
-  for (const word of words) groups.set(word.topic, [...(groups.get(word.topic) ?? []), word])
-  return [...groups]
 }

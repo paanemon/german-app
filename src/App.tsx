@@ -1,55 +1,64 @@
-import { useEffect, useState } from 'react'
-import { loadPack, type LessonPack } from './content'
+import { useEffect, useRef, useState } from 'react'
+import { loadPacks, type LessonPack } from './content'
+import { parseRoute, TABS } from './route'
+import { Learn } from './screens/Learn'
+import { ModuleScreen } from './screens/ModuleScreen'
 import { Settings } from './screens/Settings'
 import { Today } from './screens/Today'
 import { Words } from './screens/Words'
 
-const SCREENS = { today: 'Today', words: 'Words', settings: 'Settings' } as const
-type Screen = keyof typeof SCREENS
-
-function screenFromAddress(): Screen {
-  const name = window.location.hash.slice(1)
-  return name in SCREENS ? (name as Screen) : 'today'
-}
-
 export function App() {
-  const [screen, setScreen] = useState(screenFromAddress)
-  const [pack, setPack] = useState<LessonPack | null>(null)
+  const [route, setRoute] = useState(() => parseRoute(window.location.hash))
+  const [packs, setPacks] = useState<LessonPack[] | null>(null)
   const [error, setError] = useState<string | null>(null)
+  const main = useRef<HTMLElement>(null)
 
-  // The screen name lives in the address (#words), so the back button works.
   useEffect(() => {
     const update = () => {
-      setScreen(screenFromAddress())
+      setRoute(parseRoute(window.location.hash))
       window.scrollTo(0, 0)
+      main.current?.focus({ preventScroll: true })
     }
     window.addEventListener('hashchange', update)
     return () => window.removeEventListener('hashchange', update)
   }, [])
 
   useEffect(() => {
-    loadPack('A1').then(setPack, (reason: Error) => setError(reason.message))
+    loadPacks().then(setPacks, (reason: Error) => setError(reason.message))
   }, [])
+
+  const modules = packs?.flatMap((pack) => pack.modules) ?? []
+  const module = modules.find((item) => item.id === route.moduleId)
 
   return (
     <>
-      <main>
+      <main ref={main} tabIndex={-1}>
         {error && (
           <div role="alert">
             <h1>Lessons did not load</h1>
             <p>{error} Check your connection, then reload the page.</p>
-            <button className="button" onClick={() => window.location.reload()}>
+            <button className="primary" onClick={() => window.location.reload()}>
               Reload
             </button>
           </div>
         )}
-        {pack && screen === 'today' && <Today words={pack.words} />}
-        {pack && screen === 'words' && <Words pack={pack} />}
-        {pack && screen === 'settings' && <Settings pack={pack} />}
+        {!packs && !error && <p role="status">Loading the lessons</p>}
+        {packs && route.tab === 'today' && <Today modules={modules} />}
+        {packs && route.tab === 'learn' && !module && <Learn modules={modules} />}
+        {module && (
+          <ModuleScreen
+            key={window.location.hash}
+            module={module}
+            part={route.part}
+            modules={modules}
+          />
+        )}
+        {packs && route.tab === 'words' && <Words modules={modules} />}
+        {packs && route.tab === 'settings' && <Settings packs={packs} />}
       </main>
       <nav aria-label="Main">
-        {Object.entries(SCREENS).map(([name, label]) => (
-          <a key={name} href={`#${name}`} aria-current={screen === name ? 'page' : undefined}>
+        {Object.entries(TABS).map(([name, label]) => (
+          <a key={name} href={`#${name}`} aria-current={route.tab === name ? 'page' : undefined}>
             {label}
           </a>
         ))}

@@ -1,6 +1,6 @@
 {
  "level": "A1",
- "version": "cfee44d8",
+ "version": "06e051d4",
  "sources": [
   {
    "id": "german-nouns",
@@ -10,1106 +10,3412 @@
    "usedFor": "Articles and plural forms"
   }
  ],
- "words": [
-  {
-   "id": "noun-mann",
-   "lemma": "Mann",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Männer",
-   "pluralOnly": false,
-   "meaning": "man",
-   "topic": "People",
-   "level": "A1"
-  },
-  {
-   "id": "noun-frau",
-   "lemma": "Frau",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Frauen",
-   "pluralOnly": false,
-   "meaning": "woman",
-   "topic": "People",
-   "level": "A1"
-  },
-  {
-   "id": "noun-kind",
-   "lemma": "Kind",
-   "pos": "noun",
-   "article": "das",
-   "plural": "Kinder",
-   "pluralOnly": false,
-   "meaning": "child",
-   "topic": "People",
-   "level": "A1"
-  },
-  {
-   "id": "noun-mutter",
-   "lemma": "Mutter",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Mütter",
-   "pluralOnly": false,
-   "meaning": "mother",
-   "topic": "People",
-   "level": "A1"
-  },
-  {
-   "id": "noun-vater",
-   "lemma": "Vater",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Väter",
-   "pluralOnly": false,
-   "meaning": "father",
-   "topic": "People",
-   "level": "A1"
-  },
-  {
-   "id": "noun-bruder",
-   "lemma": "Bruder",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Brüder",
-   "pluralOnly": false,
-   "meaning": "brother",
-   "topic": "People",
-   "level": "A1"
-  },
-  {
-   "id": "noun-schwester",
-   "lemma": "Schwester",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Schwestern",
-   "pluralOnly": false,
-   "meaning": "sister",
-   "topic": "People",
-   "level": "A1"
-  },
-  {
-   "id": "noun-freund",
-   "lemma": "Freund",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Freunde",
-   "pluralOnly": false,
-   "meaning": "friend (male)",
-   "topic": "People",
-   "level": "A1"
-  },
-  {
-   "id": "noun-freundin",
-   "lemma": "Freundin",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Freundinnen",
-   "pluralOnly": false,
-   "meaning": "friend (female)",
-   "topic": "People",
-   "level": "A1"
-  },
-  {
-   "id": "noun-familie",
-   "lemma": "Familie",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Familien",
-   "pluralOnly": false,
-   "meaning": "family",
-   "topic": "People",
-   "level": "A1"
-  },
-  {
-   "id": "noun-name",
-   "lemma": "Name",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Namen",
-   "pluralOnly": false,
-   "meaning": "name",
-   "topic": "People",
-   "level": "A1"
-  },
-  {
-   "id": "noun-leute",
-   "lemma": "Leute",
-   "pos": "noun",
-   "article": "die",
-   "plural": null,
-   "pluralOnly": true,
-   "meaning": "people",
-   "topic": "People",
-   "level": "A1"
-  },
-  {
-   "id": "noun-haus",
-   "lemma": "Haus",
-   "pos": "noun",
-   "article": "das",
-   "plural": "Häuser",
-   "pluralOnly": false,
-   "meaning": "house",
-   "topic": "Home",
-   "level": "A1"
-  },
-  {
-   "id": "noun-wohnung",
-   "lemma": "Wohnung",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Wohnungen",
-   "pluralOnly": false,
-   "meaning": "flat, apartment",
-   "topic": "Home",
-   "level": "A1"
-  },
-  {
-   "id": "noun-zimmer",
-   "lemma": "Zimmer",
-   "pos": "noun",
-   "article": "das",
-   "plural": "Zimmer",
-   "pluralOnly": false,
-   "meaning": "room",
-   "topic": "Home",
-   "level": "A1"
-  },
-  {
-   "id": "noun-küche",
-   "lemma": "Küche",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Küchen",
-   "pluralOnly": false,
-   "meaning": "kitchen",
-   "topic": "Home",
-   "level": "A1"
-  },
-  {
-   "id": "noun-bad",
-   "lemma": "Bad",
-   "pos": "noun",
-   "article": "das",
-   "plural": "Bäder",
-   "pluralOnly": false,
-   "meaning": "bathroom",
-   "topic": "Home",
-   "level": "A1"
-  },
-  {
-   "id": "noun-tisch",
-   "lemma": "Tisch",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Tische",
-   "pluralOnly": false,
-   "meaning": "table",
-   "topic": "Home",
-   "level": "A1"
-  },
-  {
-   "id": "noun-stuhl",
-   "lemma": "Stuhl",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Stühle",
-   "pluralOnly": false,
-   "meaning": "chair",
-   "topic": "Home",
-   "level": "A1"
-  },
-  {
-   "id": "noun-bett",
-   "lemma": "Bett",
-   "pos": "noun",
-   "article": "das",
-   "plural": "Betten",
-   "pluralOnly": false,
-   "meaning": "bed",
-   "topic": "Home",
-   "level": "A1"
-  },
-  {
-   "id": "noun-tür",
-   "lemma": "Tür",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Türen",
-   "pluralOnly": false,
-   "meaning": "door",
-   "topic": "Home",
-   "level": "A1"
-  },
-  {
-   "id": "noun-fenster",
-   "lemma": "Fenster",
-   "pos": "noun",
-   "article": "das",
-   "plural": "Fenster",
-   "pluralOnly": false,
-   "meaning": "window",
-   "topic": "Home",
-   "level": "A1"
-  },
-  {
-   "id": "noun-schlüssel",
-   "lemma": "Schlüssel",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Schlüssel",
-   "pluralOnly": false,
-   "meaning": "key",
-   "topic": "Home",
-   "level": "A1"
-  },
-  {
-   "id": "noun-brot",
-   "lemma": "Brot",
-   "pos": "noun",
-   "article": "das",
-   "plural": "Brote",
-   "pluralOnly": false,
-   "meaning": "bread",
-   "topic": "Food and drink",
-   "level": "A1"
-  },
-  {
-   "id": "noun-wasser",
-   "lemma": "Wasser",
-   "pos": "noun",
-   "article": "das",
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "water",
-   "topic": "Food and drink",
-   "level": "A1"
-  },
-  {
-   "id": "noun-kaffee",
-   "lemma": "Kaffee",
-   "pos": "noun",
-   "article": "der",
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "coffee",
-   "topic": "Food and drink",
-   "level": "A1"
-  },
-  {
-   "id": "noun-tee",
-   "lemma": "Tee",
-   "pos": "noun",
-   "article": "der",
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "tea",
-   "topic": "Food and drink",
-   "level": "A1"
-  },
-  {
-   "id": "noun-milch",
-   "lemma": "Milch",
-   "pos": "noun",
-   "article": "die",
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "milk",
-   "topic": "Food and drink",
-   "level": "A1"
-  },
-  {
-   "id": "noun-apfel",
-   "lemma": "Apfel",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Äpfel",
-   "pluralOnly": false,
-   "meaning": "apple",
-   "topic": "Food and drink",
-   "level": "A1"
-  },
-  {
-   "id": "noun-ei",
-   "lemma": "Ei",
-   "pos": "noun",
-   "article": "das",
-   "plural": "Eier",
-   "pluralOnly": false,
-   "meaning": "egg",
-   "topic": "Food and drink",
-   "level": "A1"
-  },
-  {
-   "id": "noun-fleisch",
-   "lemma": "Fleisch",
-   "pos": "noun",
-   "article": "das",
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "meat",
-   "topic": "Food and drink",
-   "level": "A1"
-  },
-  {
-   "id": "noun-fisch",
-   "lemma": "Fisch",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Fische",
-   "pluralOnly": false,
-   "meaning": "fish",
-   "topic": "Food and drink",
-   "level": "A1"
-  },
-  {
-   "id": "noun-obst",
-   "lemma": "Obst",
-   "pos": "noun",
-   "article": "das",
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "fruit",
-   "topic": "Food and drink",
-   "level": "A1"
-  },
-  {
-   "id": "noun-gemüse",
-   "lemma": "Gemüse",
-   "pos": "noun",
-   "article": "das",
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "vegetables",
-   "topic": "Food and drink",
-   "level": "A1"
-  },
-  {
-   "id": "noun-bahnhof",
-   "lemma": "Bahnhof",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Bahnhöfe",
-   "pluralOnly": false,
-   "meaning": "train station",
-   "topic": "Travel",
-   "level": "A1"
-  },
-  {
-   "id": "noun-zug",
-   "lemma": "Zug",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Züge",
-   "pluralOnly": false,
-   "meaning": "train",
-   "topic": "Travel",
-   "level": "A1"
-  },
-  {
-   "id": "noun-bus",
-   "lemma": "Bus",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Busse",
-   "pluralOnly": false,
-   "meaning": "bus",
-   "topic": "Travel",
-   "level": "A1"
-  },
-  {
-   "id": "noun-auto",
-   "lemma": "Auto",
-   "pos": "noun",
-   "article": "das",
-   "plural": "Autos",
-   "pluralOnly": false,
-   "meaning": "car",
-   "topic": "Travel",
-   "level": "A1"
-  },
-  {
-   "id": "noun-fahrrad",
-   "lemma": "Fahrrad",
-   "pos": "noun",
-   "article": "das",
-   "plural": "Fahrräder",
-   "pluralOnly": false,
-   "meaning": "bicycle",
-   "topic": "Travel",
-   "level": "A1"
-  },
-  {
-   "id": "noun-straße",
-   "lemma": "Straße",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Straßen",
-   "pluralOnly": false,
-   "meaning": "street, road",
-   "topic": "Travel",
-   "level": "A1"
-  },
-  {
-   "id": "noun-flughafen",
-   "lemma": "Flughafen",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Flughäfen",
-   "pluralOnly": false,
-   "meaning": "airport",
-   "topic": "Travel",
-   "level": "A1"
-  },
-  {
-   "id": "noun-fahrkarte",
-   "lemma": "Fahrkarte",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Fahrkarten",
-   "pluralOnly": false,
-   "meaning": "ticket (for travel)",
-   "topic": "Travel",
-   "level": "A1"
-  },
-  {
-   "id": "noun-tag",
-   "lemma": "Tag",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Tage",
-   "pluralOnly": false,
-   "meaning": "day",
-   "topic": "Time",
-   "level": "A1"
-  },
-  {
-   "id": "noun-woche",
-   "lemma": "Woche",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Wochen",
-   "pluralOnly": false,
-   "meaning": "week",
-   "topic": "Time",
-   "level": "A1"
-  },
-  {
-   "id": "noun-monat",
-   "lemma": "Monat",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Monate",
-   "pluralOnly": false,
-   "meaning": "month",
-   "topic": "Time",
-   "level": "A1"
-  },
-  {
-   "id": "noun-jahr",
-   "lemma": "Jahr",
-   "pos": "noun",
-   "article": "das",
-   "plural": "Jahre",
-   "pluralOnly": false,
-   "meaning": "year",
-   "topic": "Time",
-   "level": "A1"
-  },
-  {
-   "id": "noun-uhr",
-   "lemma": "Uhr",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Uhren",
-   "pluralOnly": false,
-   "meaning": "clock, watch",
-   "topic": "Time",
-   "level": "A1"
-  },
-  {
-   "id": "noun-stunde",
-   "lemma": "Stunde",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Stunden",
-   "pluralOnly": false,
-   "meaning": "hour",
-   "topic": "Time",
-   "level": "A1"
-  },
-  {
-   "id": "noun-arbeit",
-   "lemma": "Arbeit",
-   "pos": "noun",
-   "article": "die",
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "work",
-   "topic": "Work and school",
-   "level": "A1"
-  },
-  {
-   "id": "noun-büro",
-   "lemma": "Büro",
-   "pos": "noun",
-   "article": "das",
-   "plural": "Büros",
-   "pluralOnly": false,
-   "meaning": "office",
-   "topic": "Work and school",
-   "level": "A1"
-  },
-  {
-   "id": "noun-schule",
-   "lemma": "Schule",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Schulen",
-   "pluralOnly": false,
-   "meaning": "school",
-   "topic": "Work and school",
-   "level": "A1"
-  },
-  {
-   "id": "noun-lehrer",
-   "lemma": "Lehrer",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Lehrer",
-   "pluralOnly": false,
-   "meaning": "teacher (male)",
-   "topic": "Work and school",
-   "level": "A1"
-  },
-  {
-   "id": "noun-buch",
-   "lemma": "Buch",
-   "pos": "noun",
-   "article": "das",
-   "plural": "Bücher",
-   "pluralOnly": false,
-   "meaning": "book",
-   "topic": "Work and school",
-   "level": "A1"
-  },
-  {
-   "id": "noun-handy",
-   "lemma": "Handy",
-   "pos": "noun",
-   "article": "das",
-   "plural": "Handys",
-   "pluralOnly": false,
-   "meaning": "mobile phone",
-   "topic": "Work and school",
-   "level": "A1"
-  },
-  {
-   "id": "noun-sprache",
-   "lemma": "Sprache",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Sprachen",
-   "pluralOnly": false,
-   "meaning": "language",
-   "topic": "Work and school",
-   "level": "A1"
-  },
-  {
-   "id": "noun-frage",
-   "lemma": "Frage",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Fragen",
-   "pluralOnly": false,
-   "meaning": "question",
-   "topic": "Work and school",
-   "level": "A1"
-  },
-  {
-   "id": "noun-antwort",
-   "lemma": "Antwort",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Antworten",
-   "pluralOnly": false,
-   "meaning": "answer",
-   "topic": "Work and school",
-   "level": "A1"
-  },
-  {
-   "id": "noun-geld",
-   "lemma": "Geld",
-   "pos": "noun",
-   "article": "das",
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "money",
-   "topic": "In town",
-   "level": "A1"
-  },
-  {
-   "id": "noun-arzt",
-   "lemma": "Arzt",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Ärzte",
-   "pluralOnly": false,
-   "meaning": "doctor (male)",
-   "topic": "In town",
-   "level": "A1"
-  },
-  {
-   "id": "noun-stadt",
-   "lemma": "Stadt",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Städte",
-   "pluralOnly": false,
-   "meaning": "city, town",
-   "topic": "In town",
-   "level": "A1"
-  },
-  {
-   "id": "noun-land",
-   "lemma": "Land",
-   "pos": "noun",
-   "article": "das",
-   "plural": "Länder",
-   "pluralOnly": false,
-   "meaning": "country",
-   "topic": "In town",
-   "level": "A1"
-  },
-  {
-   "id": "noun-supermarkt",
-   "lemma": "Supermarkt",
-   "pos": "noun",
-   "article": "der",
-   "plural": "Supermärkte",
-   "pluralOnly": false,
-   "meaning": "supermarket",
-   "topic": "In town",
-   "level": "A1"
-  },
-  {
-   "id": "noun-restaurant",
-   "lemma": "Restaurant",
-   "pos": "noun",
-   "article": "das",
-   "plural": "Restaurants",
-   "pluralOnly": false,
-   "meaning": "restaurant",
-   "topic": "In town",
-   "level": "A1"
-  },
-  {
-   "id": "noun-rechnung",
-   "lemma": "Rechnung",
-   "pos": "noun",
-   "article": "die",
-   "plural": "Rechnungen",
-   "pluralOnly": false,
-   "meaning": "bill, invoice",
-   "topic": "In town",
-   "level": "A1"
-  },
-  {
-   "id": "verb-sein",
-   "lemma": "sein",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to be",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-haben",
-   "lemma": "haben",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to have",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-heißen",
-   "lemma": "heißen",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to be called",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-kommen",
-   "lemma": "kommen",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to come",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-wohnen",
-   "lemma": "wohnen",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to live (somewhere)",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-gehen",
-   "lemma": "gehen",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to go, to walk",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-machen",
-   "lemma": "machen",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to do, to make",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-sprechen",
-   "lemma": "sprechen",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to speak",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-lernen",
-   "lemma": "lernen",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to learn",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-arbeiten",
-   "lemma": "arbeiten",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to work",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-essen",
-   "lemma": "essen",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to eat",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-trinken",
-   "lemma": "trinken",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to drink",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-kaufen",
-   "lemma": "kaufen",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to buy",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-lesen",
-   "lemma": "lesen",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to read",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-schreiben",
-   "lemma": "schreiben",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to write",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-hören",
-   "lemma": "hören",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to hear",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-sehen",
-   "lemma": "sehen",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to see",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-fahren",
-   "lemma": "fahren",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to drive, to travel",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-schlafen",
-   "lemma": "schlafen",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to sleep",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-brauchen",
-   "lemma": "brauchen",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to need",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-fragen",
-   "lemma": "fragen",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to ask",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "verb-verstehen",
-   "lemma": "verstehen",
-   "pos": "verb",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "to understand",
-   "topic": "Verbs",
-   "level": "A1"
-  },
-  {
-   "id": "other-ja",
-   "lemma": "ja",
-   "pos": "other",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "yes",
-   "topic": "Everyday words",
-   "level": "A1"
-  },
-  {
-   "id": "other-nein",
-   "lemma": "nein",
-   "pos": "other",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "no",
-   "topic": "Everyday words",
-   "level": "A1"
-  },
-  {
-   "id": "other-bitte",
-   "lemma": "bitte",
-   "pos": "other",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "please, you’re welcome",
-   "topic": "Everyday words",
-   "level": "A1"
-  },
-  {
-   "id": "other-danke",
-   "lemma": "danke",
-   "pos": "other",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "thank you",
-   "topic": "Everyday words",
-   "level": "A1"
-  },
-  {
-   "id": "other-gut",
-   "lemma": "gut",
-   "pos": "other",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "good",
-   "topic": "Everyday words",
-   "level": "A1"
-  },
-  {
-   "id": "other-schlecht",
-   "lemma": "schlecht",
-   "pos": "other",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "bad",
-   "topic": "Everyday words",
-   "level": "A1"
-  },
-  {
-   "id": "other-groß",
-   "lemma": "groß",
-   "pos": "other",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "big, tall",
-   "topic": "Everyday words",
-   "level": "A1"
-  },
-  {
-   "id": "other-klein",
-   "lemma": "klein",
-   "pos": "other",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "small, short",
-   "topic": "Everyday words",
-   "level": "A1"
-  },
-  {
-   "id": "other-neu",
-   "lemma": "neu",
-   "pos": "other",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "new",
-   "topic": "Everyday words",
-   "level": "A1"
-  },
-  {
-   "id": "other-alt",
-   "lemma": "alt",
-   "pos": "other",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "old",
-   "topic": "Everyday words",
-   "level": "A1"
-  },
-  {
-   "id": "other-heute",
-   "lemma": "heute",
-   "pos": "other",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "today",
-   "topic": "Everyday words",
-   "level": "A1"
-  },
-  {
-   "id": "other-morgen",
-   "lemma": "morgen",
-   "pos": "other",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "tomorrow",
-   "topic": "Everyday words",
-   "level": "A1"
-  },
-  {
-   "id": "other-hier",
-   "lemma": "hier",
-   "pos": "other",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "here",
-   "topic": "Everyday words",
-   "level": "A1"
-  },
-  {
-   "id": "other-nicht",
-   "lemma": "nicht",
-   "pos": "other",
-   "article": null,
-   "plural": null,
-   "pluralOnly": false,
-   "meaning": "not",
-   "topic": "Everyday words",
-   "level": "A1"
+ "modules": [
+  {
+   "id": "a1-1",
+   "level": "A1",
+   "number": 1,
+   "title": "Getting to know people",
+   "goal": "Say who you are, where you come from and what you speak.",
+   "grammar": [
+    {
+     "heading": "The verb changes with the person",
+     "text": "Take the ending -en off the verb and add the ending for the person. Sein (to be) is irregular, so learn it by heart.",
+     "table": [
+      [
+       "",
+       "kommen",
+       "heißen",
+       "sein"
+      ],
+      [
+       "ich",
+       "komme",
+       "heiße",
+       "bin"
+      ],
+      [
+       "du",
+       "kommst",
+       "heißt",
+       "bist"
+      ],
+      [
+       "er, sie, es",
+       "kommt",
+       "heißt",
+       "ist"
+      ],
+      [
+       "wir",
+       "kommen",
+       "heißen",
+       "sind"
+      ],
+      [
+       "ihr",
+       "kommt",
+       "heißt",
+       "seid"
+      ],
+      [
+       "sie, Sie",
+       "kommen",
+       "heißen",
+       "sind"
+      ]
+     ],
+     "examples": [
+      [
+       "Ich heiße Lena.",
+       "My name is Lena."
+      ],
+      [
+       "Er kommt aus Polen.",
+       "He comes from Poland."
+      ]
+     ]
+    },
+    {
+     "heading": "The verb is in second place",
+     "text": "In a statement or a W-question, the verb is the second element. In a yes or no question, the verb comes first. Use du with friends and children, and Sie with adults you do not know.",
+     "table": [],
+     "examples": [
+      [
+       "Wo wohnst du?",
+       "Where do you live?"
+      ],
+      [
+       "Sprechen Sie Englisch?",
+       "Do you speak English?"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "id": "noun-name",
+     "lemma": "Name",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Namen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "name",
+     "level": "A1"
+    },
+    {
+     "id": "noun-mann",
+     "lemma": "Mann",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Männer",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "man",
+     "level": "A1"
+    },
+    {
+     "id": "noun-frau",
+     "lemma": "Frau",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Frauen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "woman",
+     "level": "A1"
+    },
+    {
+     "id": "noun-kind",
+     "lemma": "Kind",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Kinder",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "child",
+     "level": "A1"
+    },
+    {
+     "id": "noun-leute",
+     "lemma": "Leute",
+     "pos": "noun",
+     "article": "die",
+     "plural": null,
+     "pluralOnly": true,
+     "forms": null,
+     "meaning": "people",
+     "level": "A1"
+    },
+    {
+     "id": "noun-freund",
+     "lemma": "Freund",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Freunde",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "friend (male)",
+     "level": "A1"
+    },
+    {
+     "id": "noun-freundin",
+     "lemma": "Freundin",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Freundinnen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "friend (female)",
+     "level": "A1"
+    },
+    {
+     "id": "noun-sprache",
+     "lemma": "Sprache",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Sprachen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "language",
+     "level": "A1"
+    },
+    {
+     "id": "noun-land",
+     "lemma": "Land",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Länder",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "country",
+     "level": "A1"
+    },
+    {
+     "id": "verb-sein",
+     "lemma": "sein",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to be",
+     "level": "A1"
+    },
+    {
+     "id": "verb-heißen",
+     "lemma": "heißen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to be called",
+     "level": "A1"
+    },
+    {
+     "id": "verb-kommen",
+     "lemma": "kommen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to come",
+     "level": "A1"
+    },
+    {
+     "id": "verb-wohnen",
+     "lemma": "wohnen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to live (somewhere)",
+     "level": "A1"
+    },
+    {
+     "id": "verb-sprechen",
+     "lemma": "sprechen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to speak",
+     "level": "A1"
+    },
+    {
+     "id": "verb-lernen",
+     "lemma": "lernen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to learn",
+     "level": "A1"
+    },
+    {
+     "id": "other-ja",
+     "lemma": "ja",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "yes",
+     "level": "A1"
+    },
+    {
+     "id": "other-nein",
+     "lemma": "nein",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "no",
+     "level": "A1"
+    },
+    {
+     "id": "other-bitte",
+     "lemma": "bitte",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "please, you’re welcome",
+     "level": "A1"
+    },
+    {
+     "id": "other-danke",
+     "lemma": "danke",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "thank you",
+     "level": "A1"
+    },
+    {
+     "id": "other-gut",
+     "lemma": "gut",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "good",
+     "level": "A1"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "prompt": "Ich ___ Anna.",
+     "hint": "heißen",
+     "answer": "heiße",
+     "why": "With ich, the verb ends in -e."
+    },
+    {
+     "type": "gap",
+     "prompt": "Wir ___ aus Berlin.",
+     "hint": "sein",
+     "answer": "sind",
+     "why": "Sein is irregular: wir sind."
+    },
+    {
+     "type": "choose",
+     "prompt": "Woher ___ du?",
+     "options": [
+      "kommst",
+      "kommt",
+      "kommen"
+     ],
+     "answer": "kommst",
+     "why": "With du, the verb ends in -st."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ ihr Deutsch?",
+     "options": [
+      "Lernt",
+      "Lernen",
+      "Lernst"
+     ],
+     "answer": "Lernt",
+     "why": "With ihr, the verb ends in -t."
+    },
+    {
+     "type": "choose",
+     "prompt": "You are talking to a new neighbour, an adult. What do you ask?",
+     "options": [
+      "Wie heißen Sie?",
+      "Wie heißt du?",
+      "Wie heißt ihr?"
+     ],
+     "answer": "Wie heißen Sie?",
+     "why": "Sie is the polite form for adults you do not know."
+    },
+    {
+     "type": "order",
+     "prompt": "Where does your friend live?",
+     "answer": "Wo wohnt deine Freundin?",
+     "accept": [
+      "Wo wohnt deine Freundin?"
+     ],
+     "why": "The question word comes first and the verb second."
+    },
+    {
+     "type": "order",
+     "prompt": "I am learning German and English.",
+     "answer": "Ich lerne Deutsch und Englisch.",
+     "accept": [
+      "Ich lerne Deutsch und Englisch.",
+      "Ich lerne Englisch und Deutsch."
+     ],
+     "why": "The verb is in second place."
+    },
+    {
+     "type": "gap",
+     "prompt": "Lena und Paul ___ in Hamburg.",
+     "hint": "wohnen",
+     "answer": "wohnen",
+     "why": "Lena und Paul is the same as sie (they), so the verb ends in -en."
+    }
+   ],
+   "reading": {
+    "title": "Im Deutschkurs",
+    "text": [
+     "Hallo! Ich heiße Maria. Ich komme aus Spanien und wohne jetzt in Köln. Ich spreche Spanisch und Englisch. Jetzt lerne ich Deutsch.",
+     "Mein Freund heißt Tomek. Er kommt aus Polen und wohnt auch in Köln. Er spricht sehr gut Deutsch. Unsere Lehrerin heißt Frau Weber. Sie ist sehr nett."
+    ],
+    "help": [
+     [
+      "jetzt",
+      "now"
+     ],
+     [
+      "auch",
+      "also"
+     ],
+     [
+      "sehr nett",
+      "very nice"
+     ]
+    ],
+    "questions": [
+     {
+      "prompt": "Where does Maria live now?",
+      "options": [
+       "In Cologne",
+       "In Spain",
+       "In Poland"
+      ],
+      "answer": "In Cologne"
+     },
+     {
+      "prompt": "Who speaks German very well?",
+      "options": [
+       "Tomek",
+       "Maria",
+       "Nobody in the text"
+      ],
+      "answer": "Tomek"
+     },
+     {
+      "prompt": "Who is Frau Weber?",
+      "options": [
+       "The teacher",
+       "Tomek’s mother",
+       "Maria’s neighbour"
+      ],
+      "answer": "The teacher"
+     }
+    ]
+   },
+   "writing": {
+    "task": "Introduce yourself in four or five sentences. Say your name, where you come from, where you live and which languages you speak.",
+    "check": [
+     "Does every sentence have the verb in second place?",
+     "Do your verbs with ich end in -e? Remember that sein is different.",
+     "Do names of languages start with a capital letter?"
+    ],
+    "model": "Hallo! Ich heiße Ana. Ich komme aus Portugal. Ich wohne in Bremen. Ich spreche Portugiesisch und Englisch. Jetzt lerne ich Deutsch."
+   }
+  },
+  {
+   "id": "a1-2",
+   "level": "A1",
+   "number": 2,
+   "title": "Home and family",
+   "goal": "Talk about your family and your home.",
+   "grammar": [
+    {
+     "heading": "Every noun is der, die or das",
+     "text": "The article often cannot be guessed, so learn it together with the noun. All nouns start with a capital letter. In the plural, the article is always die.",
+     "table": [
+      [
+       "",
+       "masculine",
+       "feminine",
+       "neuter",
+       "plural"
+      ],
+      [
+       "the",
+       "der Tisch",
+       "die Tür",
+       "das Bett",
+       "die Betten"
+      ],
+      [
+       "a",
+       "ein Tisch",
+       "eine Tür",
+       "ein Bett",
+       "Betten"
+      ],
+      [
+       "not a",
+       "kein Tisch",
+       "keine Tür",
+       "kein Bett",
+       "keine Betten"
+      ],
+      [
+       "my",
+       "mein Tisch",
+       "meine Tür",
+       "mein Bett",
+       "meine Betten"
+      ]
+     ],
+     "examples": [
+      [
+       "Das ist meine Schwester.",
+       "This is my sister."
+      ],
+      [
+       "Die Küche ist klein.",
+       "The kitchen is small."
+      ]
+     ]
+    },
+    {
+     "heading": "Haben",
+     "text": "Haben (to have) loses its b with du and er: ich habe, du hast, er hat, wir haben, ihr habt, sie haben.",
+     "table": [],
+     "examples": [
+      [
+       "Hast du Kinder?",
+       "Do you have children?"
+      ],
+      [
+       "Wir haben zwei Zimmer.",
+       "We have two rooms."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "id": "noun-mutter",
+     "lemma": "Mutter",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Mütter",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "mother",
+     "level": "A1"
+    },
+    {
+     "id": "noun-vater",
+     "lemma": "Vater",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Väter",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "father",
+     "level": "A1"
+    },
+    {
+     "id": "noun-bruder",
+     "lemma": "Bruder",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Brüder",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "brother",
+     "level": "A1"
+    },
+    {
+     "id": "noun-schwester",
+     "lemma": "Schwester",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Schwestern",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "sister",
+     "level": "A1"
+    },
+    {
+     "id": "noun-familie",
+     "lemma": "Familie",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Familien",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "family",
+     "level": "A1"
+    },
+    {
+     "id": "noun-haus",
+     "lemma": "Haus",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Häuser",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "house",
+     "level": "A1"
+    },
+    {
+     "id": "noun-wohnung",
+     "lemma": "Wohnung",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Wohnungen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "flat, apartment",
+     "level": "A1"
+    },
+    {
+     "id": "noun-zimmer",
+     "lemma": "Zimmer",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Zimmer",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "room",
+     "level": "A1"
+    },
+    {
+     "id": "noun-küche",
+     "lemma": "Küche",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Küchen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "kitchen",
+     "level": "A1"
+    },
+    {
+     "id": "noun-bad",
+     "lemma": "Bad",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Bäder",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "bathroom",
+     "level": "A1"
+    },
+    {
+     "id": "noun-tisch",
+     "lemma": "Tisch",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Tische",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "table",
+     "level": "A1"
+    },
+    {
+     "id": "noun-stuhl",
+     "lemma": "Stuhl",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Stühle",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "chair",
+     "level": "A1"
+    },
+    {
+     "id": "noun-bett",
+     "lemma": "Bett",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Betten",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "bed",
+     "level": "A1"
+    },
+    {
+     "id": "noun-tür",
+     "lemma": "Tür",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Türen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "door",
+     "level": "A1"
+    },
+    {
+     "id": "noun-fenster",
+     "lemma": "Fenster",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Fenster",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "window",
+     "level": "A1"
+    },
+    {
+     "id": "verb-haben",
+     "lemma": "haben",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to have",
+     "level": "A1"
+    },
+    {
+     "id": "other-groß",
+     "lemma": "groß",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "big, tall",
+     "level": "A1"
+    },
+    {
+     "id": "other-klein",
+     "lemma": "klein",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "small, short",
+     "level": "A1"
+    },
+    {
+     "id": "other-neu",
+     "lemma": "neu",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "new",
+     "level": "A1"
+    },
+    {
+     "id": "other-alt",
+     "lemma": "alt",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "old",
+     "level": "A1"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "prompt": "Meine Schwester ___ zwei Kinder.",
+     "hint": "haben",
+     "answer": "hat",
+     "why": "Er, sie, es: hat."
+    },
+    {
+     "type": "choose",
+     "prompt": "Das ist ___ Mutter.",
+     "options": [
+      "meine",
+      "mein",
+      "meinen"
+     ],
+     "answer": "meine",
+     "why": "Mutter is feminine, so mein gets an -e."
+    },
+    {
+     "type": "choose",
+     "prompt": "Das ist ___ Tisch. Das ist ein Stuhl!",
+     "options": [
+      "kein",
+      "keine",
+      "nicht"
+     ],
+     "answer": "kein",
+     "why": "Kein replaces ein. Tisch is masculine, so there is no ending."
+    },
+    {
+     "type": "gap",
+     "prompt": "Das Haus hat vier ___.",
+     "hint": "Zimmer (plural)",
+     "answer": "Zimmer",
+     "why": "Zimmer stays the same in the plural."
+    },
+    {
+     "type": "gap",
+     "prompt": "Wir haben sechs ___.",
+     "hint": "Stuhl (plural)",
+     "answer": "Stühle",
+     "why": "Many masculine nouns add -e and an umlaut."
+    },
+    {
+     "type": "choose",
+     "prompt": "Die Küche ist nicht groß. Sie ist ___.",
+     "options": [
+      "klein",
+      "alt",
+      "neu"
+     ],
+     "answer": "klein",
+     "why": "Klein is the opposite of groß."
+    },
+    {
+     "type": "order",
+     "prompt": "Do you have a brother?",
+     "answer": "Hast du einen Bruder?",
+     "accept": [
+      "Hast du einen Bruder?"
+     ],
+     "why": "In a yes or no question, the verb comes first."
+    },
+    {
+     "type": "order",
+     "prompt": "My parents have a house.",
+     "answer": "Meine Eltern haben ein Haus.",
+     "accept": [
+      "Meine Eltern haben ein Haus."
+     ],
+     "why": "The verb is in second place."
+    }
+   ],
+   "reading": {
+    "title": "Meine Familie",
+    "text": [
+     "Ich heiße Jonas und wohne in Leipzig. Meine Familie ist groß. Ich habe zwei Schwestern und einen Bruder. Meine Schwestern heißen Mia und Laura. Mein Bruder heißt Finn. Er ist erst fünf Jahre alt.",
+     "Unsere Wohnung hat vier Zimmer, eine Küche und ein Bad. Mein Zimmer ist klein, aber das Fenster ist groß. Die Küche ist neu. Der Tisch in der Küche ist alt. Er ist von Oma."
+    ],
+    "help": [
+     [
+      "erst",
+      "only"
+     ],
+     [
+      "unsere",
+      "our"
+     ],
+     [
+      "aber",
+      "but"
+     ],
+     [
+      "von Oma",
+      "from Grandma"
+     ]
+    ],
+    "questions": [
+     {
+      "prompt": "How many brothers and sisters does Jonas have?",
+      "options": [
+       "Three",
+       "Two",
+       "Four"
+      ],
+      "answer": "Three"
+     },
+     {
+      "prompt": "What is big in Jonas’s room?",
+      "options": [
+       "The window",
+       "The bed",
+       "The table"
+      ],
+      "answer": "The window"
+     },
+     {
+      "prompt": "What is old?",
+      "options": [
+       "The kitchen table",
+       "The kitchen",
+       "The bathroom"
+      ],
+      "answer": "The kitchen table"
+     }
+    ]
+   },
+   "writing": {
+    "task": "Describe your family and your home in five or six sentences. Who is in your family? How many rooms are there? What is big, small, old or new?",
+    "check": [
+     "Does mein have an -e before feminine and plural nouns?",
+     "Do all nouns start with a capital letter?",
+     "Did you write hat (not habt) for he or she?"
+    ],
+    "model": "Meine Familie ist klein. Ich habe eine Schwester. Sie heißt Eva. Unsere Wohnung hat drei Zimmer. Die Küche ist groß und neu. Mein Zimmer ist klein, aber schön."
+   }
+  },
+  {
+   "id": "a1-3",
+   "level": "A1",
+   "number": 3,
+   "title": "Food and shopping",
+   "goal": "Order food and buy what you need.",
+   "grammar": [
+    {
+     "heading": "The accusative changes only der",
+     "text": "The person who acts is in the nominative. The thing they buy, eat or have is in the accusative. Only masculine articles change. Feminine, neuter and plural stay the same.",
+     "table": [
+      [
+       "",
+       "masculine",
+       "feminine",
+       "neuter",
+       "plural"
+      ],
+      [
+       "nominative",
+       "der",
+       "die",
+       "das",
+       "die"
+      ],
+      [
+       "accusative",
+       "den",
+       "die",
+       "das",
+       "die"
+      ],
+      [
+       "accusative (a)",
+       "einen",
+       "eine",
+       "ein",
+       "no article"
+      ],
+      [
+       "accusative (not a)",
+       "keinen",
+       "keine",
+       "kein",
+       "keine"
+      ]
+     ],
+     "examples": [
+      [
+       "Ich kaufe einen Apfel.",
+       "I am buying an apple."
+      ],
+      [
+       "Wir haben keine Milch.",
+       "We have no milk."
+      ]
+     ]
+    },
+    {
+     "heading": "Ich möchte",
+     "text": "Möchte is the polite way to say what you would like. It has no ending with er: ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten.",
+     "table": [],
+     "examples": [
+      [
+       "Ich möchte einen Kaffee, bitte.",
+       "I would like a coffee, please."
+      ],
+      [
+       "Was möchten Sie trinken?",
+       "What would you like to drink?"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "id": "noun-brot",
+     "lemma": "Brot",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Brote",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "bread",
+     "level": "A1"
+    },
+    {
+     "id": "noun-wasser",
+     "lemma": "Wasser",
+     "pos": "noun",
+     "article": "das",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "water",
+     "level": "A1"
+    },
+    {
+     "id": "noun-kaffee",
+     "lemma": "Kaffee",
+     "pos": "noun",
+     "article": "der",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "coffee",
+     "level": "A1"
+    },
+    {
+     "id": "noun-tee",
+     "lemma": "Tee",
+     "pos": "noun",
+     "article": "der",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "tea",
+     "level": "A1"
+    },
+    {
+     "id": "noun-milch",
+     "lemma": "Milch",
+     "pos": "noun",
+     "article": "die",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "milk",
+     "level": "A1"
+    },
+    {
+     "id": "noun-apfel",
+     "lemma": "Apfel",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Äpfel",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "apple",
+     "level": "A1"
+    },
+    {
+     "id": "noun-ei",
+     "lemma": "Ei",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Eier",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "egg",
+     "level": "A1"
+    },
+    {
+     "id": "noun-fleisch",
+     "lemma": "Fleisch",
+     "pos": "noun",
+     "article": "das",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "meat",
+     "level": "A1"
+    },
+    {
+     "id": "noun-fisch",
+     "lemma": "Fisch",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Fische",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "fish",
+     "level": "A1"
+    },
+    {
+     "id": "noun-obst",
+     "lemma": "Obst",
+     "pos": "noun",
+     "article": "das",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "fruit",
+     "level": "A1"
+    },
+    {
+     "id": "noun-gemüse",
+     "lemma": "Gemüse",
+     "pos": "noun",
+     "article": "das",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "vegetables",
+     "level": "A1"
+    },
+    {
+     "id": "noun-supermarkt",
+     "lemma": "Supermarkt",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Supermärkte",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "supermarket",
+     "level": "A1"
+    },
+    {
+     "id": "noun-restaurant",
+     "lemma": "Restaurant",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Restaurants",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "restaurant",
+     "level": "A1"
+    },
+    {
+     "id": "noun-rechnung",
+     "lemma": "Rechnung",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Rechnungen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "bill, invoice",
+     "level": "A1"
+    },
+    {
+     "id": "noun-geld",
+     "lemma": "Geld",
+     "pos": "noun",
+     "article": "das",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "money",
+     "level": "A1"
+    },
+    {
+     "id": "verb-essen",
+     "lemma": "essen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to eat",
+     "level": "A1"
+    },
+    {
+     "id": "verb-trinken",
+     "lemma": "trinken",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to drink",
+     "level": "A1"
+    },
+    {
+     "id": "verb-kaufen",
+     "lemma": "kaufen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to buy",
+     "level": "A1"
+    },
+    {
+     "id": "verb-brauchen",
+     "lemma": "brauchen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to need",
+     "level": "A1"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "Ich kaufe ___ Fisch.",
+     "options": [
+      "den",
+      "der",
+      "das"
+     ],
+     "answer": "den",
+     "why": "Fisch is masculine. In the accusative, der becomes den."
+    },
+    {
+     "type": "choose",
+     "prompt": "Ich möchte ___ Kaffee, bitte.",
+     "options": [
+      "einen",
+      "ein",
+      "eine"
+     ],
+     "answer": "einen",
+     "why": "Kaffee is masculine, so ein becomes einen."
+    },
+    {
+     "type": "gap",
+     "prompt": "Wir brauchen ___ Ei.",
+     "hint": "a",
+     "answer": "ein",
+     "why": "Ei is neuter, and neuter does not change in the accusative."
+    },
+    {
+     "type": "gap",
+     "prompt": "Er isst ___ Fleisch.",
+     "hint": "no / not any",
+     "answer": "kein",
+     "why": "Fleisch is neuter, so kein has no ending."
+    },
+    {
+     "type": "gap",
+     "prompt": "Was ___ du trinken?",
+     "hint": "möchten",
+     "answer": "möchtest",
+     "why": "With du, möchten ends in -test."
+    },
+    {
+     "type": "choose",
+     "prompt": "Die Milch ist da, aber ich sehe ___ Apfel.",
+     "options": [
+      "keinen",
+      "kein",
+      "keine"
+     ],
+     "answer": "keinen",
+     "why": "Apfel is masculine and in the accusative here."
+    },
+    {
+     "type": "order",
+     "prompt": "I would like the bill, please.",
+     "answer": "Ich möchte die Rechnung, bitte.",
+     "accept": [
+      "Ich möchte die Rechnung, bitte."
+     ],
+     "why": "Möchte is in second place."
+    },
+    {
+     "type": "order",
+     "prompt": "Do you drink tea or coffee?",
+     "answer": "Trinkst du Tee oder Kaffee?",
+     "accept": [
+      "Trinkst du Tee oder Kaffee?",
+      "Trinkst du Kaffee oder Tee?"
+     ],
+     "why": "The verb comes first in a yes or no question."
+    }
+   ],
+   "reading": {
+    "title": "Im Restaurant",
+    "text": [
+     "Kellner: Guten Abend! Was möchten Sie trinken?",
+     "Frau Klein: Ich nehme ein Wasser, bitte.",
+     "Herr Klein: Und ich möchte einen Tee.",
+     "Kellner: Gern. Und was möchten Sie essen?",
+     "Frau Klein: Ich möchte den Fisch mit Gemüse.",
+     "Herr Klein: Ich esse keinen Fisch. Haben Sie eine Suppe?",
+     "Kellner: Ja, heute haben wir eine Tomatensuppe. Das Brot ist frisch.",
+     "Herr Klein: Sehr gut, dann nehme ich die Suppe mit Brot."
+    ],
+    "help": [
+     [
+      "der Kellner",
+      "waiter"
+     ],
+     [
+      "ich nehme",
+      "I’ll have (nehmen, to take)"
+     ],
+     [
+      "gern",
+      "with pleasure"
+     ],
+     [
+      "frisch",
+      "fresh"
+     ]
+    ],
+    "questions": [
+     {
+      "prompt": "What does Frau Klein drink?",
+      "options": [
+       "Water",
+       "Tea",
+       "Coffee"
+      ],
+      "answer": "Water"
+     },
+     {
+      "prompt": "Why does Herr Klein not order fish?",
+      "options": [
+       "He does not eat fish",
+       "The fish is not fresh",
+       "There is no fish today"
+      ],
+      "answer": "He does not eat fish"
+     },
+     {
+      "prompt": "What does Herr Klein eat?",
+      "options": [
+       "Tomato soup with bread",
+       "Fish with vegetables",
+       "Only bread"
+      ],
+      "answer": "Tomato soup with bread"
+     }
+    ]
+   },
+   "writing": {
+    "task": "Write a shopping note to a flatmate. Say what you need, what you still have, and what you do not have. Use at least four foods.",
+    "check": [
+     "Did you write einen or keinen before masculine nouns?",
+     "Did you use kein, not nicht, before a noun without an article?",
+     "Is the verb in second place?"
+    ],
+    "model": "Hallo Tim, wir brauchen Brot, Milch und Gemüse. Wir haben noch Tee, aber wir haben keinen Kaffee. Ich möchte auch einen Fisch. Bitte kauf kein Fleisch, ich esse kein Fleisch. Danke!"
+   }
+  },
+  {
+   "id": "a1-4",
+   "level": "A1",
+   "number": 4,
+   "title": "My day",
+   "goal": "Tell the time and describe your daily routine.",
+   "grammar": [
+    {
+     "heading": "Separable verbs split in two",
+     "text": "Verbs such as aufstehen have a front part that can come off. In a normal sentence, that part goes to the very end.",
+     "table": [
+      [
+       "verb",
+       "sentence"
+      ],
+      [
+       "aufstehen",
+       "Ich stehe um sieben Uhr auf."
+      ],
+      [
+       "einkaufen",
+       "Er kauft heute ein."
+      ],
+      [
+       "anfangen",
+       "Die Arbeit fängt um neun Uhr an."
+      ]
+     ],
+     "examples": [
+      [
+       "Wann stehst du auf?",
+       "When do you get up?"
+      ],
+      [
+       "Wir kaufen am Montag ein.",
+       "We go shopping on Monday."
+      ]
+     ]
+    },
+    {
+     "heading": "Um, am, im",
+     "text": "Use um with clock times, am with days and parts of the day, and im with months and seasons. Night is an exception (in der Nacht). If the time comes first, the verb still stays second, so the person moves behind it.",
+     "table": [],
+     "examples": [
+      [
+       "Am Abend lese ich.",
+       "In the evening I read."
+      ],
+      [
+       "Um acht Uhr frühstücken wir.",
+       "We have breakfast at eight."
+      ],
+      [
+       "Im Mai habe ich Urlaub.",
+       "I have holidays in May."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "id": "noun-tag",
+     "lemma": "Tag",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Tage",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "day",
+     "level": "A1"
+    },
+    {
+     "id": "noun-woche",
+     "lemma": "Woche",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Wochen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "week",
+     "level": "A1"
+    },
+    {
+     "id": "noun-monat",
+     "lemma": "Monat",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Monate",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "month",
+     "level": "A1"
+    },
+    {
+     "id": "noun-jahr",
+     "lemma": "Jahr",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Jahre",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "year",
+     "level": "A1"
+    },
+    {
+     "id": "noun-uhr",
+     "lemma": "Uhr",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Uhren",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "clock, watch",
+     "level": "A1"
+    },
+    {
+     "id": "noun-stunde",
+     "lemma": "Stunde",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Stunden",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "hour",
+     "level": "A1"
+    },
+    {
+     "id": "noun-abend",
+     "lemma": "Abend",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Abende",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "evening",
+     "level": "A1"
+    },
+    {
+     "id": "noun-montag",
+     "lemma": "Montag",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Montage",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "Monday",
+     "level": "A1"
+    },
+    {
+     "id": "noun-frühstück",
+     "lemma": "Frühstück",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Frühstücke",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "breakfast",
+     "level": "A1"
+    },
+    {
+     "id": "noun-arbeit",
+     "lemma": "Arbeit",
+     "pos": "noun",
+     "article": "die",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "work",
+     "level": "A1"
+    },
+    {
+     "id": "verb-aufstehen",
+     "lemma": "aufstehen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to get up",
+     "level": "A1"
+    },
+    {
+     "id": "verb-anfangen",
+     "lemma": "anfangen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to start, to begin",
+     "level": "A1"
+    },
+    {
+     "id": "verb-einkaufen",
+     "lemma": "einkaufen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to go shopping",
+     "level": "A1"
+    },
+    {
+     "id": "verb-arbeiten",
+     "lemma": "arbeiten",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to work",
+     "level": "A1"
+    },
+    {
+     "id": "verb-schlafen",
+     "lemma": "schlafen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to sleep",
+     "level": "A1"
+    },
+    {
+     "id": "other-heute",
+     "lemma": "heute",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "today",
+     "level": "A1"
+    },
+    {
+     "id": "other-morgen",
+     "lemma": "morgen",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "tomorrow",
+     "level": "A1"
+    },
+    {
+     "id": "other-früh",
+     "lemma": "früh",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "early",
+     "level": "A1"
+    },
+    {
+     "id": "other-spät",
+     "lemma": "spät",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "late",
+     "level": "A1"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "prompt": "Ich stehe um sechs Uhr ___.",
+     "hint": "aufstehen",
+     "answer": "auf",
+     "why": "The front part of a separable verb goes to the end."
+    },
+    {
+     "type": "gap",
+     "prompt": "Der Kurs ___ um zehn Uhr an.",
+     "hint": "anfangen",
+     "answer": "fängt",
+     "why": "Anfangen changes a to ä with er, sie and es."
+    },
+    {
+     "type": "choose",
+     "prompt": "___ Montag arbeite ich nicht.",
+     "options": [
+      "Am",
+      "Um",
+      "Im"
+     ],
+     "answer": "Am",
+     "why": "Am is used with days."
+    },
+    {
+     "type": "choose",
+     "prompt": "Der Film beginnt ___ acht Uhr.",
+     "options": [
+      "um",
+      "am",
+      "im"
+     ],
+     "answer": "um",
+     "why": "Um is used with clock times."
+    },
+    {
+     "type": "choose",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "Heute kaufe ich ein.",
+      "Heute ich kaufe ein.",
+      "Heute ich einkaufe."
+     ],
+     "answer": "Heute kaufe ich ein.",
+     "why": "The verb stays in second place, and ein goes to the end."
+    },
+    {
+     "type": "gap",
+     "prompt": "Meine Frau ___ heute lange.",
+     "hint": "schlafen",
+     "answer": "schläft",
+     "why": "Schlafen changes a to ä with er, sie and es."
+    },
+    {
+     "type": "order",
+     "prompt": "In the evening he goes shopping.",
+     "answer": "Am Abend kauft er ein.",
+     "accept": [
+      "Am Abend kauft er ein."
+     ],
+     "why": "Time first, verb second, person third."
+    },
+    {
+     "type": "order",
+     "prompt": "When does work start?",
+     "answer": "Wann fängt die Arbeit an?",
+     "accept": [
+      "Wann fängt die Arbeit an?"
+     ],
+     "why": "An goes to the end of the question."
+    }
+   ],
+   "reading": {
+    "title": "Ein Tag mit Sofia",
+    "text": [
+     "Sofia arbeitet in einem Krankenhaus. Sie steht sehr früh auf, um fünf Uhr. Sie trinkt einen Kaffee und isst ein Brot. Um sechs Uhr fängt die Arbeit an.",
+     "Um zwei Uhr geht sie nach Hause. Am Nachmittag schläft sie eine Stunde. Dann kauft sie ein und kocht.",
+     "Am Abend liest Sofia oder sieht einen Film. Sie geht um neun Uhr ins Bett. Am Wochenende arbeitet sie nicht. Dann steht sie spät auf."
+    ],
+    "help": [
+     [
+      "das Krankenhaus",
+      "hospital"
+     ],
+     [
+      "nach Hause",
+      "home"
+     ],
+     [
+      "der Nachmittag",
+      "afternoon"
+     ],
+     [
+      "dann",
+      "then"
+     ]
+    ],
+    "questions": [
+     {
+      "prompt": "What time does Sofia start work?",
+      "options": [
+       "At six",
+       "At five",
+       "At nine"
+      ],
+      "answer": "At six"
+     },
+     {
+      "prompt": "What does she do first in the afternoon?",
+      "options": [
+       "She sleeps for an hour",
+       "She goes shopping",
+       "She cooks"
+      ],
+      "answer": "She sleeps for an hour"
+     },
+     {
+      "prompt": "What is different at the weekend?",
+      "options": [
+       "She gets up late",
+       "She works longer",
+       "She goes to bed at nine"
+      ],
+      "answer": "She gets up late"
+     }
+    ]
+   },
+   "writing": {
+    "task": "Describe a normal weekday in six sentences. Use at least two separable verbs and three times.",
+    "check": [
+     "Is the front part of each separable verb at the end?",
+     "Did you use um for clock times and am for parts of the day?",
+     "When a time comes first, is the verb still second?"
+    ],
+    "model": "Ich stehe um halb sieben auf. Dann trinke ich einen Tee. Um acht Uhr fängt die Arbeit an. Am Nachmittag kaufe ich ein. Am Abend koche ich und sehe einen Film. Um elf Uhr gehe ich ins Bett."
+   }
+  },
+  {
+   "id": "a1-5",
+   "level": "A1",
+   "number": 5,
+   "title": "At the station",
+   "goal": "Travel, and say what you can, must and want to do.",
+   "grammar": [
+    {
+     "heading": "Modal verbs send the other verb to the end",
+     "text": "Können (can), müssen (must) and wollen (want to) are in second place. The other verb goes to the end, in its basic form. Ich and er have the same form, with no ending.",
+     "table": [
+      [
+       "",
+       "können",
+       "müssen",
+       "wollen"
+      ],
+      [
+       "ich, er, sie, es",
+       "kann",
+       "muss",
+       "will"
+      ],
+      [
+       "du",
+       "kannst",
+       "musst",
+       "willst"
+      ],
+      [
+       "wir, sie, Sie",
+       "können",
+       "müssen",
+       "wollen"
+      ],
+      [
+       "ihr",
+       "könnt",
+       "müsst",
+       "wollt"
+      ]
+     ],
+     "examples": [
+      [
+       "Ich muss eine Fahrkarte kaufen.",
+       "I have to buy a ticket."
+      ],
+      [
+       "Können Sie mir helfen?",
+       "Can you help me?"
+      ]
+     ]
+    },
+    {
+     "heading": "Müssen with nicht",
+     "text": "Nicht müssen means that something is not necessary. It does not mean must not.",
+     "table": [],
+     "examples": [
+      [
+       "Du musst nicht warten.",
+       "You don’t have to wait."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "id": "noun-bahnhof",
+     "lemma": "Bahnhof",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Bahnhöfe",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "train station",
+     "level": "A1"
+    },
+    {
+     "id": "noun-zug",
+     "lemma": "Zug",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Züge",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "train",
+     "level": "A1"
+    },
+    {
+     "id": "noun-bus",
+     "lemma": "Bus",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Busse",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "bus",
+     "level": "A1"
+    },
+    {
+     "id": "noun-auto",
+     "lemma": "Auto",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Autos",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "car",
+     "level": "A1"
+    },
+    {
+     "id": "noun-fahrrad",
+     "lemma": "Fahrrad",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Fahrräder",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "bicycle",
+     "level": "A1"
+    },
+    {
+     "id": "noun-flughafen",
+     "lemma": "Flughafen",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Flughäfen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "airport",
+     "level": "A1"
+    },
+    {
+     "id": "noun-fahrkarte",
+     "lemma": "Fahrkarte",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Fahrkarten",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "ticket (for travel)",
+     "level": "A1"
+    },
+    {
+     "id": "noun-schlüssel",
+     "lemma": "Schlüssel",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Schlüssel",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "key",
+     "level": "A1"
+    },
+    {
+     "id": "noun-koffer",
+     "lemma": "Koffer",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Koffer",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "suitcase",
+     "level": "A1"
+    },
+    {
+     "id": "noun-reise",
+     "lemma": "Reise",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Reisen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "trip",
+     "level": "A1"
+    },
+    {
+     "id": "verb-fahren",
+     "lemma": "fahren",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to drive, to travel",
+     "level": "A1"
+    },
+    {
+     "id": "verb-gehen",
+     "lemma": "gehen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to go, to walk",
+     "level": "A1"
+    },
+    {
+     "id": "verb-sehen",
+     "lemma": "sehen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to see",
+     "level": "A1"
+    },
+    {
+     "id": "verb-hören",
+     "lemma": "hören",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to hear",
+     "level": "A1"
+    },
+    {
+     "id": "verb-warten",
+     "lemma": "warten",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to wait",
+     "level": "A1"
+    },
+    {
+     "id": "verb-suchen",
+     "lemma": "suchen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to look for",
+     "level": "A1"
+    },
+    {
+     "id": "other-schnell",
+     "lemma": "schnell",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "fast",
+     "level": "A1"
+    },
+    {
+     "id": "other-langsam",
+     "lemma": "langsam",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "slow",
+     "level": "A1"
+    },
+    {
+     "id": "other-hier",
+     "lemma": "hier",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "here",
+     "level": "A1"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "prompt": "Ich ___ heute nach Bonn fahren.",
+     "hint": "müssen",
+     "answer": "muss",
+     "why": "Ich muss has no ending."
+    },
+    {
+     "type": "gap",
+     "prompt": "___ du Fahrrad fahren?",
+     "hint": "können",
+     "answer": "Kannst",
+     "why": "Du kannst. The verb comes first in this question."
+    },
+    {
+     "type": "choose",
+     "prompt": "Er ___ den Zug sehen.",
+     "options": [
+      "kann",
+      "kannt",
+      "könnt"
+     ],
+     "answer": "kann",
+     "why": "Er has no ending with modal verbs: er kann."
+    },
+    {
+     "type": "choose",
+     "prompt": "Which sentence is correct?",
+     "options": [
+      "Wir wollen ein Auto kaufen.",
+      "Wir wollen kaufen ein Auto.",
+      "Wir ein Auto wollen kaufen."
+     ],
+     "answer": "Wir wollen ein Auto kaufen.",
+     "why": "The second verb goes to the end."
+    },
+    {
+     "type": "choose",
+     "prompt": "What does this mean? Du musst nicht kommen.",
+     "options": [
+      "You don’t have to come.",
+      "You must not come.",
+      "You cannot come."
+     ],
+     "answer": "You don’t have to come.",
+     "why": "Nicht müssen means that it is not necessary."
+    },
+    {
+     "type": "gap",
+     "prompt": "Ihr ___ hier warten.",
+     "hint": "können",
+     "answer": "könnt",
+     "why": "With ihr, the ending is -t: ihr könnt."
+    },
+    {
+     "type": "order",
+     "prompt": "I want to look for my suitcase.",
+     "answer": "Ich will meinen Koffer suchen.",
+     "accept": [
+      "Ich will meinen Koffer suchen."
+     ],
+     "why": "Suchen goes to the end."
+    },
+    {
+     "type": "order",
+     "prompt": "Where can I buy a ticket?",
+     "answer": "Wo kann ich eine Fahrkarte kaufen?",
+     "accept": [
+      "Wo kann ich eine Fahrkarte kaufen?"
+     ],
+     "why": "Kann is second and kaufen is last."
+    }
+   ],
+   "reading": {
+    "title": "Am Schalter",
+    "text": [
+     "Kunde: Guten Morgen. Ich möchte nach München fahren. Wann fährt der nächste Zug?",
+     "Frau: Um neun Uhr zwanzig. Sie müssen aber in Augsburg umsteigen.",
+     "Kunde: Kann ich auch direkt fahren?",
+     "Frau: Ja, um zehn Uhr fährt ein Zug direkt nach München. Der ist aber teurer.",
+     "Kunde: Das ist kein Problem. Ich habe zwei Koffer und will nicht umsteigen.",
+     "Frau: Gut. Die Fahrkarte kostet 49 Euro. Der Zug fährt von Gleis sieben."
+    ],
+    "help": [
+     [
+      "der Schalter",
+      "ticket desk"
+     ],
+     [
+      "der nächste Zug",
+      "the next train"
+     ],
+     [
+      "umsteigen",
+      "to change trains"
+     ],
+     [
+      "teurer",
+      "more expensive"
+     ],
+     [
+      "das Gleis",
+      "platform"
+     ]
+    ],
+    "questions": [
+     {
+      "prompt": "Which train does the man choose?",
+      "options": [
+       "The one at ten",
+       "The one at nine twenty",
+       "Neither"
+      ],
+      "answer": "The one at ten"
+     },
+     {
+      "prompt": "Why does he choose it?",
+      "options": [
+       "He has two suitcases and does not want to change",
+       "It is cheaper",
+       "He wants to visit Augsburg"
+      ],
+      "answer": "He has two suitcases and does not want to change"
+     },
+     {
+      "prompt": "Where does the train leave from?",
+      "options": [
+       "Platform seven",
+       "Platform nine",
+       "Platform ten"
+      ],
+      "answer": "Platform seven"
+     }
+    ]
+   },
+   "writing": {
+    "task": "Write a message to a friend about a short trip. Say where you want to go, how you travel, what you have to buy or pack, and ask if your friend can come.",
+    "check": [
+     "Is the second verb at the end after können, müssen and wollen?",
+     "Did you write ich kann and ich muss without an ending?",
+     "Did you use nach before the city?"
+    ],
+    "model": "Hallo Nina, ich will am Samstag nach Dresden fahren. Ich fahre mit dem Zug. Ich muss noch eine Fahrkarte kaufen. Kannst du auch kommen? Wir können am Abend im Restaurant essen."
+   }
+  },
+  {
+   "id": "a1-6",
+   "level": "A1",
+   "number": 6,
+   "title": "Around town",
+   "goal": "Ask for the way and say where you are.",
+   "grammar": [
+    {
+     "heading": "The dative after certain prepositions",
+     "text": "After aus, bei, mit, nach, seit, von and zu, the article is always in the dative. In the plural, the noun also gets an -n where possible: mit den Kindern.",
+     "table": [
+      [
+       "",
+       "masculine",
+       "feminine",
+       "neuter",
+       "plural"
+      ],
+      [
+       "nominative",
+       "der",
+       "die",
+       "das",
+       "die"
+      ],
+      [
+       "dative",
+       "dem",
+       "der",
+       "dem",
+       "den"
+      ],
+      [
+       "dative (a)",
+       "einem",
+       "einer",
+       "einem",
+       "no article"
+      ]
+     ],
+     "examples": [
+      [
+       "Ich fahre mit dem Bus.",
+       "I go by bus."
+      ],
+      [
+       "Sie kommt aus der Apotheke.",
+       "She is coming out of the pharmacy."
+      ]
+     ]
+    },
+    {
+     "heading": "Short forms, and in with a place",
+     "text": "Some words join together: zu dem = zum, zu der = zur, bei dem = beim, von dem = vom, in dem = im. When in or an answers the question wo (where), it also takes the dative.",
+     "table": [],
+     "examples": [
+      [
+       "Wie komme ich zum Bahnhof?",
+       "How do I get to the station?"
+      ],
+      [
+       "Ich bin im Park.",
+       "I am in the park."
+      ],
+      [
+       "Wir wohnen in der Stadt.",
+       "We live in the city."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "id": "noun-stadt",
+     "lemma": "Stadt",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Städte",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "city, town",
+     "level": "A1"
+    },
+    {
+     "id": "noun-straße",
+     "lemma": "Straße",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Straßen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "street, road",
+     "level": "A1"
+    },
+    {
+     "id": "noun-arzt",
+     "lemma": "Arzt",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Ärzte",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "doctor (male)",
+     "level": "A1"
+    },
+    {
+     "id": "noun-apotheke",
+     "lemma": "Apotheke",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Apotheken",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "pharmacy",
+     "level": "A1"
+    },
+    {
+     "id": "noun-krankenhaus",
+     "lemma": "Krankenhaus",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Krankenhäuser",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "hospital",
+     "level": "A1"
+    },
+    {
+     "id": "noun-park",
+     "lemma": "Park",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Parks",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "park",
+     "level": "A1"
+    },
+    {
+     "id": "noun-kirche",
+     "lemma": "Kirche",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Kirchen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "church",
+     "level": "A1"
+    },
+    {
+     "id": "noun-weg",
+     "lemma": "Weg",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Wege",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "way",
+     "level": "A1"
+    },
+    {
+     "id": "noun-platz",
+     "lemma": "Platz",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Plätze",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "square",
+     "level": "A1"
+    },
+    {
+     "id": "noun-brücke",
+     "lemma": "Brücke",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Brücken",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "bridge",
+     "level": "A1"
+    },
+    {
+     "id": "verb-fragen",
+     "lemma": "fragen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to ask",
+     "level": "A1"
+    },
+    {
+     "id": "verb-finden",
+     "lemma": "finden",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to find",
+     "level": "A1"
+    },
+    {
+     "id": "verb-nehmen",
+     "lemma": "nehmen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to take",
+     "level": "A1"
+    },
+    {
+     "id": "other-links",
+     "lemma": "links",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "left",
+     "level": "A1"
+    },
+    {
+     "id": "other-rechts",
+     "lemma": "rechts",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "right",
+     "level": "A1"
+    },
+    {
+     "id": "other-geradeaus",
+     "lemma": "geradeaus",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "straight ahead",
+     "level": "A1"
+    },
+    {
+     "id": "other-weit",
+     "lemma": "weit",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "far",
+     "level": "A1"
+    },
+    {
+     "id": "other-nah",
+     "lemma": "nah",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "near",
+     "level": "A1"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "prompt": "Ich fahre mit ___ Zug.",
+     "hint": "the",
+     "answer": "dem",
+     "why": "Zug is masculine. After mit, der becomes dem."
+    },
+    {
+     "type": "gap",
+     "prompt": "Sie wohnt bei ___ Mutter.",
+     "hint": "her",
+     "answer": "ihrer",
+     "why": "Mutter is feminine. After bei, the ending is -er."
+    },
+    {
+     "type": "choose",
+     "prompt": "Wie komme ich ___ Apotheke?",
+     "options": [
+      "zur",
+      "zum",
+      "zu"
+     ],
+     "answer": "zur",
+     "why": "Apotheke is feminine: zu der becomes zur."
+    },
+    {
+     "type": "choose",
+     "prompt": "Er ist ___ Arzt.",
+     "options": [
+      "beim",
+      "bei der",
+      "bei"
+     ],
+     "answer": "beim",
+     "why": "Arzt is masculine: bei dem becomes beim."
+    },
+    {
+     "type": "gap",
+     "prompt": "Die Kinder spielen ___ Park.",
+     "hint": "in + dem",
+     "answer": "im",
+     "why": "In dem is shortened to im."
+    },
+    {
+     "type": "choose",
+     "prompt": "Wir spielen mit ___ Kindern.",
+     "options": [
+      "den",
+      "die",
+      "dem"
+     ],
+     "answer": "den",
+     "why": "Kindern is a dative plural, so the article is den."
+    },
+    {
+     "type": "order",
+     "prompt": "How do I get to the hospital?",
+     "answer": "Wie komme ich zum Krankenhaus?",
+     "accept": [
+      "Wie komme ich zum Krankenhaus?"
+     ],
+     "why": "Question word, verb, person, then the place."
+    },
+    {
+     "type": "order",
+     "prompt": "The church is in the city.",
+     "answer": "Die Kirche ist in der Stadt.",
+     "accept": [
+      "Die Kirche ist in der Stadt."
+     ],
+     "why": "In answers wo here, so die Stadt becomes der Stadt."
+    }
+   ],
+   "reading": {
+    "title": "Entschuldigung, wo ist …?",
+    "text": [
+     "Touristin: Entschuldigung, wie komme ich zum Museum?",
+     "Mann: Zu Fuß oder mit dem Bus?",
+     "Touristin: Ist es weit?",
+     "Mann: Nein, nur zehn Minuten zu Fuß. Gehen Sie hier geradeaus bis zur Kirche. Dann gehen Sie links über die Brücke. Das Museum ist rechts, neben dem Park.",
+     "Touristin: Also geradeaus, an der Kirche links und dann rechts?",
+     "Mann: Genau. Aber heute ist Montag. Am Montag ist das Museum geschlossen."
+    ],
+    "help": [
+     [
+      "zu Fuß",
+      "on foot"
+     ],
+     [
+      "bis zur",
+      "as far as the"
+     ],
+     [
+      "neben",
+      "next to"
+     ],
+     [
+      "genau",
+      "exactly"
+     ],
+     [
+      "geschlossen",
+      "closed"
+     ]
+    ],
+    "questions": [
+     {
+      "prompt": "How far is the museum?",
+      "options": [
+       "Ten minutes on foot",
+       "Ten minutes by bus",
+       "Very far"
+      ],
+      "answer": "Ten minutes on foot"
+     },
+     {
+      "prompt": "Where does she turn left?",
+      "options": [
+       "At the church",
+       "At the park",
+       "At the museum"
+      ],
+      "answer": "At the church"
+     },
+     {
+      "prompt": "What is the problem?",
+      "options": [
+       "The museum is closed today",
+       "The bridge is closed",
+       "There is no bus"
+      ],
+      "answer": "The museum is closed today"
+     }
+    ]
+   },
+   "writing": {
+    "task": "A friend is visiting you. Write directions from the station or bus stop to your home. Use at least four sentences.",
+    "check": [
+     "Did you use the dative after mit, zu, von and bei?",
+     "Did you use zum for masculine and neuter, and zur for feminine nouns?",
+     "Is the verb first in instructions such as Geh geradeaus?"
+    ],
+    "model": "Hallo Ben, du kommst am Bahnhof an. Geh geradeaus bis zur Kirche. Dann geh rechts über die Brücke. Meine Wohnung ist neben der Apotheke. Du kannst auch mit dem Bus fahren. Bis morgen!"
+   }
+  },
+  {
+   "id": "a1-7",
+   "level": "A1",
+   "number": 7,
+   "title": "Work and school",
+   "goal": "Talk about work, give instructions and say what belongs to whom.",
+   "grammar": [
+    {
+     "heading": "Instructions",
+     "text": "For du, take the du form, drop -st and drop du. For ihr, use the ihr form without ihr. For Sie, put the verb first and keep Sie.",
+     "table": [
+      [
+       "verb",
+       "du",
+       "ihr",
+       "Sie"
+      ],
+      [
+       "kommen",
+       "Komm!",
+       "Kommt!",
+       "Kommen Sie!"
+      ],
+      [
+       "lesen",
+       "Lies!",
+       "Lest!",
+       "Lesen Sie!"
+      ],
+      [
+       "warten",
+       "Warte!",
+       "Wartet!",
+       "Warten Sie!"
+      ],
+      [
+       "sein",
+       "Sei leise!",
+       "Seid leise!",
+       "Seien Sie leise!"
+      ]
+     ],
+     "examples": [
+      [
+       "Öffnen Sie bitte das Fenster.",
+       "Please open the window."
+      ],
+      [
+       "Schreib mir eine E-Mail!",
+       "Write me an email!"
+      ]
+     ]
+    },
+    {
+     "heading": "Whose is it?",
+     "text": "Possessive words take the same endings as ein and kein. Sein goes with a man, a boy or a neuter noun. Ihr goes with a woman or several people. Ihr with a capital letter is the polite your.",
+     "table": [
+      [
+       "person",
+       "whose"
+      ],
+      [
+       "ich",
+       "mein"
+      ],
+      [
+       "du",
+       "dein"
+      ],
+      [
+       "er, es",
+       "sein"
+      ],
+      [
+       "sie (she)",
+       "ihr"
+      ],
+      [
+       "wir",
+       "unser"
+      ],
+      [
+       "ihr",
+       "euer"
+      ],
+      [
+       "sie (they), Sie",
+       "ihr, Ihr"
+      ]
+     ],
+     "examples": [
+      [
+       "Paul sucht sein Handy.",
+       "Paul is looking for his phone."
+      ],
+      [
+       "Anna sucht ihren Schlüssel.",
+       "Anna is looking for her key."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "id": "noun-büro",
+     "lemma": "Büro",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Büros",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "office",
+     "level": "A1"
+    },
+    {
+     "id": "noun-schule",
+     "lemma": "Schule",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Schulen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "school",
+     "level": "A1"
+    },
+    {
+     "id": "noun-lehrer",
+     "lemma": "Lehrer",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Lehrer",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "teacher (male)",
+     "level": "A1"
+    },
+    {
+     "id": "noun-buch",
+     "lemma": "Buch",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Bücher",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "book",
+     "level": "A1"
+    },
+    {
+     "id": "noun-handy",
+     "lemma": "Handy",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Handys",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "mobile phone",
+     "level": "A1"
+    },
+    {
+     "id": "noun-frage",
+     "lemma": "Frage",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Fragen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "question",
+     "level": "A1"
+    },
+    {
+     "id": "noun-antwort",
+     "lemma": "Antwort",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Antworten",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "answer",
+     "level": "A1"
+    },
+    {
+     "id": "noun-computer",
+     "lemma": "Computer",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Computer",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "computer",
+     "level": "A1"
+    },
+    {
+     "id": "noun-chef",
+     "lemma": "Chef",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Chefs",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "boss (male)",
+     "level": "A1"
+    },
+    {
+     "id": "noun-pause",
+     "lemma": "Pause",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Pausen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "break",
+     "level": "A1"
+    },
+    {
+     "id": "noun-kurs",
+     "lemma": "Kurs",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Kurse",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "course",
+     "level": "A1"
+    },
+    {
+     "id": "verb-machen",
+     "lemma": "machen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to do, to make",
+     "level": "A1"
+    },
+    {
+     "id": "verb-lesen",
+     "lemma": "lesen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to read",
+     "level": "A1"
+    },
+    {
+     "id": "verb-schreiben",
+     "lemma": "schreiben",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to write",
+     "level": "A1"
+    },
+    {
+     "id": "verb-verstehen",
+     "lemma": "verstehen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to understand",
+     "level": "A1"
+    },
+    {
+     "id": "verb-öffnen",
+     "lemma": "öffnen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to open",
+     "level": "A1"
+    },
+    {
+     "id": "verb-helfen",
+     "lemma": "helfen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to help",
+     "level": "A1"
+    },
+    {
+     "id": "other-schlecht",
+     "lemma": "schlecht",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "bad",
+     "level": "A1"
+    },
+    {
+     "id": "other-wichtig",
+     "lemma": "wichtig",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "important",
+     "level": "A1"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "prompt": "___ bitte langsam, Paul!",
+     "hint": "sprechen (du)",
+     "answer": "Sprich",
+     "why": "Du sprichst, without -st and without du: sprich."
+    },
+    {
+     "type": "gap",
+     "prompt": "___ Sie bitte hier.",
+     "hint": "warten",
+     "answer": "Warten",
+     "why": "With Sie, the verb comes first in its basic form."
+    },
+    {
+     "type": "choose",
+     "prompt": "Frau Koch sucht ___ Handy.",
+     "options": [
+      "ihr",
+      "sein",
+      "dein"
+     ],
+     "answer": "ihr",
+     "why": "Frau Koch is a woman, so it is ihr."
+    },
+    {
+     "type": "choose",
+     "prompt": "Herr Koch fragt ___ Chef.",
+     "options": [
+      "seinen",
+      "sein",
+      "ihren"
+     ],
+     "answer": "seinen",
+     "why": "Herr Koch is a man (sein), and Chef is masculine accusative (-en)."
+    },
+    {
+     "type": "gap",
+     "prompt": "Kinder, ___ leise!",
+     "hint": "sein",
+     "answer": "seid",
+     "why": "You are talking to several children: seid."
+    },
+    {
+     "type": "choose",
+     "prompt": "Wir lieben ___ Schule.",
+     "options": [
+      "unsere",
+      "unser",
+      "unseren"
+     ],
+     "answer": "unsere",
+     "why": "Schule is feminine, so the ending is -e."
+    },
+    {
+     "type": "order",
+     "prompt": "Read the book, please!",
+     "answer": "Lies bitte das Buch!",
+     "accept": [
+      "Lies bitte das Buch!",
+      "Lies das Buch bitte!"
+     ],
+     "why": "An instruction starts with the verb."
+    },
+    {
+     "type": "order",
+     "prompt": "Do you understand my question?",
+     "answer": "Verstehen Sie meine Frage?",
+     "accept": [
+      "Verstehen Sie meine Frage?"
+     ],
+     "why": "The verb comes first in a yes or no question."
+    }
+   ],
+   "reading": {
+    "title": "Eine E-Mail von der Chefin",
+    "text": [
+     "Liebe Kolleginnen und Kollegen,",
+     "am Donnerstag kommt unser neuer Kollege, Herr Yilmaz. Er arbeitet im Büro von Frau Lang. Sein Computer ist noch nicht da. Bitte helfen Sie ihm am ersten Tag.",
+     "Um zehn Uhr machen wir eine Pause und trinken zusammen Kaffee. Bringen Sie bitte gute Laune mit!",
+     "Haben Sie Fragen? Schreiben Sie mir eine E-Mail. Ich bin am Mittwoch nicht im Büro.",
+     "Viele Grüße, Ihre Petra Hahn"
+    ],
+    "help": [
+     [
+      "die Kollegin",
+      "colleague (female)"
+     ],
+     [
+      "noch nicht",
+      "not yet"
+     ],
+     [
+      "ihm",
+      "him"
+     ],
+     [
+      "zusammen",
+      "together"
+     ],
+     [
+      "gute Laune",
+      "good mood"
+     ]
+    ],
+    "questions": [
+     {
+      "prompt": "Who starts on Thursday?",
+      "options": [
+       "Herr Yilmaz",
+       "Frau Lang",
+       "Petra Hahn"
+      ],
+      "answer": "Herr Yilmaz"
+     },
+     {
+      "prompt": "What is missing?",
+      "options": [
+       "The new colleague’s computer",
+       "The coffee",
+       "The new colleague’s office"
+      ],
+      "answer": "The new colleague’s computer"
+     },
+     {
+      "prompt": "When is Petra Hahn away?",
+      "options": [
+       "On Wednesday",
+       "On Thursday",
+       "On Friday"
+      ],
+      "answer": "On Wednesday"
+     }
+    ]
+   },
+   "writing": {
+    "task": "You are away tomorrow. Write a short, polite note to a colleague with three things to do. Use the Sie form.",
+    "check": [
+     "Does each instruction start with the verb followed by Sie?",
+     "Are Sie and Ihr written with a capital letter?",
+     "Did you use bitte at least once?"
+    ],
+    "model": "Liebe Frau Lang, ich bin morgen nicht im Büro. Bitte schreiben Sie Herrn Koch eine E-Mail. Öffnen Sie bitte auch die Briefe. Mein Schlüssel ist auf dem Tisch. Vielen Dank! Viele Grüße, Jan Berg"
+   }
+  },
+  {
+   "id": "a1-8",
+   "level": "A1",
+   "number": 8,
+   "title": "The weekend",
+   "goal": "Say what you did.",
+   "grammar": [
+    {
+     "heading": "The perfect tense",
+     "text": "In conversation, Germans mostly use the perfect to talk about the past. Put haben in second place and the participle at the end. Regular verbs take ge- and -t. Irregular ones often take ge- and -en, and many change their vowel.",
+     "table": [
+      [
+       "verb",
+       "participle",
+       "sentence"
+      ],
+      [
+       "spielen",
+       "gespielt",
+       "Wir haben Fußball gespielt."
+      ],
+      [
+       "arbeiten",
+       "gearbeitet",
+       "Er hat gestern gearbeitet."
+      ],
+      [
+       "trinken",
+       "getrunken",
+       "Ich habe Tee getrunken."
+      ],
+      [
+       "einkaufen",
+       "eingekauft",
+       "Sie hat eingekauft."
+      ],
+      [
+       "besuchen",
+       "besucht",
+       "Ich habe Oma besucht."
+      ]
+     ],
+     "examples": [
+      [
+       "Was hast du gemacht?",
+       "What did you do?"
+      ],
+      [
+       "Ich habe einen Film gesehen.",
+       "I saw a film."
+      ]
+     ]
+    },
+    {
+     "heading": "Some verbs use sein",
+     "text": "Verbs of movement from one place to another use sein instead of haben. Bleiben (to stay) does too. Verbs that start with be-, ver- or er- have no ge-.",
+     "table": [],
+     "examples": [
+      [
+       "Ich bin ins Kino gegangen.",
+       "I went to the cinema."
+      ],
+      [
+       "Wir sind nach Köln gefahren.",
+       "We went to Cologne."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "id": "noun-wochenende",
+     "lemma": "Wochenende",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Wochenenden",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "weekend",
+     "level": "A1"
+    },
+    {
+     "id": "noun-kino",
+     "lemma": "Kino",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Kinos",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "cinema",
+     "level": "A1"
+    },
+    {
+     "id": "noun-film",
+     "lemma": "Film",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Filme",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "film, movie",
+     "level": "A1"
+    },
+    {
+     "id": "noun-party",
+     "lemma": "Party",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Partys",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "party",
+     "level": "A1"
+    },
+    {
+     "id": "noun-wetter",
+     "lemma": "Wetter",
+     "pos": "noun",
+     "article": "das",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "weather",
+     "level": "A1"
+    },
+    {
+     "id": "noun-foto",
+     "lemma": "Foto",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Fotos",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "photo",
+     "level": "A1"
+    },
+    {
+     "id": "noun-musik",
+     "lemma": "Musik",
+     "pos": "noun",
+     "article": "die",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "music",
+     "level": "A1"
+    },
+    {
+     "id": "noun-see",
+     "lemma": "See",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Seen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "lake",
+     "level": "A1"
+    },
+    {
+     "id": "verb-spielen",
+     "lemma": "spielen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to play",
+     "level": "A1"
+    },
+    {
+     "id": "verb-tanzen",
+     "lemma": "tanzen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to dance",
+     "level": "A1"
+    },
+    {
+     "id": "verb-besuchen",
+     "lemma": "besuchen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to visit",
+     "level": "A1"
+    },
+    {
+     "id": "verb-kochen",
+     "lemma": "kochen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to cook",
+     "level": "A1"
+    },
+    {
+     "id": "verb-treffen",
+     "lemma": "treffen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "to meet",
+     "level": "A1"
+    },
+    {
+     "id": "other-gestern",
+     "lemma": "gestern",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "yesterday",
+     "level": "A1"
+    },
+    {
+     "id": "other-nicht",
+     "lemma": "nicht",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "not",
+     "level": "A1"
+    },
+    {
+     "id": "other-schön",
+     "lemma": "schön",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "beautiful",
+     "level": "A1"
+    },
+    {
+     "id": "other-müde",
+     "lemma": "müde",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "tired",
+     "level": "A1"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "prompt": "Wir haben Musik ___.",
+     "hint": "hören",
+     "answer": "gehört",
+     "why": "Hören is regular: ge- and -t."
+    },
+    {
+     "type": "gap",
+     "prompt": "Ich habe einen Kaffee ___.",
+     "hint": "trinken",
+     "answer": "getrunken",
+     "why": "Trinken is irregular: getrunken."
+    },
+    {
+     "type": "choose",
+     "prompt": "Lena ___ nach Rom gefahren.",
+     "options": [
+      "ist",
+      "hat",
+      "kann"
+     ],
+     "answer": "ist",
+     "why": "Fahren is a movement to another place, so it uses sein."
+    },
+    {
+     "type": "choose",
+     "prompt": "Wir ___ gestern lange getanzt.",
+     "options": [
+      "haben",
+      "sind",
+      "waren"
+     ],
+     "answer": "haben",
+     "why": "Tanzen here is an activity, not a trip to another place."
+    },
+    {
+     "type": "gap",
+     "prompt": "Ich habe meine Tante ___.",
+     "hint": "besuchen",
+     "answer": "besucht",
+     "why": "Verbs with be- have no ge-."
+    },
+    {
+     "type": "choose",
+     "prompt": "Er hat im Supermarkt ___.",
+     "options": [
+      "eingekauft",
+      "geeinkauft",
+      "einkauft"
+     ],
+     "answer": "eingekauft",
+     "why": "In separable verbs, ge- goes in the middle."
+    },
+    {
+     "type": "order",
+     "prompt": "Yesterday I went to the cinema.",
+     "answer": "Gestern bin ich ins Kino gegangen.",
+     "accept": [
+      "Gestern bin ich ins Kino gegangen."
+     ],
+     "why": "Time first, then the verb, and the participle at the end."
+    },
+    {
+     "type": "order",
+     "prompt": "What did you do at the weekend?",
+     "answer": "Was hast du am Wochenende gemacht?",
+     "accept": [
+      "Was hast du am Wochenende gemacht?"
+     ],
+     "why": "The participle goes to the end."
+    }
+   ],
+   "reading": {
+    "title": "Mein Wochenende",
+    "text": [
+     "Am Samstag habe ich lange geschlafen. Dann habe ich mit meiner Schwester gefrühstückt. Das Wetter war schön, und wir sind mit dem Fahrrad zum See gefahren.",
+     "Dort haben wir Freunde getroffen. Wir haben Fotos gemacht und Musik gehört. Am Abend haben wir zusammen gekocht.",
+     "Am Sonntag hat es geregnet. Ich bin zu Hause geblieben und habe ein Buch gelesen. Am Abend war ich müde und bin früh ins Bett gegangen."
+    ],
+    "help": [
+     [
+      "war",
+      "was"
+     ],
+     [
+      "dort",
+      "there"
+     ],
+     [
+      "es hat geregnet",
+      "it rained"
+     ],
+     [
+      "zu Hause",
+      "at home"
+     ]
+    ],
+    "questions": [
+     {
+      "prompt": "How did they get to the lake?",
+      "options": [
+       "By bicycle",
+       "By car",
+       "On foot"
+      ],
+      "answer": "By bicycle"
+     },
+     {
+      "prompt": "What did they do on Saturday evening?",
+      "options": [
+       "They cooked together",
+       "They read",
+       "They went to the cinema"
+      ],
+      "answer": "They cooked together"
+     },
+     {
+      "prompt": "Why did the person stay at home on Sunday?",
+      "options": [
+       "It rained",
+       "Friends came to visit",
+       "There was work to do"
+      ],
+      "answer": "It rained"
+     }
+    ]
+   },
+   "writing": {
+    "task": "Write six sentences about your last weekend. Use at least one verb with sein.",
+    "check": [
+     "Is each participle at the end?",
+     "Did you use sein with gehen, fahren and bleiben?",
+     "Did you leave out ge- in verbs such as besucht?"
+    ],
+    "model": "Am Samstag habe ich eingekauft. Dann habe ich gekocht. Am Abend bin ich ins Kino gegangen. Der Film war gut. Am Sonntag habe ich meine Eltern besucht. Wir haben Kaffee getrunken und Fotos gemacht."
+   }
   }
  ]
 }

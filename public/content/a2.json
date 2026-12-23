@@ -1,0 +1,3462 @@
+{
+ "level": "A2",
+ "version": "6ab898ce",
+ "sources": [
+  {
+   "id": "german-nouns",
+   "name": "german-nouns by Gregor Weichbrodt, from Wiktionary",
+   "url": "https://github.com/gambolputty/german-nouns",
+   "licence": "CC BY-SA 4.0",
+   "usedFor": "Articles and plural forms"
+  }
+ ],
+ "modules": [
+  {
+   "id": "a2-1",
+   "level": "A2",
+   "number": 1,
+   "title": "Life so far",
+   "goal": "Talk about your past and the important moments in your life.",
+   "grammar": [
+    {
+     "heading": "Haben or sein in the perfect",
+     "text": "Use sein with verbs of movement (gehen, fahren, fliegen), with verbs of change (aufwachen, werden, sterben), and with bleiben, passieren and sein. Use haben with all other verbs.",
+     "table": [
+      [
+       "verb",
+       "perfect"
+      ],
+      [
+       "werden",
+       "Sie ist Ärztin geworden."
+      ],
+      [
+       "umziehen",
+       "Wir sind umgezogen."
+      ],
+      [
+       "studieren",
+       "Er hat Chemie studiert."
+      ],
+      [
+       "bekommen",
+       "Ich habe einen Brief bekommen."
+      ]
+     ],
+     "examples": [
+      [
+       "Was ist passiert?",
+       "What happened?"
+      ],
+      [
+       "Ich bin in Wien geblieben.",
+       "I stayed in Vienna."
+      ]
+     ]
+    },
+    {
+     "heading": "War and hatte",
+     "text": "With sein and haben, use the simple past instead of the perfect, even in conversation. Ich and er have the same form.",
+     "table": [
+      [
+       "",
+       "sein",
+       "haben"
+      ],
+      [
+       "ich, er, sie, es",
+       "war",
+       "hatte"
+      ],
+      [
+       "du",
+       "warst",
+       "hattest"
+      ],
+      [
+       "wir, sie, Sie",
+       "waren",
+       "hatten"
+      ],
+      [
+       "ihr",
+       "wart",
+       "hattet"
+      ]
+     ],
+     "examples": [
+      [
+       "Früher hatte ich lange Haare.",
+       "I used to have long hair."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "id": "noun-kindheit",
+     "lemma": "Kindheit",
+     "pos": "noun",
+     "article": "die",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "childhood",
+     "level": "A2"
+    },
+    {
+     "id": "noun-beruf",
+     "lemma": "Beruf",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Berufe",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "job, profession",
+     "level": "A2"
+    },
+    {
+     "id": "noun-studium",
+     "lemma": "Studium",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Studien",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "university studies",
+     "level": "A2"
+    },
+    {
+     "id": "noun-prüfung",
+     "lemma": "Prüfung",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Prüfungen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "exam",
+     "level": "A2"
+    },
+    {
+     "id": "noun-hochzeit",
+     "lemma": "Hochzeit",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Hochzeiten",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "wedding",
+     "level": "A2"
+    },
+    {
+     "id": "noun-umzug",
+     "lemma": "Umzug",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Umzüge",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "house move",
+     "level": "A2"
+    },
+    {
+     "id": "noun-geburtstag",
+     "lemma": "Geburtstag",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Geburtstage",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "birthday",
+     "level": "A2"
+    },
+    {
+     "id": "noun-ausland",
+     "lemma": "Ausland",
+     "pos": "noun",
+     "article": "das",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "foreign countries",
+     "level": "A2"
+    },
+    {
+     "id": "noun-erinnerung",
+     "lemma": "Erinnerung",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Erinnerungen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "memory",
+     "level": "A2"
+    },
+    {
+     "id": "verb-umziehen",
+     "lemma": "umziehen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "ist umgezogen",
+     "meaning": "to move house",
+     "level": "A2"
+    },
+    {
+     "id": "verb-werden",
+     "lemma": "werden",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "ist geworden",
+     "meaning": "to become",
+     "level": "A2"
+    },
+    {
+     "id": "verb-bleiben",
+     "lemma": "bleiben",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "ist geblieben",
+     "meaning": "to stay",
+     "level": "A2"
+    },
+    {
+     "id": "verb-passieren",
+     "lemma": "passieren",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "ist passiert",
+     "meaning": "to happen",
+     "level": "A2"
+    },
+    {
+     "id": "verb-bekommen",
+     "lemma": "bekommen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat bekommen",
+     "meaning": "to get, to receive",
+     "level": "A2"
+    },
+    {
+     "id": "verb-studieren",
+     "lemma": "studieren",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat studiert",
+     "meaning": "to study at university",
+     "level": "A2"
+    },
+    {
+     "id": "other-früher",
+     "lemma": "früher",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "in the past",
+     "level": "A2"
+    },
+    {
+     "id": "other-zuerst",
+     "lemma": "zuerst",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "first",
+     "level": "A2"
+    },
+    {
+     "id": "other-danach",
+     "lemma": "danach",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "after that",
+     "level": "A2"
+    },
+    {
+     "id": "other-plötzlich",
+     "lemma": "plötzlich",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "suddenly",
+     "level": "A2"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "Wir ___ 2019 nach Bremen umgezogen.",
+     "options": [
+      "sind",
+      "haben",
+      "müssen"
+     ],
+     "answer": "sind",
+     "why": "Umziehen is a movement to another place, so it uses sein."
+    },
+    {
+     "type": "choose",
+     "prompt": "Er ___ zwei Jahre in Graz studiert.",
+     "options": [
+      "hat",
+      "ist",
+      "war"
+     ],
+     "answer": "hat",
+     "why": "Studieren is neither a movement nor a change, so it uses haben."
+    },
+    {
+     "type": "gap",
+     "prompt": "Meine Schwester ist Lehrerin ___.",
+     "hint": "werden",
+     "answer": "geworden",
+     "why": "The participle of werden is geworden."
+    },
+    {
+     "type": "gap",
+     "prompt": "Früher ___ wir einen Hund.",
+     "hint": "haben (past)",
+     "answer": "hatten",
+     "why": "Wir hatten is the simple past of haben."
+    },
+    {
+     "type": "gap",
+     "prompt": "Wo ___ du gestern?",
+     "hint": "sein (past)",
+     "answer": "warst",
+     "why": "Du warst is the simple past of sein."
+    },
+    {
+     "type": "choose",
+     "prompt": "Ich habe zum Geburtstag ein Buch ___.",
+     "options": [
+      "bekommen",
+      "gebekommen",
+      "bekommt"
+     ],
+     "answer": "bekommen",
+     "why": "Verbs with be- have no ge- in the participle."
+    },
+    {
+     "type": "order",
+     "prompt": "After that I stayed at home.",
+     "answer": "Danach bin ich zu Hause geblieben.",
+     "accept": [
+      "Danach bin ich zu Hause geblieben."
+     ],
+     "why": "Danach is first, the verb second and the participle last."
+    },
+    {
+     "type": "order",
+     "prompt": "What happened yesterday?",
+     "answer": "Was ist gestern passiert?",
+     "accept": [
+      "Was ist gestern passiert?"
+     ],
+     "why": "Passieren uses sein, and the participle goes to the end."
+    }
+   ],
+   "reading": {
+    "title": "Von Lissabon nach Leipzig",
+    "text": [
+     "Ich bin in Lissabon geboren. Meine Kindheit war schön, denn wir hatten ein Haus am Meer. Nach der Schule habe ich in Porto Biologie studiert.",
+     "2016 bin ich für ein Jahr nach Deutschland gegangen. Zuerst war alles schwer. Ich hatte keine Freunde und mein Deutsch war schlecht. Dann habe ich im Chor Peter kennengelernt. Aus einem Jahr sind viele Jahre geworden.",
+     "2020 haben wir geheiratet. Die Hochzeit war klein, aber wunderschön. Seit letztem Jahr arbeite ich an einer Schule in Leipzig. Ich bin Lehrerin geworden, wie meine Mutter."
+    ],
+    "help": [
+     [
+      "ich bin geboren",
+      "I was born"
+     ],
+     [
+      "das Meer",
+      "sea"
+     ],
+     [
+      "schwer",
+      "difficult"
+     ],
+     [
+      "der Chor",
+      "choir"
+     ],
+     [
+      "kennenlernen",
+      "to get to know"
+     ],
+     [
+      "heiraten",
+      "to marry"
+     ]
+    ],
+    "questions": [
+     {
+      "prompt": "How long did she plan to stay in Germany at first?",
+      "options": [
+       "One year",
+       "Four years",
+       "For ever"
+      ],
+      "answer": "One year"
+     },
+     {
+      "prompt": "Where did she meet Peter?",
+      "options": [
+       "In the choir",
+       "At university",
+       "At school"
+      ],
+      "answer": "In the choir"
+     },
+     {
+      "prompt": "What do she and her mother have in common?",
+      "options": [
+       "They both became teachers",
+       "They both studied biology",
+       "They both live in Leipzig"
+      ],
+      "answer": "They both became teachers"
+     }
+    ]
+   },
+   "writing": {
+    "task": "Write a short life story in seven or eight sentences, your own or an invented one. Include a move, a job or course, and one important day.",
+    "check": [
+     "Did you use sein with movement and change?",
+     "Did you use war and hatte instead of the perfect?",
+     "Did you connect the steps with zuerst, dann and danach?"
+    ],
+    "model": "Ich bin in Riga geboren. Meine Kindheit war schön. Nach der Schule bin ich nach Kiel gezogen. Zuerst war ich oft allein. Dann habe ich einen Kurs gemacht und viele Leute kennengelernt. Danach bin ich Koch geworden. 2022 habe ich geheiratet. Das war ein wunderbarer Tag."
+   }
+  },
+  {
+   "id": "a2-2",
+   "level": "A2",
+   "number": 2,
+   "title": "Friends and gifts",
+   "goal": "Say who gets something, what you like and how you feel.",
+   "grammar": [
+    {
+     "heading": "The dative for the person who receives",
+     "text": "With verbs such as geben, schenken and zeigen, the person who receives is in the dative and the thing is in the accusative. The person usually comes first.",
+     "table": [
+      [
+       "nominative",
+       "accusative",
+       "dative"
+      ],
+      [
+       "ich",
+       "mich",
+       "mir"
+      ],
+      [
+       "du",
+       "dich",
+       "dir"
+      ],
+      [
+       "er",
+       "ihn",
+       "ihm"
+      ],
+      [
+       "sie (she)",
+       "sie",
+       "ihr"
+      ],
+      [
+       "es",
+       "es",
+       "ihm"
+      ],
+      [
+       "wir",
+       "uns",
+       "uns"
+      ],
+      [
+       "ihr",
+       "euch",
+       "euch"
+      ],
+      [
+       "sie, Sie",
+       "sie, Sie",
+       "ihnen, Ihnen"
+      ]
+     ],
+     "examples": [
+      [
+       "Ich schenke meinem Bruder ein Buch.",
+       "I am giving my brother a book."
+      ],
+      [
+       "Kannst du mir das Foto zeigen?",
+       "Can you show me the photo?"
+      ]
+     ]
+    },
+    {
+     "heading": "Verbs that always take the dative",
+     "text": "Helfen, danken, gefallen, gehören, schmecken and passen take the dative. With gefallen, the thing you like is the subject.",
+     "table": [],
+     "examples": [
+      [
+       "Die Lampe gefällt mir.",
+       "I like the lamp."
+      ],
+      [
+       "Das Fahrrad gehört ihr.",
+       "The bicycle belongs to her."
+      ],
+      [
+       "Mir ist kalt.",
+       "I am cold."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "id": "noun-geschenk",
+     "lemma": "Geschenk",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Geschenke",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "present",
+     "level": "A2"
+    },
+    {
+     "id": "noun-feier",
+     "lemma": "Feier",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Feiern",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "celebration",
+     "level": "A2"
+    },
+    {
+     "id": "noun-einladung",
+     "lemma": "Einladung",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Einladungen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "invitation",
+     "level": "A2"
+    },
+    {
+     "id": "noun-gast",
+     "lemma": "Gast",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Gäste",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "guest",
+     "level": "A2"
+    },
+    {
+     "id": "noun-blume",
+     "lemma": "Blume",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Blumen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "flower",
+     "level": "A2"
+    },
+    {
+     "id": "noun-kuchen",
+     "lemma": "Kuchen",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Kuchen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "cake",
+     "level": "A2"
+    },
+    {
+     "id": "noun-karte",
+     "lemma": "Karte",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Karten",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "card",
+     "level": "A2"
+    },
+    {
+     "id": "noun-idee",
+     "lemma": "Idee",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Ideen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "idea",
+     "level": "A2"
+    },
+    {
+     "id": "noun-überraschung",
+     "lemma": "Überraschung",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Überraschungen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "surprise",
+     "level": "A2"
+    },
+    {
+     "id": "verb-schenken",
+     "lemma": "schenken",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat geschenkt",
+     "meaning": "to give as a present",
+     "level": "A2"
+    },
+    {
+     "id": "verb-geben",
+     "lemma": "geben",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat gegeben",
+     "meaning": "to give",
+     "level": "A2"
+    },
+    {
+     "id": "verb-zeigen",
+     "lemma": "zeigen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat gezeigt",
+     "meaning": "to show",
+     "level": "A2"
+    },
+    {
+     "id": "verb-gefallen",
+     "lemma": "gefallen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat gefallen",
+     "meaning": "to please",
+     "level": "A2"
+    },
+    {
+     "id": "verb-gehören",
+     "lemma": "gehören",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat gehört",
+     "meaning": "to belong to",
+     "level": "A2"
+    },
+    {
+     "id": "verb-schmecken",
+     "lemma": "schmecken",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat geschmeckt",
+     "meaning": "to taste good",
+     "level": "A2"
+    },
+    {
+     "id": "verb-danken",
+     "lemma": "danken",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat gedankt",
+     "meaning": "to thank",
+     "level": "A2"
+    },
+    {
+     "id": "other-herzlich",
+     "lemma": "herzlich",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "warm (of feelings)",
+     "level": "A2"
+    },
+    {
+     "id": "other-vielleicht",
+     "lemma": "vielleicht",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "maybe",
+     "level": "A2"
+    },
+    {
+     "id": "other-leider",
+     "lemma": "leider",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "unfortunately",
+     "level": "A2"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "prompt": "Der Kuchen schmeckt ___ sehr gut.",
+     "hint": "me",
+     "answer": "mir",
+     "why": "Schmecken takes the dative: mir."
+    },
+    {
+     "type": "gap",
+     "prompt": "Wir helfen ___ gern, Frau Roth.",
+     "hint": "you (polite)",
+     "answer": "Ihnen",
+     "why": "Helfen takes the dative, and the polite form has a capital letter."
+    },
+    {
+     "type": "choose",
+     "prompt": "Ich schenke ___ Mutter Blumen.",
+     "options": [
+      "meiner",
+      "meine",
+      "meinen"
+     ],
+     "answer": "meiner",
+     "why": "The person who receives is in the dative: meiner Mutter."
+    },
+    {
+     "type": "choose",
+     "prompt": "Er gibt dem Kind ___ Ball.",
+     "options": [
+      "einen",
+      "einem",
+      "ein"
+     ],
+     "answer": "einen",
+     "why": "The thing is in the accusative, and Ball is masculine."
+    },
+    {
+     "type": "choose",
+     "prompt": "Gefallen ___ die Schuhe?",
+     "options": [
+      "dir",
+      "dich",
+      "du"
+     ],
+     "answer": "dir",
+     "why": "Gefallen takes the dative: dir."
+    },
+    {
+     "type": "gap",
+     "prompt": "Ist das Pauls Jacke? Ja, sie gehört ___.",
+     "hint": "him",
+     "answer": "ihm",
+     "why": "Gehören takes the dative: ihm."
+    },
+    {
+     "type": "order",
+     "prompt": "Will you show me your new bicycle?",
+     "answer": "Zeigst du mir dein neues Fahrrad?",
+     "accept": [
+      "Zeigst du mir dein neues Fahrrad?"
+     ],
+     "why": "The person (mir) comes before the thing."
+    },
+    {
+     "type": "order",
+     "prompt": "We thank you for the invitation.",
+     "answer": "Wir danken euch für die Einladung.",
+     "accept": [
+      "Wir danken euch für die Einladung."
+     ],
+     "why": "Danken takes the dative: euch."
+    }
+   ],
+   "reading": {
+    "title": "Was schenken wir Karin?",
+    "text": [
+     "Tom: Karin hat am Samstag Geburtstag. Was schenken wir ihr?",
+     "Eva: Vielleicht Blumen? Blumen gefallen ihr immer.",
+     "Tom: Die hat sie letztes Jahr schon bekommen. Und ein Buch?",
+     "Eva: Ihr Mann hat mir gesagt, sie hat gerade wenig Zeit zum Lesen. Aber sie kocht gern. Wir können ihr einen Kochkurs schenken!",
+     "Tom: Tolle Idee! Das kostet aber sicher viel.",
+     "Eva: Wir fragen Ben und Lisa. Zu viert ist es nicht so teuer.",
+     "Tom: Gut. Ich schreibe ihnen heute Abend. Und ich backe einen Kuchen."
+    ],
+    "help": [
+     [
+      "immer",
+      "always"
+     ],
+     [
+      "gerade",
+      "at the moment"
+     ],
+     [
+      "toll",
+      "great"
+     ],
+     [
+      "zu viert",
+      "as a group of four"
+     ],
+     [
+      "backen",
+      "to bake"
+     ]
+    ],
+    "questions": [
+     {
+      "prompt": "Why do they not buy flowers?",
+      "options": [
+       "Karin got flowers last year",
+       "Karin does not like flowers",
+       "Flowers are too expensive"
+      ],
+      "answer": "Karin got flowers last year"
+     },
+     {
+      "prompt": "What present do they choose?",
+      "options": [
+       "A cooking course",
+       "A book",
+       "A cake"
+      ],
+      "answer": "A cooking course"
+     },
+     {
+      "prompt": "Why do they ask Ben and Lisa?",
+      "options": [
+       "To share the cost",
+       "To bake the cake",
+       "To invite them to the course"
+      ],
+      "answer": "To share the cost"
+     }
+    ]
+   },
+   "writing": {
+    "task": "A friend has invited you to a birthday party. Reply in five or six sentences. Say thank you, say whether you can come, and offer to bring something.",
+    "check": [
+     "Is the person who receives something in the dative?",
+     "Did you use mir, dir or euch after danken, helfen or gefallen?",
+     "Did you begin with a greeting and end with one?"
+    ],
+    "model": "Liebe Karin, ich danke dir für die Einladung. Ich komme sehr gern! Kann ich dir bei der Feier helfen? Ich bringe euch einen Salat mit. Leider muss ich um elf Uhr gehen, denn ich arbeite am Sonntag. Liebe Grüße, Mona"
+   }
+  },
+  {
+   "id": "a2-3",
+   "level": "A2",
+   "number": 3,
+   "title": "Moving in",
+   "goal": "Say where things are and where you put them.",
+   "grammar": [
+    {
+     "heading": "Wohin or wo",
+     "text": "Nine prepositions take two cases: an, auf, hinter, in, neben, über, unter, vor, zwischen. Use the accusative for movement to a place (wohin) and the dative for a position (wo).",
+     "table": [
+      [
+       "wohin: accusative",
+       "wo: dative"
+      ],
+      [
+       "Ich hänge das Bild an die Wand.",
+       "Das Bild hängt an der Wand."
+      ],
+      [
+       "Sie geht in den Garten.",
+       "Sie ist im Garten."
+      ],
+      [
+       "Er legt das Buch auf den Tisch.",
+       "Das Buch liegt auf dem Tisch."
+      ]
+     ],
+     "examples": [
+      [
+       "Stell die Lampe neben das Sofa!",
+       "Put the lamp next to the sofa!"
+      ],
+      [
+       "Die Katze schläft unter dem Bett.",
+       "The cat is sleeping under the bed."
+      ]
+     ]
+    },
+    {
+     "heading": "Put and be, standing or lying",
+     "text": "Stellen, legen and setzen describe the action and take an object. Stehen, liegen and sitzen describe the result.",
+     "table": [
+      [
+       "action",
+       "position"
+      ],
+      [
+       "stellen (upright)",
+       "stehen"
+      ],
+      [
+       "legen (flat)",
+       "liegen"
+      ],
+      [
+       "setzen (seated)",
+       "sitzen"
+      ],
+      [
+       "hängen",
+       "hängen"
+      ]
+     ],
+     "examples": [
+      [
+       "Ich stelle die Flasche in den Schrank.",
+       "I put the bottle in the cupboard."
+      ],
+      [
+       "Die Flasche steht im Schrank.",
+       "The bottle is in the cupboard."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "id": "noun-möbel",
+     "lemma": "Möbel",
+     "pos": "noun",
+     "article": "die",
+     "plural": null,
+     "pluralOnly": true,
+     "forms": null,
+     "meaning": "furniture",
+     "level": "A2"
+    },
+    {
+     "id": "noun-schrank",
+     "lemma": "Schrank",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Schränke",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "cupboard",
+     "level": "A2"
+    },
+    {
+     "id": "noun-regal",
+     "lemma": "Regal",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Regale",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "shelf",
+     "level": "A2"
+    },
+    {
+     "id": "noun-sofa",
+     "lemma": "Sofa",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Sofas",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "sofa",
+     "level": "A2"
+    },
+    {
+     "id": "noun-teppich",
+     "lemma": "Teppich",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Teppiche",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "carpet",
+     "level": "A2"
+    },
+    {
+     "id": "noun-lampe",
+     "lemma": "Lampe",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Lampen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "lamp",
+     "level": "A2"
+    },
+    {
+     "id": "noun-wand",
+     "lemma": "Wand",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Wände",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "wall",
+     "level": "A2"
+    },
+    {
+     "id": "noun-boden",
+     "lemma": "Boden",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Böden",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "floor",
+     "level": "A2"
+    },
+    {
+     "id": "noun-ecke",
+     "lemma": "Ecke",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Ecken",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "corner",
+     "level": "A2"
+    },
+    {
+     "id": "noun-miete",
+     "lemma": "Miete",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Mieten",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "rent",
+     "level": "A2"
+    },
+    {
+     "id": "noun-nachbar",
+     "lemma": "Nachbar",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Nachbarn",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "neighbour (male)",
+     "level": "A2"
+    },
+    {
+     "id": "verb-stellen",
+     "lemma": "stellen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat gestellt",
+     "meaning": "to put (upright)",
+     "level": "A2"
+    },
+    {
+     "id": "verb-legen",
+     "lemma": "legen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat gelegt",
+     "meaning": "to put (flat)",
+     "level": "A2"
+    },
+    {
+     "id": "verb-hängen",
+     "lemma": "hängen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat gehängt",
+     "meaning": "to hang something up",
+     "level": "A2"
+    },
+    {
+     "id": "verb-stehen",
+     "lemma": "stehen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat gestanden",
+     "meaning": "to stand",
+     "level": "A2"
+    },
+    {
+     "id": "verb-liegen",
+     "lemma": "liegen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat gelegen",
+     "meaning": "to lie",
+     "level": "A2"
+    },
+    {
+     "id": "other-zwischen",
+     "lemma": "zwischen",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "between",
+     "level": "A2"
+    },
+    {
+     "id": "other-hinter",
+     "lemma": "hinter",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "behind",
+     "level": "A2"
+    },
+    {
+     "id": "other-bequem",
+     "lemma": "bequem",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "comfortable",
+     "level": "A2"
+    },
+    {
+     "id": "other-hell",
+     "lemma": "hell",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "bright",
+     "level": "A2"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choose",
+     "prompt": "Ich stelle den Stuhl neben ___ Tisch.",
+     "options": [
+      "den",
+      "dem",
+      "der"
+     ],
+     "answer": "den",
+     "why": "Stellen is a movement (wohin), so it is accusative."
+    },
+    {
+     "type": "choose",
+     "prompt": "Der Teppich liegt auf ___ Boden.",
+     "options": [
+      "dem",
+      "den",
+      "der"
+     ],
+     "answer": "dem",
+     "why": "Liegen is a position (wo), so it is dative."
+    },
+    {
+     "type": "gap",
+     "prompt": "Das Bild hängt an ___ Wand.",
+     "hint": "the",
+     "answer": "der",
+     "why": "Position, and Wand is feminine: dative der."
+    },
+    {
+     "type": "gap",
+     "prompt": "Er hängt das Bild an ___ Wand.",
+     "hint": "the",
+     "answer": "die",
+     "why": "Movement, and Wand is feminine: accusative die."
+    },
+    {
+     "type": "choose",
+     "prompt": "Das Buch ___ auf dem Regal.",
+     "options": [
+      "liegt",
+      "legt",
+      "stellt"
+     ],
+     "answer": "liegt",
+     "why": "This is a position, not an action."
+    },
+    {
+     "type": "gap",
+     "prompt": "Ich ___ die Zeitung auf das Sofa.",
+     "hint": "to put (flat)",
+     "answer": "lege",
+     "why": "Legen is the action for flat things."
+    },
+    {
+     "type": "order",
+     "prompt": "Where do we put the cupboard?",
+     "answer": "Wohin stellen wir den Schrank?",
+     "accept": [
+      "Wohin stellen wir den Schrank?"
+     ],
+     "why": "Wohin asks about the direction, and den Schrank is the object."
+    },
+    {
+     "type": "order",
+     "prompt": "The lamp is between the bed and the window.",
+     "answer": "Die Lampe steht zwischen dem Bett und dem Fenster.",
+     "accept": [
+      "Die Lampe steht zwischen dem Bett und dem Fenster.",
+      "Die Lampe steht zwischen dem Fenster und dem Bett."
+     ],
+     "why": "Zwischen with a position takes the dative."
+    }
+   ],
+   "reading": {
+    "title": "Die neue Wohnung",
+    "text": [
+     "Hallo Mira, endlich habe ich eine Wohnung gefunden! Sie hat zwei Zimmer und liegt im dritten Stock. Die Miete ist nicht zu hoch, und die Nachbarn sind freundlich.",
+     "Am Samstag haben mir Freunde beim Umzug geholfen. Das Sofa haben wir im Wohnzimmer an die Wand gestellt. Vor dem Sofa liegt jetzt der Teppich von meiner Großmutter. Der große Schrank hat nicht ins Schlafzimmer gepasst. Er steht im Flur.",
+     "Im Schlafzimmer fehlt noch eine Lampe. Zwischen dem Bett und der Tür ist noch Platz für ein Regal. Kommst du bald und hilfst mir beim Aussuchen? Dein Emil"
+    ],
+    "help": [
+     [
+      "endlich",
+      "finally"
+     ],
+     [
+      "im dritten Stock",
+      "on the third floor"
+     ],
+     [
+      "der Flur",
+      "hallway"
+     ],
+     [
+      "fehlen",
+      "to be missing"
+     ],
+     [
+      "aussuchen",
+      "to choose"
+     ]
+    ],
+    "questions": [
+     {
+      "prompt": "Why is the cupboard in the hallway?",
+      "options": [
+       "It did not fit in the bedroom",
+       "It is too old",
+       "The neighbours wanted it there"
+      ],
+      "answer": "It did not fit in the bedroom"
+     },
+     {
+      "prompt": "Where is the carpet?",
+      "options": [
+       "In front of the sofa",
+       "Between the bed and the door",
+       "In the hallway"
+      ],
+      "answer": "In front of the sofa"
+     },
+     {
+      "prompt": "What does Emil want Mira to do?",
+      "options": [
+       "Help him choose things",
+       "Lend him a lamp",
+       "Help him move on Saturday"
+      ],
+      "answer": "Help him choose things"
+     }
+    ]
+   },
+   "writing": {
+    "task": "Describe one room in your home in six sentences. Say where each thing is. Then say what you want to change and where you want to put it.",
+    "check": [
+     "Did you use the dative for positions?",
+     "Did you use the accusative after stellen, legen and hängen?",
+     "Did you use at least four different prepositions?"
+    ],
+    "model": "Mein Zimmer ist klein und hell. Das Bett steht unter dem Fenster. Neben dem Bett steht ein Regal. An der Wand hängt ein Bild. Auf dem Boden liegt ein Teppich. Ich möchte das Regal in die Ecke stellen und eine Lampe auf den Tisch stellen."
+   }
+  },
+  {
+   "id": "a2-4",
+   "level": "A2",
+   "number": 4,
+   "title": "Giving reasons",
+   "goal": "Explain why, and say what you think and when things happen.",
+   "grammar": [
+    {
+     "heading": "The verb goes to the end",
+     "text": "After weil (because), dass (that) and wenn (when, if), the verb with the ending moves to the end of its part. A comma separates the two parts.",
+     "table": [
+      [
+       "main sentence",
+       "second part"
+      ],
+      [
+       "Ich bleibe zu Hause,",
+       "weil ich krank bin."
+      ],
+      [
+       "Ich glaube,",
+       "dass er recht hat."
+      ],
+      [
+       "Ruf mich an,",
+       "wenn du Zeit hast."
+      ]
+     ],
+     "examples": [
+      [
+       "Er kommt nicht, weil er arbeiten muss.",
+       "He isn’t coming because he has to work."
+      ],
+      [
+       "Es ist schade, dass du nicht mitkommst.",
+       "It’s a pity that you aren’t coming along."
+      ]
+     ]
+    },
+    {
+     "heading": "When the second part comes first",
+     "text": "If the part with wenn, weil or dass comes first, the main verb follows directly after the comma. Denn also means because, but it does not change the word order.",
+     "table": [],
+     "examples": [
+      [
+       "Wenn es regnet, bleiben wir hier.",
+       "If it rains, we’ll stay here."
+      ],
+      [
+       "Ich bleibe hier, denn es regnet.",
+       "I’m staying here because it’s raining."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "id": "noun-grund",
+     "lemma": "Grund",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Gründe",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "reason",
+     "level": "A2"
+    },
+    {
+     "id": "noun-termin",
+     "lemma": "Termin",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Termine",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "appointment",
+     "level": "A2"
+    },
+    {
+     "id": "noun-meinung",
+     "lemma": "Meinung",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Meinungen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "opinion",
+     "level": "A2"
+    },
+    {
+     "id": "noun-problem",
+     "lemma": "Problem",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Probleme",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "problem",
+     "level": "A2"
+    },
+    {
+     "id": "noun-verspätung",
+     "lemma": "Verspätung",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Verspätungen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "delay",
+     "level": "A2"
+    },
+    {
+     "id": "noun-verkehr",
+     "lemma": "Verkehr",
+     "pos": "noun",
+     "article": "der",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "traffic",
+     "level": "A2"
+    },
+    {
+     "id": "noun-regen",
+     "lemma": "Regen",
+     "pos": "noun",
+     "article": "der",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "rain",
+     "level": "A2"
+    },
+    {
+     "id": "noun-stress",
+     "lemma": "Stress",
+     "pos": "noun",
+     "article": "der",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "stress",
+     "level": "A2"
+    },
+    {
+     "id": "noun-fehler",
+     "lemma": "Fehler",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Fehler",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "mistake",
+     "level": "A2"
+    },
+    {
+     "id": "verb-glauben",
+     "lemma": "glauben",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat geglaubt",
+     "meaning": "to believe, to think",
+     "level": "A2"
+    },
+    {
+     "id": "verb-hoffen",
+     "lemma": "hoffen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat gehofft",
+     "meaning": "to hope",
+     "level": "A2"
+    },
+    {
+     "id": "verb-vergessen",
+     "lemma": "vergessen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat vergessen",
+     "meaning": "to forget",
+     "level": "A2"
+    },
+    {
+     "id": "verb-anrufen",
+     "lemma": "anrufen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat angerufen",
+     "meaning": "to phone",
+     "level": "A2"
+    },
+    {
+     "id": "verb-absagen",
+     "lemma": "absagen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat abgesagt",
+     "meaning": "to cancel",
+     "level": "A2"
+    },
+    {
+     "id": "other-krank",
+     "lemma": "krank",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "ill",
+     "level": "A2"
+    },
+    {
+     "id": "other-pünktlich",
+     "lemma": "pünktlich",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "on time",
+     "level": "A2"
+    },
+    {
+     "id": "other-sicher",
+     "lemma": "sicher",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "sure",
+     "level": "A2"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "prompt": "Ich lerne Deutsch, weil ich in Wien arbeiten ___.",
+     "hint": "wollen",
+     "answer": "will",
+     "why": "After weil, the modal verb goes to the very end."
+    },
+    {
+     "type": "gap",
+     "prompt": "Er sagt, dass er keine Zeit ___.",
+     "hint": "haben",
+     "answer": "hat",
+     "why": "After dass, the verb goes to the end."
+    },
+    {
+     "type": "choose",
+     "prompt": "Wenn ich müde bin, ___",
+     "options": [
+      "gehe ich ins Bett.",
+      "ich gehe ins Bett.",
+      "ich ins Bett gehe."
+     ],
+     "answer": "gehe ich ins Bett.",
+     "why": "The main verb follows directly after the comma."
+    },
+    {
+     "type": "choose",
+     "prompt": "Ich komme später, ___ der Bus Verspätung hat.",
+     "options": [
+      "weil",
+      "denn",
+      "dass"
+     ],
+     "answer": "weil",
+     "why": "The verb is at the end, so it is weil. Denn keeps normal word order."
+    },
+    {
+     "type": "choose",
+     "prompt": "Ich hoffe, ___ du bald gesund bist.",
+     "options": [
+      "dass",
+      "das",
+      "weil"
+     ],
+     "answer": "dass",
+     "why": "Hoffen is followed by dass, with ss."
+    },
+    {
+     "type": "gap",
+     "prompt": "Ich gehe nicht zur Arbeit, ___ ich bin krank.",
+     "hint": "because",
+     "answer": "denn",
+     "why": "The verb is second here, so it must be denn."
+    },
+    {
+     "type": "order",
+     "prompt": "I’ll call you when I am at home.",
+     "answer": "Ich rufe dich an, wenn ich zu Hause bin.",
+     "accept": [
+      "Ich rufe dich an, wenn ich zu Hause bin."
+     ],
+     "why": "An goes to the end of the first part, bin to the end of the second."
+    },
+    {
+     "type": "order",
+     "prompt": "She thinks that the appointment is tomorrow.",
+     "answer": "Sie glaubt, dass der Termin morgen ist.",
+     "accept": [
+      "Sie glaubt, dass der Termin morgen ist."
+     ],
+     "why": "After dass, the verb goes to the end."
+    }
+   ],
+   "reading": {
+    "title": "Leider muss ich absagen",
+    "text": [
+     "Lieber Herr Sommer,",
+     "leider muss ich unseren Termin heute absagen. Ich kann nicht kommen, weil meine Tochter krank ist. Sie hat seit gestern Fieber, und der Kindergarten nimmt sie nicht, wenn sie krank ist.",
+     "Ich weiß, dass das sehr kurzfristig ist, und es tut mir leid. Haben Sie am Donnerstag Zeit? Mein Mann ist dann zu Hause. Wenn der Donnerstag nicht passt, kann ich auch am Freitag nach 14 Uhr.",
+     "Die Unterlagen schicke ich Ihnen heute per E-Mail, denn Sie brauchen sie sicher bald.",
+     "Mit freundlichen Grüßen, Claudia Berger"
+    ],
+    "help": [
+     [
+      "das Fieber",
+      "fever"
+     ],
+     [
+      "kurzfristig",
+      "at short notice"
+     ],
+     [
+      "es tut mir leid",
+      "I am sorry"
+     ],
+     [
+      "passen",
+      "to suit"
+     ],
+     [
+      "die Unterlagen",
+      "documents"
+     ]
+    ],
+    "questions": [
+     {
+      "prompt": "Why does Frau Berger cancel?",
+      "options": [
+       "Her daughter is ill",
+       "She is ill herself",
+       "Her husband is away"
+      ],
+      "answer": "Her daughter is ill"
+     },
+     {
+      "prompt": "When can she come instead?",
+      "options": [
+       "Thursday, or Friday after two",
+       "Only on Friday morning",
+       "Any day next week"
+      ],
+      "answer": "Thursday, or Friday after two"
+     },
+     {
+      "prompt": "What does she send today?",
+      "options": [
+       "The documents",
+       "A new contract",
+       "Medicine"
+      ],
+      "answer": "The documents"
+     }
+    ]
+   },
+   "writing": {
+    "task": "You cannot come to an appointment tomorrow. Write a polite email. Give the reason, say sorry, and suggest another time.",
+    "check": [
+     "Is the verb at the end after weil, dass and wenn?",
+     "Is there a comma before each of these words?",
+     "Did you use Sie, Ihnen and a formal ending?"
+    ],
+    "model": "Sehr geehrte Frau Busch, leider kann ich morgen nicht kommen, weil ich krank bin. Der Arzt sagt, dass ich zwei Tage im Bett bleiben muss. Es tut mir sehr leid. Haben Sie nächste Woche Zeit? Wenn es Ihnen passt, komme ich am Dienstag um zehn Uhr. Mit freundlichen Grüßen, Milan Novak"
+   }
+  },
+  {
+   "id": "a2-5",
+   "level": "A2",
+   "number": 5,
+   "title": "Better, cheaper, faster",
+   "goal": "Compare things and say what you prefer.",
+   "grammar": [
+    {
+     "heading": "Comparing two things",
+     "text": "Add -er to the adjective, and use als for than. Many short words with a, o or u also get an umlaut. Use so … wie when two things are equal.",
+     "table": [
+      [
+       "basic",
+       "comparative",
+       "superlative"
+      ],
+      [
+       "klein",
+       "kleiner",
+       "am kleinsten"
+      ],
+      [
+       "alt",
+       "älter",
+       "am ältesten"
+      ],
+      [
+       "groß",
+       "größer",
+       "am größten"
+      ],
+      [
+       "gut",
+       "besser",
+       "am besten"
+      ],
+      [
+       "viel",
+       "mehr",
+       "am meisten"
+      ],
+      [
+       "gern",
+       "lieber",
+       "am liebsten"
+      ]
+     ],
+     "examples": [
+      [
+       "Der Zug ist schneller als der Bus.",
+       "The train is faster than the bus."
+      ],
+      [
+       "Mein Zimmer ist so groß wie deins.",
+       "My room is as big as yours."
+      ]
+     ]
+    },
+    {
+     "heading": "The best of all",
+     "text": "Use am … -sten after the verb. Before a noun, use the article and -ste.",
+     "table": [],
+     "examples": [
+      [
+       "Diese Jacke ist am billigsten.",
+       "This jacket is the cheapest."
+      ],
+      [
+       "Das ist das beste Café der Stadt.",
+       "That is the best café in the city."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "id": "noun-kleidung",
+     "lemma": "Kleidung",
+     "pos": "noun",
+     "article": "die",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "clothes",
+     "level": "A2"
+    },
+    {
+     "id": "noun-jacke",
+     "lemma": "Jacke",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Jacken",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "jacket",
+     "level": "A2"
+    },
+    {
+     "id": "noun-hose",
+     "lemma": "Hose",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Hosen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "trousers",
+     "level": "A2"
+    },
+    {
+     "id": "noun-hemd",
+     "lemma": "Hemd",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Hemden",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "shirt",
+     "level": "A2"
+    },
+    {
+     "id": "noun-kleid",
+     "lemma": "Kleid",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Kleider",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "dress",
+     "level": "A2"
+    },
+    {
+     "id": "noun-schuh",
+     "lemma": "Schuh",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Schuhe",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "shoe",
+     "level": "A2"
+    },
+    {
+     "id": "noun-größe",
+     "lemma": "Größe",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Größen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "size",
+     "level": "A2"
+    },
+    {
+     "id": "noun-preis",
+     "lemma": "Preis",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Preise",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "price",
+     "level": "A2"
+    },
+    {
+     "id": "noun-angebot",
+     "lemma": "Angebot",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Angebote",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "offer",
+     "level": "A2"
+    },
+    {
+     "id": "noun-farbe",
+     "lemma": "Farbe",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Farben",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "colour",
+     "level": "A2"
+    },
+    {
+     "id": "noun-qualität",
+     "lemma": "Qualität",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Qualitäten",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "quality",
+     "level": "A2"
+    },
+    {
+     "id": "verb-vergleichen",
+     "lemma": "vergleichen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat verglichen",
+     "meaning": "to compare",
+     "level": "A2"
+    },
+    {
+     "id": "verb-anprobieren",
+     "lemma": "anprobieren",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat anprobiert",
+     "meaning": "to try on",
+     "level": "A2"
+    },
+    {
+     "id": "verb-kosten",
+     "lemma": "kosten",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat gekostet",
+     "meaning": "to cost",
+     "level": "A2"
+    },
+    {
+     "id": "verb-passen",
+     "lemma": "passen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat gepasst",
+     "meaning": "to fit, to suit",
+     "level": "A2"
+    },
+    {
+     "id": "other-billig",
+     "lemma": "billig",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "cheap",
+     "level": "A2"
+    },
+    {
+     "id": "other-teuer",
+     "lemma": "teuer",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "expensive",
+     "level": "A2"
+    },
+    {
+     "id": "other-eng",
+     "lemma": "eng",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "tight",
+     "level": "A2"
+    },
+    {
+     "id": "other-warm",
+     "lemma": "warm",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "warm",
+     "level": "A2"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "prompt": "Mein Bruder ist ___ als ich.",
+     "hint": "alt",
+     "answer": "älter",
+     "why": "Alt gets an umlaut: älter."
+    },
+    {
+     "type": "gap",
+     "prompt": "Welche Schuhe gefallen dir am ___?",
+     "hint": "gut",
+     "answer": "besten",
+     "why": "Gut is irregular: besser, am besten."
+    },
+    {
+     "type": "choose",
+     "prompt": "Die Hose ist teurer ___ das Hemd.",
+     "options": [
+      "als",
+      "wie",
+      "so"
+     ],
+     "answer": "als",
+     "why": "After a comparative, than is als."
+    },
+    {
+     "type": "choose",
+     "prompt": "Heute ist es so warm ___ gestern.",
+     "options": [
+      "wie",
+      "als",
+      "dass"
+     ],
+     "answer": "wie",
+     "why": "Equal things: so … wie."
+    },
+    {
+     "type": "gap",
+     "prompt": "Ich trinke ___ Tee als Kaffee.",
+     "hint": "gern",
+     "answer": "lieber",
+     "why": "Gern, lieber, am liebsten."
+    },
+    {
+     "type": "choose",
+     "prompt": "Im Winter brauche ich eine ___ Jacke.",
+     "options": [
+      "wärmere",
+      "warmer",
+      "am wärmsten"
+     ],
+     "answer": "wärmere",
+     "why": "Before a feminine noun, the comparative also needs the ending -e."
+    },
+    {
+     "type": "order",
+     "prompt": "This dress costs more than the other one.",
+     "answer": "Dieses Kleid kostet mehr als das andere.",
+     "accept": [
+      "Dieses Kleid kostet mehr als das andere."
+     ],
+     "why": "Mehr is the comparative of viel, and than is als."
+    },
+    {
+     "type": "order",
+     "prompt": "Which of you runs the fastest?",
+     "answer": "Wer von euch läuft am schnellsten?",
+     "accept": [
+      "Wer von euch läuft am schnellsten?"
+     ],
+     "why": "Am schnellsten goes to the end."
+    }
+   ],
+   "reading": {
+    "title": "Im Laden oder im Internet?",
+    "text": [
+     "Wir haben drei Leute gefragt: Wo kaufen Sie Ihre Kleidung am liebsten?",
+     "Greta, 34: Ich kaufe lieber im Laden. Dort kann ich alles anprobieren. Im Internet bestelle ich oft die falsche Größe, und das Zurückschicken nervt mich.",
+     "Deniz, 27: Im Internet ist es bequemer und meistens auch billiger. Ich kann die Preise besser vergleichen. Nur Schuhe kaufe ich im Geschäft, denn sie müssen wirklich passen.",
+     "Frau Albers, 71: Ich gehe am liebsten auf den Flohmarkt. Die Sachen sind dort so gut wie neu und viel billiger als im Geschäft. Mein bester Kauf war ein Mantel für acht Euro. Er ist wärmer als mein neuer!"
+    ],
+    "help": [
+     [
+      "der Laden",
+      "shop"
+     ],
+     [
+      "bestellen",
+      "to order"
+     ],
+     [
+      "falsch",
+      "wrong"
+     ],
+     [
+      "zurückschicken",
+      "to send back"
+     ],
+     [
+      "der Flohmarkt",
+      "flea market"
+     ],
+     [
+      "der Mantel",
+      "coat"
+     ]
+    ],
+    "questions": [
+     {
+      "prompt": "What annoys Greta about buying online?",
+      "options": [
+       "Sending things back",
+       "High prices",
+       "Slow websites"
+      ],
+      "answer": "Sending things back"
+     },
+     {
+      "prompt": "What does Deniz still buy in a shop?",
+      "options": [
+       "Shoes",
+       "Jackets",
+       "Everything"
+      ],
+      "answer": "Shoes"
+     },
+     {
+      "prompt": "What does Frau Albers say about her coat for eight euros?",
+      "options": [
+       "It is warmer than her new one",
+       "It is as warm as her new one",
+       "It was too expensive"
+      ],
+      "answer": "It is warmer than her new one"
+     }
+    ]
+   },
+   "writing": {
+    "task": "Compare two shops, two cities or two ways to travel in six or seven sentences. Say which one you like better and why.",
+    "check": [
+     "Did you use als after a comparative, and wie after so?",
+     "Do älter, größer, wärmer and similar words have their umlaut?",
+     "Did you give a reason with weil or denn?"
+    ],
+    "model": "Ich fahre lieber mit dem Zug als mit dem Auto. Der Zug ist schneller und bequemer. Das Auto ist oft billiger, wenn vier Leute zusammen fahren. Im Zug kann ich lesen, weil ich nicht fahren muss. Leider ist der Zug nicht immer so pünktlich wie das Auto. Am liebsten fahre ich aber Fahrrad."
+   }
+  },
+  {
+   "id": "a2-6",
+   "level": "A2",
+   "number": 6,
+   "title": "People and places",
+   "goal": "Describe people, clothes and places in detail.",
+   "grammar": [
+    {
+     "heading": "Endings after der, die, das",
+     "text": "After der, die, das, dieser and jeder, the adjective ending is -e in five places and -en everywhere else. The five are the three nominative singular forms, and the accusative of feminine and neuter.",
+     "table": [
+      [
+       "",
+       "masculine",
+       "feminine",
+       "neuter",
+       "plural"
+      ],
+      [
+       "nom.",
+       "der alte Hut",
+       "die alte Uhr",
+       "das alte Haus",
+       "die alten Hüte"
+      ],
+      [
+       "acc.",
+       "den alten Hut",
+       "die alte Uhr",
+       "das alte Haus",
+       "die alten Hüte"
+      ],
+      [
+       "dat.",
+       "dem alten Hut",
+       "der alten Uhr",
+       "dem alten Haus",
+       "den alten Hüten"
+      ]
+     ],
+     "examples": [
+      [
+       "Der blaue Pullover steht dir gut.",
+       "The blue sweater suits you."
+      ],
+      [
+       "Ich nehme den roten Rock.",
+       "I’ll take the red skirt."
+      ]
+     ]
+    },
+    {
+     "heading": "Endings after ein, kein and mein",
+     "text": "Ein does not show the gender in three places, so the adjective shows it instead: ein alter Hut, ein altes Haus (nominative and accusative). The other endings are the same as after der, die, das.",
+     "table": [],
+     "examples": [
+      [
+       "Das ist ein schönes Dorf.",
+       "That is a beautiful village."
+      ],
+      [
+       "Er trägt einen grünen Mantel.",
+       "He is wearing a green coat."
+      ],
+      [
+       "Sie wohnt in einer kleinen Stadt.",
+       "She lives in a small town."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "id": "noun-haar",
+     "lemma": "Haar",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Haare",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "hair",
+     "level": "A2"
+    },
+    {
+     "id": "noun-auge",
+     "lemma": "Auge",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Augen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "eye",
+     "level": "A2"
+    },
+    {
+     "id": "noun-brille",
+     "lemma": "Brille",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Brillen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "glasses",
+     "level": "A2"
+    },
+    {
+     "id": "noun-gesicht",
+     "lemma": "Gesicht",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Gesichter",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "face",
+     "level": "A2"
+    },
+    {
+     "id": "noun-pullover",
+     "lemma": "Pullover",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Pullover",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "sweater",
+     "level": "A2"
+    },
+    {
+     "id": "noun-hut",
+     "lemma": "Hut",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Hüte",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "hat",
+     "level": "A2"
+    },
+    {
+     "id": "noun-dorf",
+     "lemma": "Dorf",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Dörfer",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "village",
+     "level": "A2"
+    },
+    {
+     "id": "noun-fluss",
+     "lemma": "Fluss",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Flüsse",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "river",
+     "level": "A2"
+    },
+    {
+     "id": "noun-landschaft",
+     "lemma": "Landschaft",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Landschaften",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "landscape",
+     "level": "A2"
+    },
+    {
+     "id": "noun-wald",
+     "lemma": "Wald",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Wälder",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "forest",
+     "level": "A2"
+    },
+    {
+     "id": "verb-tragen",
+     "lemma": "tragen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat getragen",
+     "meaning": "to wear, to carry",
+     "level": "A2"
+    },
+    {
+     "id": "verb-aussehen",
+     "lemma": "aussehen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat ausgesehen",
+     "meaning": "to look, to appear",
+     "level": "A2"
+    },
+    {
+     "id": "verb-beschreiben",
+     "lemma": "beschreiben",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat beschrieben",
+     "meaning": "to describe",
+     "level": "A2"
+    },
+    {
+     "id": "other-blau",
+     "lemma": "blau",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "blue",
+     "level": "A2"
+    },
+    {
+     "id": "other-grün",
+     "lemma": "grün",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "green",
+     "level": "A2"
+    },
+    {
+     "id": "other-rot",
+     "lemma": "rot",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "red",
+     "level": "A2"
+    },
+    {
+     "id": "other-schwarz",
+     "lemma": "schwarz",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "black",
+     "level": "A2"
+    },
+    {
+     "id": "other-freundlich",
+     "lemma": "freundlich",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "friendly",
+     "level": "A2"
+    },
+    {
+     "id": "other-ruhig",
+     "lemma": "ruhig",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "quiet",
+     "level": "A2"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "prompt": "Der ___ Mann heißt Karl.",
+     "hint": "alt",
+     "answer": "alte",
+     "why": "Nominative masculine after der: -e."
+    },
+    {
+     "type": "gap",
+     "prompt": "Sie trägt einen ___ Hut.",
+     "hint": "rot",
+     "answer": "roten",
+     "why": "Accusative masculine: -en."
+    },
+    {
+     "type": "gap",
+     "prompt": "Das ist ein ___ Dorf.",
+     "hint": "ruhig",
+     "answer": "ruhiges",
+     "why": "Dorf is neuter and ein does not show it, so the adjective ends in -es."
+    },
+    {
+     "type": "choose",
+     "prompt": "Wir wohnen in einem ___ Haus.",
+     "options": [
+      "kleinen",
+      "kleines",
+      "kleinem"
+     ],
+     "answer": "kleinen",
+     "why": "Dative after ein: always -en."
+    },
+    {
+     "type": "choose",
+     "prompt": "Er hat ___ Augen.",
+     "options": [
+      "blaue",
+      "blauen",
+      "blauer"
+     ],
+     "answer": "blaue",
+     "why": "Plural without an article: -e."
+    },
+    {
+     "type": "choose",
+     "prompt": "Kennst du die ___ Nachbarin?",
+     "options": [
+      "neue",
+      "neuen",
+      "neuer"
+     ],
+     "answer": "neue",
+     "why": "Accusative feminine after die: -e."
+    },
+    {
+     "type": "order",
+     "prompt": "My best friend has black hair.",
+     "answer": "Mein bester Freund hat schwarze Haare.",
+     "accept": [
+      "Mein bester Freund hat schwarze Haare."
+     ],
+     "why": "After mein, the masculine nominative ending is -er."
+    },
+    {
+     "type": "order",
+     "prompt": "The small town lies on a beautiful river.",
+     "answer": "Die kleine Stadt liegt an einem schönen Fluss.",
+     "accept": [
+      "Die kleine Stadt liegt an einem schönen Fluss."
+     ],
+     "why": "An with a position takes the dative: einem schönen."
+    }
+   ],
+   "reading": {
+    "title": "Ein ruhiges Dorf im Süden",
+    "text": [
+     "Letzten Sommer habe ich zwei Wochen in einem kleinen Dorf in den Bergen verbracht. Es liegt an einem klaren Fluss, und hinter den alten Häusern beginnt ein dunkler Wald.",
+     "Jeden Morgen habe ich in der einzigen Bäckerei frisches Brot gekauft. Die Bäckerin war eine ältere Frau mit kurzen, grauen Haaren und einer runden Brille. Sie hatte immer Zeit für ein kurzes Gespräch.",
+     "In der ersten Woche war es mir fast zu ruhig. Es gibt kein Kino und nur einen kleinen Laden. Aber dann habe ich die Ruhe geliebt. Als Erinnerung habe ich ein altes Foto von der Bäckerei bekommen. Es hängt jetzt in meiner Küche."
+    ],
+    "help": [
+     [
+      "verbringen",
+      "to spend (time)"
+     ],
+     [
+      "der Berg",
+      "mountain"
+     ],
+     [
+      "dunkel",
+      "dark"
+     ],
+     [
+      "einzig",
+      "only"
+     ],
+     [
+      "das Gespräch",
+      "conversation"
+     ],
+     [
+      "fast",
+      "almost"
+     ]
+    ],
+    "questions": [
+     {
+      "prompt": "What does the baker look like?",
+      "options": [
+       "She has short grey hair and round glasses",
+       "She has long dark hair",
+       "She is young and wears a hat"
+      ],
+      "answer": "She has short grey hair and round glasses"
+     },
+     {
+      "prompt": "How did the writer feel in the first week?",
+      "options": [
+       "It was almost too quiet",
+       "It was too loud",
+       "There was too much to do"
+      ],
+      "answer": "It was almost too quiet"
+     },
+     {
+      "prompt": "What is now in the writer’s kitchen?",
+      "options": [
+       "A photo of the bakery",
+       "Bread from the village",
+       "A picture of the river"
+      ],
+      "answer": "A photo of the bakery"
+     }
+    ]
+   },
+   "writing": {
+    "task": "Describe a person you know well and a place you like. Write seven or eight sentences and use at least six adjectives before nouns.",
+    "check": [
+     "Does the adjective end in -en after den, dem, einen and einem?",
+     "Did you write ein schöner Tag and ein schönes Haus?",
+     "Do adjectives after the verb have no ending? (Der Tag ist schön.)"
+    ],
+    "model": "Meine beste Freundin heißt Alma. Sie hat lange, braune Haare und grüne Augen. Meistens trägt sie einen alten Pullover und eine schwarze Hose. Am Wochenende treffen wir uns in einem kleinen Café. Es liegt in einer ruhigen Straße. Dort gibt es guten Kuchen und einen schönen Garten. Das Café ist nie voll."
+   }
+  },
+  {
+   "id": "a2-7",
+   "level": "A2",
+   "number": 7,
+   "title": "Health and habits",
+   "goal": "Talk about your health, your routine and give advice.",
+   "grammar": [
+    {
+     "heading": "Reflexive verbs",
+     "text": "Some verbs need a pronoun that points back to the subject. Only er, sie, es and Sie use sich. If there is also an object such as die Hände, the pronoun is in the dative.",
+     "table": [
+      [
+       "",
+       "accusative",
+       "dative"
+      ],
+      [
+       "ich",
+       "Ich wasche mich.",
+       "Ich wasche mir die Hände."
+      ],
+      [
+       "du",
+       "Du wäschst dich.",
+       "Du wäschst dir die Hände."
+      ],
+      [
+       "er",
+       "Er wäscht sich.",
+       "Er wäscht sich die Hände."
+      ],
+      [
+       "wir",
+       "Wir waschen uns.",
+       "Wir waschen uns die Hände."
+      ]
+     ],
+     "examples": [
+      [
+       "Ich fühle mich nicht gut.",
+       "I don’t feel well."
+      ],
+      [
+       "Wir treffen uns um acht.",
+       "We’re meeting at eight."
+      ]
+     ]
+    },
+    {
+     "heading": "Sollen, dürfen and sollte",
+     "text": "Sollen passes on what someone else says. Dürfen means to be allowed, and nicht dürfen means must not. Sollte gives friendly advice.",
+     "table": [],
+     "examples": [
+      [
+       "Der Arzt sagt, ich soll viel trinken.",
+       "The doctor says I should drink a lot."
+      ],
+      [
+       "Hier darf man nicht rauchen.",
+       "You must not smoke here."
+      ],
+      [
+       "Du solltest früher schlafen gehen.",
+       "You should go to bed earlier."
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "id": "noun-körper",
+     "lemma": "Körper",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Körper",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "body",
+     "level": "A2"
+    },
+    {
+     "id": "noun-kopf",
+     "lemma": "Kopf",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Köpfe",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "head",
+     "level": "A2"
+    },
+    {
+     "id": "noun-bauch",
+     "lemma": "Bauch",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Bäuche",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "stomach",
+     "level": "A2"
+    },
+    {
+     "id": "noun-rücken",
+     "lemma": "Rücken",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Rücken",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "back",
+     "level": "A2"
+    },
+    {
+     "id": "noun-hand",
+     "lemma": "Hand",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Hände",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "hand",
+     "level": "A2"
+    },
+    {
+     "id": "noun-schmerz",
+     "lemma": "Schmerz",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Schmerzen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "pain",
+     "level": "A2"
+    },
+    {
+     "id": "noun-medikament",
+     "lemma": "Medikament",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Medikamente",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "medicine",
+     "level": "A2"
+    },
+    {
+     "id": "noun-erkältung",
+     "lemma": "Erkältung",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Erkältungen",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "cold (illness)",
+     "level": "A2"
+    },
+    {
+     "id": "noun-gesundheit",
+     "lemma": "Gesundheit",
+     "pos": "noun",
+     "article": "die",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "health",
+     "level": "A2"
+    },
+    {
+     "id": "noun-sport",
+     "lemma": "Sport",
+     "pos": "noun",
+     "article": "der",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "sport",
+     "level": "A2"
+    },
+    {
+     "id": "verb-sich-fühlen",
+     "lemma": "sich fühlen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat sich gefühlt",
+     "meaning": "to feel",
+     "level": "A2"
+    },
+    {
+     "id": "verb-sich-ausruhen",
+     "lemma": "sich ausruhen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat sich ausgeruht",
+     "meaning": "to rest",
+     "level": "A2"
+    },
+    {
+     "id": "verb-sich-bewegen",
+     "lemma": "sich bewegen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat sich bewegt",
+     "meaning": "to move, to exercise",
+     "level": "A2"
+    },
+    {
+     "id": "verb-sich-waschen",
+     "lemma": "sich waschen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat sich gewaschen",
+     "meaning": "to wash",
+     "level": "A2"
+    },
+    {
+     "id": "verb-dürfen",
+     "lemma": "dürfen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat gedurft",
+     "meaning": "to be allowed to",
+     "level": "A2"
+    },
+    {
+     "id": "verb-sollen",
+     "lemma": "sollen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat gesollt",
+     "meaning": "to be supposed to",
+     "level": "A2"
+    },
+    {
+     "id": "other-gesund",
+     "lemma": "gesund",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "healthy",
+     "level": "A2"
+    },
+    {
+     "id": "other-regelmäßig",
+     "lemma": "regelmäßig",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "regularly",
+     "level": "A2"
+    },
+    {
+     "id": "other-manchmal",
+     "lemma": "manchmal",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "sometimes",
+     "level": "A2"
+    },
+    {
+     "id": "other-selten",
+     "lemma": "selten",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "rarely",
+     "level": "A2"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "prompt": "Ich fühle ___ heute besser.",
+     "hint": "myself",
+     "answer": "mich",
+     "why": "There is no other object, so it is accusative: mich."
+    },
+    {
+     "type": "gap",
+     "prompt": "Er ruht ___ nach der Arbeit aus.",
+     "hint": "himself",
+     "answer": "sich",
+     "why": "Er always uses sich."
+    },
+    {
+     "type": "choose",
+     "prompt": "Ich putze ___ die Zähne.",
+     "options": [
+      "mir",
+      "mich",
+      "sich"
+     ],
+     "answer": "mir",
+     "why": "Die Zähne is the object, so the pronoun is dative: mir."
+    },
+    {
+     "type": "choose",
+     "prompt": "Die Ärztin sagt, du ___ im Bett bleiben.",
+     "options": [
+      "sollst",
+      "darfst",
+      "willst"
+     ],
+     "answer": "sollst",
+     "why": "Sollen passes on what someone else says."
+    },
+    {
+     "type": "gap",
+     "prompt": "Hier ___ man nicht parken.",
+     "hint": "to be allowed",
+     "answer": "darf",
+     "why": "Man darf nicht means that it is not allowed."
+    },
+    {
+     "type": "choose",
+     "prompt": "You want to give friendly advice. What do you say?",
+     "options": [
+      "Du solltest mehr Wasser trinken.",
+      "Du musst mehr Wasser trinken!",
+      "Du darfst mehr Wasser trinken."
+     ],
+     "answer": "Du solltest mehr Wasser trinken.",
+     "why": "Sollte is softer than müssen."
+    },
+    {
+     "type": "order",
+     "prompt": "We don’t move enough.",
+     "answer": "Wir bewegen uns zu wenig.",
+     "accept": [
+      "Wir bewegen uns zu wenig."
+     ],
+     "why": "The pronoun comes directly after the verb."
+    },
+    {
+     "type": "order",
+     "prompt": "Have you washed your hands?",
+     "answer": "Hast du dir die Hände gewaschen?",
+     "accept": [
+      "Hast du dir die Hände gewaschen?"
+     ],
+     "why": "Dir is dative because die Hände is the object."
+    }
+   ],
+   "reading": {
+    "title": "Endlich besser schlafen",
+    "text": [
+     "Viele Menschen fühlen sich am Morgen müde. Die Schlaftrainerin Ute Brandt hat einige einfache Tipps.",
+     "Gehen Sie regelmäßig zur gleichen Zeit ins Bett, auch am Wochenende. Sie sollten am Abend nicht mehr schwer essen und nach 16 Uhr keinen Kaffee trinken. Das Handy sollte nicht im Schlafzimmer liegen.",
+     "Man muss nicht jeden Tag Sport machen. Aber wer sich am Tag bewegt, schläft meistens besser. Ein Spaziergang von dreißig Minuten ist schon genug.",
+     "Und wenn Sie nachts aufwachen? Ärgern Sie sich nicht, sagt Frau Brandt. Stehen Sie kurz auf, lesen Sie ein paar Seiten und legen Sie sich dann wieder hin."
+    ],
+    "help": [
+     [
+      "einfach",
+      "simple"
+     ],
+     [
+      "zur gleichen Zeit",
+      "at the same time"
+     ],
+     [
+      "wer",
+      "anyone who"
+     ],
+     [
+      "der Spaziergang",
+      "walk"
+     ],
+     [
+      "sich ärgern",
+      "to get annoyed"
+     ],
+     [
+      "sich hinlegen",
+      "to lie down"
+     ]
+    ],
+    "questions": [
+     {
+      "prompt": "What does the text say about exercise?",
+      "options": [
+       "A thirty-minute walk is enough",
+       "You must do sport every day",
+       "You should exercise at night"
+      ],
+      "answer": "A thirty-minute walk is enough"
+     },
+     {
+      "prompt": "What should you avoid after four in the afternoon?",
+      "options": [
+       "Coffee",
+       "Going for a walk",
+       "Reading"
+      ],
+      "answer": "Coffee"
+     },
+     {
+      "prompt": "What should you do if you wake up at night?",
+      "options": [
+       "Get up briefly and read a little",
+       "Look at your phone",
+       "Eat something"
+      ],
+      "answer": "Get up briefly and read a little"
+     }
+    ]
+   },
+   "writing": {
+    "task": "A friend writes that he is always tired and has headaches. Write back in six or seven sentences and give advice.",
+    "check": [
+     "Did you use sollte for advice?",
+     "Did you use the right pronoun with sich fühlen or sich ausruhen?",
+     "Did you ask at least one question?"
+    ],
+    "model": "Lieber Oskar, es tut mir leid, dass du dich nicht gut fühlst. Wie lange schläfst du? Du solltest früher ins Bett gehen und dich am Wochenende ausruhen. Vielleicht trinkst du zu wenig Wasser. Bewegst du dich genug? Wenn die Schmerzen bleiben, solltest du zum Arzt gehen. Gute Besserung! Dein Leo"
+   }
+  },
+  {
+   "id": "a2-8",
+   "level": "A2",
+   "number": 8,
+   "title": "Plans and polite requests",
+   "goal": "Talk about the future, and ask politely.",
+   "grammar": [
+    {
+     "heading": "The future",
+     "text": "For plans, German usually uses the present tense with a time word. Werden with a basic verb at the end is for predictions, promises and guesses.",
+     "table": [
+      [
+       "",
+       "werden"
+      ],
+      [
+       "ich",
+       "werde"
+      ],
+      [
+       "du",
+       "wirst"
+      ],
+      [
+       "er, sie, es",
+       "wird"
+      ],
+      [
+       "wir, sie, Sie",
+       "werden"
+      ],
+      [
+       "ihr",
+       "werdet"
+      ]
+     ],
+     "examples": [
+      [
+       "Morgen fliege ich nach Rom.",
+       "I’m flying to Rome tomorrow."
+      ],
+      [
+       "Es wird bald regnen.",
+       "It is going to rain soon."
+      ]
+     ]
+    },
+    {
+     "heading": "Polite questions",
+     "text": "Könnten, würden, hätte and wäre sound more polite than können, wollen, haben and sein. A question inside a sentence has its verb at the end. If there is no question word, use ob (whether).",
+     "table": [],
+     "examples": [
+      [
+       "Könnten Sie mir bitte helfen?",
+       "Could you help me, please?"
+      ],
+      [
+       "Ich hätte gern ein Zimmer.",
+       "I would like a room."
+      ],
+      [
+       "Wissen Sie, wann der Bus kommt?",
+       "Do you know when the bus comes?"
+      ],
+      [
+       "Können Sie mir sagen, ob das Hotel offen ist?",
+       "Can you tell me whether the hotel is open?"
+      ]
+     ]
+    }
+   ],
+   "words": [
+    {
+     "id": "noun-urlaub",
+     "lemma": "Urlaub",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Urlaube",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "holiday",
+     "level": "A2"
+    },
+    {
+     "id": "noun-plan",
+     "lemma": "Plan",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Pläne",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "plan",
+     "level": "A2"
+    },
+    {
+     "id": "noun-hotel",
+     "lemma": "Hotel",
+     "pos": "noun",
+     "article": "das",
+     "plural": "Hotels",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "hotel",
+     "level": "A2"
+    },
+    {
+     "id": "noun-flug",
+     "lemma": "Flug",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Flüge",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "flight",
+     "level": "A2"
+    },
+    {
+     "id": "noun-zukunft",
+     "lemma": "Zukunft",
+     "pos": "noun",
+     "article": "die",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "future",
+     "level": "A2"
+    },
+    {
+     "id": "noun-gepäck",
+     "lemma": "Gepäck",
+     "pos": "noun",
+     "article": "das",
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "luggage",
+     "level": "A2"
+    },
+    {
+     "id": "noun-unterkunft",
+     "lemma": "Unterkunft",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Unterkünfte",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "accommodation",
+     "level": "A2"
+    },
+    {
+     "id": "noun-auskunft",
+     "lemma": "Auskunft",
+     "pos": "noun",
+     "article": "die",
+     "plural": "Auskünfte",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "information",
+     "level": "A2"
+    },
+    {
+     "id": "noun-ausflug",
+     "lemma": "Ausflug",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Ausflüge",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "trip",
+     "level": "A2"
+    },
+    {
+     "id": "noun-reisepass",
+     "lemma": "Reisepass",
+     "pos": "noun",
+     "article": "der",
+     "plural": "Reisepässe",
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "passport",
+     "level": "A2"
+    },
+    {
+     "id": "verb-reservieren",
+     "lemma": "reservieren",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat reserviert",
+     "meaning": "to reserve",
+     "level": "A2"
+    },
+    {
+     "id": "verb-buchen",
+     "lemma": "buchen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat gebucht",
+     "meaning": "to book",
+     "level": "A2"
+    },
+    {
+     "id": "verb-planen",
+     "lemma": "planen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "hat geplant",
+     "meaning": "to plan",
+     "level": "A2"
+    },
+    {
+     "id": "verb-abfahren",
+     "lemma": "abfahren",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "ist abgefahren",
+     "meaning": "to depart",
+     "level": "A2"
+    },
+    {
+     "id": "verb-ankommen",
+     "lemma": "ankommen",
+     "pos": "verb",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": "ist angekommen",
+     "meaning": "to arrive",
+     "level": "A2"
+    },
+    {
+     "id": "other-bald",
+     "lemma": "bald",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "soon",
+     "level": "A2"
+    },
+    {
+     "id": "other-bestimmt",
+     "lemma": "bestimmt",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "definitely",
+     "level": "A2"
+    },
+    {
+     "id": "other-wahrscheinlich",
+     "lemma": "wahrscheinlich",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "probably",
+     "level": "A2"
+    },
+    {
+     "id": "other-höflich",
+     "lemma": "höflich",
+     "pos": "other",
+     "article": null,
+     "plural": null,
+     "pluralOnly": false,
+     "forms": null,
+     "meaning": "polite",
+     "level": "A2"
+    }
+   ],
+   "exercises": [
+    {
+     "type": "gap",
+     "prompt": "In zehn Jahren ___ alles anders sein.",
+     "hint": "werden",
+     "answer": "wird",
+     "why": "Alles is singular, so it is wird."
+    },
+    {
+     "type": "gap",
+     "prompt": "Wir ___ dich bestimmt besuchen.",
+     "hint": "werden",
+     "answer": "werden",
+     "why": "Wir werden, with the other verb at the end."
+    },
+    {
+     "type": "choose",
+     "prompt": "Which question is the most polite?",
+     "options": [
+      "Könnten Sie bitte das Fenster schließen?",
+      "Können Sie das Fenster schließen?",
+      "Schließen Sie das Fenster!"
+     ],
+     "answer": "Könnten Sie bitte das Fenster schließen?",
+     "why": "Könnten and bitte together are the most polite."
+    },
+    {
+     "type": "choose",
+     "prompt": "Wissen Sie, ___",
+     "options": [
+      "wo der Bahnhof ist?",
+      "wo ist der Bahnhof?",
+      "ist wo der Bahnhof?"
+     ],
+     "answer": "wo der Bahnhof ist?",
+     "why": "In a question inside a sentence, the verb goes to the end."
+    },
+    {
+     "type": "gap",
+     "prompt": "Ich weiß nicht, ___ er kommt.",
+     "hint": "whether",
+     "answer": "ob",
+     "why": "There is no question word, so it is ob."
+    },
+    {
+     "type": "choose",
+     "prompt": "Ich ___ gern einen Tisch für zwei Personen.",
+     "options": [
+      "hätte",
+      "habe",
+      "wäre"
+     ],
+     "answer": "hätte",
+     "why": "Ich hätte gern is the polite way to ask for something."
+    },
+    {
+     "type": "order",
+     "prompt": "Tomorrow we depart at eight.",
+     "answer": "Morgen fahren wir um acht Uhr ab.",
+     "accept": [
+      "Morgen fahren wir um acht Uhr ab."
+     ],
+     "why": "A time word and the present tense are enough for a plan."
+    },
+    {
+     "type": "order",
+     "prompt": "Can you tell me when the museum opens?",
+     "answer": "Können Sie mir sagen, wann das Museum öffnet?",
+     "accept": [
+      "Können Sie mir sagen, wann das Museum öffnet?"
+     ],
+     "why": "In the second part, the verb goes to the end."
+    }
+   ],
+   "reading": {
+    "title": "Eine Anfrage an die Pension",
+    "text": [
+     "Sehr geehrte Frau Moser,",
+     "wir planen vom 3. bis zum 7. August einen Urlaub in Ihrer Region und hätten gern ein ruhiges Doppelzimmer mit Balkon. Könnten Sie uns bitte sagen, ob in dieser Zeit noch etwas frei ist und was das Zimmer mit Frühstück kostet?",
+     "Wir werden wahrscheinlich mit dem Zug kommen und erst gegen 21 Uhr ankommen. Ist das ein Problem? Außerdem würden wir gern wissen, ob man bei Ihnen Fahrräder leihen kann.",
+     "Unser Hund bleibt dieses Mal zu Hause. Vielen Dank im Voraus für Ihre Antwort.",
+     "Mit freundlichen Grüßen, Familie Lindner"
+    ],
+    "help": [
+     [
+      "die Anfrage",
+      "enquiry"
+     ],
+     [
+      "die Pension",
+      "guest house"
+     ],
+     [
+      "frei",
+      "available"
+     ],
+     [
+      "gegen 21 Uhr",
+      "around nine in the evening"
+     ],
+     [
+      "leihen",
+      "to borrow or hire"
+     ],
+     [
+      "im Voraus",
+      "in advance"
+     ]
+    ],
+    "questions": [
+     {
+      "prompt": "What kind of room do they want?",
+      "options": [
+       "A quiet double room with a balcony",
+       "A large family room",
+       "A room for a dog"
+      ],
+      "answer": "A quiet double room with a balcony"
+     },
+     {
+      "prompt": "What might be a problem?",
+      "options": [
+       "They will arrive late in the evening",
+       "They are coming by car",
+       "They are bringing a dog"
+      ],
+      "answer": "They will arrive late in the evening"
+     },
+     {
+      "prompt": "What do they want to hire?",
+      "options": [
+       "Bicycles",
+       "A car",
+       "Skis"
+      ],
+      "answer": "Bicycles"
+     }
+    ]
+   },
+   "writing": {
+    "task": "Write an email to a hotel. Say when you are coming and what kind of room you want. Ask politely about the price and one other thing.",
+    "check": [
+     "Did you use hätte gern, könnten or würden?",
+     "Is the verb at the end after ob, wann and was?",
+     "Did you use a formal greeting and ending?"
+    ],
+    "model": "Sehr geehrte Damen und Herren, ich komme am 12. Mai nach Bern und hätte gern ein Einzelzimmer für zwei Nächte. Könnten Sie mir bitte sagen, was das Zimmer kostet? Ich würde auch gern wissen, ob das Frühstück inklusive ist. Ich werde gegen 18 Uhr ankommen. Vielen Dank für Ihre Hilfe. Mit freundlichen Grüßen, Sara Lind"
+   }
+  }
+ ]
+}

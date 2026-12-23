@@ -32,13 +32,13 @@ export default defineConfig({
       manifest: {
         name: 'Wortschild',
         short_name: 'Wortschild',
-        description: 'Learn German words, with or without a connection.',
+        description: 'Learn German from A1 to B1, with or without a connection.',
         lang: 'en',
         display: 'standalone',
         start_url: './',
         scope: './',
-        theme_color: '#ffcc00',
-        background_color: '#ffffff',
+        theme_color: '#12357a',
+        background_color: '#12357a',
         icons: [
           { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
           { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },

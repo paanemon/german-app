@@ -1,0 +1,402 @@
+- title: Stories from the past
+  goal: Understand and write stories, news and biographies.
+  grammar:
+    - heading: The simple past
+      text: "Written stories and news use the simple past (Präteritum). Regular verbs add -te. Irregular verbs change their vowel and have no ending with ich and er. A few verbs, such as bringen and denken, mix both."
+      table:
+        - ["", machen, gehen, denken]
+        - ["ich, er, sie, es", machte, ging, dachte]
+        - [du, machtest, gingst, dachtest]
+        - ["wir, sie, Sie", machten, gingen, dachten]
+        - [ihr, machtet, gingt, dachtet]
+      examples:
+        - "Sie öffnete die Tür und ging hinaus. = She opened the door and went out."
+        - "Es gab keinen Strom. = There was no electricity."
+    - heading: Als or wenn
+      text: "Use als for one event or period in the past. Use wenn for things that happened again and again, and for the present and future. Both send the verb to the end."
+      examples:
+        - "Als ich klein war, wohnten wir auf dem Land. = When I was little, we lived in the country."
+        - "Immer wenn es schneite, bauten wir einen Schneemann. = Whenever it snowed, we built a snowman."
+  words:
+    nouns: ["Geschichte = story, history", Ereignis = event, Unfall = accident, "Polizei [no plural] = police", Zeuge = witness (male), Dieb = thief, "Nachricht = news, message", Traum = dream, Ende = end]
+    verbs: ["erzählen (erzählte, hat erzählt) = to tell", "geschehen (geschah, ist geschehen) = to happen", "verschwinden (verschwand, ist verschwunden) = to disappear", "bemerken (bemerkte, hat bemerkt) = to notice", "verlieren (verlor, hat verloren) = to lose", "retten (rettete, hat gerettet) = to rescue"]
+    other: [damals = at that time, "inzwischen = meanwhile, by now", schließlich = finally, endlich = at last]
+  exercises:
+    - {gap: "Der Mann ___ die Tür.", hint: öffnen (simple past), a: öffnete, why: "Öffnen is regular: öffnete."}
+    - {gap: "Plötzlich ___ das Licht aus.", hint: gehen (simple past), a: ging, why: "Gehen is irregular: ging."}
+    - {choose: "___ ich sechs Jahre alt war, kam ich in die Schule.", of: [Als, Wenn, Wann], why: "This is one period in the past, so it is als."}
+    - {choose: "Immer ___ Oma kam, backte sie einen Kuchen.", of: [wenn, als, wann], why: "It happened again and again, so it is wenn."}
+    - {gap: "Wir ___ lange über die Reise nach.", hint: nachdenken (simple past), a: dachten, why: "Denken mixes both types: dachte, dachten."}
+    - {choose: "Die Polizei ___ den Dieb am Bahnhof.", of: [fand, findete, gefunden], why: "Finden is irregular: fand."}
+    - {order: "Als der Zug ankam, regnete es.", en: "When the train arrived, it was raining.", why: "The verb is last in the first part, and the main verb follows the comma."}
+    - {order: "Der Zeuge erzählte der Polizei die ganze Geschichte.", en: "The witness told the police the whole story.", why: "The person (dative) comes before the thing (accusative)."}
+  reading:
+    title: Der Hund, der den Bus nahm
+    text:
+      - "Als Frau Keller am Dienstag von der Arbeit kam, war ihr Hund Bruno verschwunden. Die Gartentür stand offen. Sie suchte ihn zwei Stunden lang in der Nachbarschaft und rief schließlich die Polizei an."
+      - "Inzwischen saß Bruno schon im Bus der Linie 12. Der Fahrer bemerkte ihn erst an der dritten Haltestelle. „Er lag ganz ruhig unter einem Sitz“, erzählte er später. „Zuerst dachte ich, er gehört zu einem Fahrgast.“"
+      - "An der Endstation stieg der Hund allein aus und lief direkt zum Haus von Frau Kellers Schwester. Dort bekam er jedes Wochenende ein Stück Wurst. Die Schwester rief sofort an, und am Abend war Bruno wieder zu Hause."
+      - "Seitdem ist die Gartentür immer zu."
+    help: [die Haltestelle = bus stop, der Fahrgast = passenger, aussteigen = to get off, die Wurst = sausage, seitdem = since then]
+    questions:
+      - {q: "How did Bruno get out?", of: ["The garden gate was open", "Frau Keller forgot him on the bus", "Her sister took him"]}
+      - {q: "What did the driver think at first?", of: ["That Bruno belonged to a passenger", "That Bruno was ill", "That Bruno was dangerous"]}
+      - {q: "Why did Bruno go to the sister’s house?", of: ["He got sausage there every weekend", "He used to live there", "The driver took him there"]}
+  writing:
+    task: Write a short story in the simple past, about 80 words. Something gets lost and is found again. Say what happened, in what order, and how it ended.
+    check: ["Are your verbs in the simple past?", "Did you use als for one event, and wenn for repeated ones?", "Did you use words such as zuerst, plötzlich and schließlich?"]
+    model: "Als ich gestern nach Hause kam, war mein Schlüssel weg. Zuerst suchte ich in meiner Tasche, dann im Auto. Ich fand ihn nicht. Es wurde dunkel und kalt. Schließlich rief ich meinen Bruder an, denn er hatte einen zweiten Schlüssel. Als er kam, lachte er laut. Der Schlüssel steckte die ganze Zeit in der Tür! Seitdem hängt er immer an einem roten Band."
+
+- title: Describing with relative clauses
+  goal: Say exactly which person or thing you mean.
+  grammar:
+    - heading: The relative clause
+      text: "A relative clause describes a noun. The pronoun takes its gender from that noun, and its case from its job inside the clause. The verb goes to the end, and commas surround the clause."
+      table:
+        - ["", masculine, feminine, neuter, plural]
+        - [nominative, der, die, das, die]
+        - [accusative, den, die, das, die]
+        - [dative, dem, der, dem, denen]
+        - [genitive, dessen, deren, dessen, deren]
+      examples:
+        - "Der Mann, der dort steht, ist mein Chef. = The man who is standing there is my boss."
+        - "Der Film, den wir gesehen haben, war lang. = The film that we saw was long."
+        - "Die Leute, denen ich helfe, sind nett. = The people I help are nice."
+    - heading: With a preposition, was and wo
+      text: "A preposition goes in front of the pronoun and decides its case. After alles, etwas and nichts, use was. For places you can use wo."
+      examples:
+        - "Das ist die Freundin, mit der ich reise. = That is the friend I travel with."
+        - "Das ist alles, was ich weiß. = That is everything I know."
+        - "Die Stadt, wo ich geboren bin, ist klein. = The city where I was born is small."
+  words:
+    nouns: [Beziehung = relationship, "Charakter = character", Eigenschaft = quality (of a person), "Vertrauen [no plural] = trust", "Streit [no plural] = quarrel", Verwandtschaft = relatives, "Kollege = colleague (male)", Gegenstand = object, "Gerät = device"]
+    verbs: ["sich verstehen (verstand sich, hat sich verstanden) = to get on (with someone)", "streiten (stritt, hat gestritten) = to argue", "vertrauen (vertraute, hat vertraut) = to trust", "sich verlieben (verliebte sich, hat sich verliebt) = to fall in love", "kennenlernen (lernte kennen, hat kennengelernt) = to get to know"]
+    other: [ehrlich = honest, zuverlässig = reliable, schüchtern = shy, neugierig = curious, gemeinsam = together]
+  exercises:
+    - {gap: "Die Frau, ___ neben mir wohnt, ist Ärztin.", hint: who, a: die, why: "Frau is feminine, and the pronoun is the subject: die."}
+    - {gap: "Der Kollege, ___ ich angerufen habe, ist krank.", hint: whom, a: den, why: "Kollege is masculine, and the pronoun is the object of anrufen: den."}
+    - {choose: "Das Kind, ___ das Rad gehört, heißt Till.", of: [dem, das, den], why: "Gehören takes the dative, and Kind is neuter: dem."}
+    - {choose: "Das sind die Freunde, mit ___ ich verreise.", of: [denen, den, die], why: "Mit takes the dative. The plural relative pronoun is denen."}
+    - {choose: "Ich habe etwas gefunden, ___ dir gefällt.", of: [was, das, welches], why: "After etwas, use was."}
+    - {choose: "Der Junge, ___ Fahrrad weg ist, weint.", of: [dessen, deren, dem], why: "Whose, for a masculine noun, is dessen."}
+    - {order: "Das ist der Freund, dem ich am meisten vertraue.", en: "That is the friend I trust the most.", why: "Vertrauen takes the dative, and the verb goes to the end."}
+    - {order: "Wo ist das Buch, das ich gestern gekauft habe?", en: "Where is the book that I bought yesterday?", why: "In the perfect, habe is the last word of the clause."}
+  reading:
+    title: Was macht eine gute Freundschaft aus?
+    text:
+      - "Eine Umfrage auf der Straße."
+      - "Malte, 22: Ein guter Freund ist jemand, der ehrlich ist, auch wenn es wehtut. Mit den Leuten, die immer nur Ja sagen, kann ich wenig anfangen."
+      - "Hanna, 45: Meine beste Freundin ist eine Frau, die ich schon seit dem Kindergarten kenne. Wir sehen uns nur zweimal im Jahr. Trotzdem gibt es nichts, was ich ihr nicht erzählen würde."
+      - "Herr Odum, 68: Freunde sind für mich Menschen, mit denen man auch schweigen kann. Als meine Frau krank war, kam ein Nachbar, den ich kaum kannte, jeden Tag mit einer Suppe vorbei. Er redete nicht viel. Heute ist er mein bester Freund."
+    help: [die Umfrage = survey, jemand = someone, wehtun = to hurt, "mit jemandem wenig anfangen können = to have little in common with someone", trotzdem = even so, schweigen = to be silent, kaum = hardly]
+    questions:
+      - {q: "What matters most to Malte?", of: ["Honesty", "Seeing friends often", "Agreeing about everything"]}
+      - {q: "What does Hanna say about her best friend?", of: ["They rarely meet, but she tells her everything", "They met two years ago", "They argue often"]}
+      - {q: "How did Herr Odum find his best friend?", of: ["A neighbour brought soup when his wife was ill", "They worked together", "They met at a concert"]}
+  writing:
+    task: Describe someone who is important to you in about 80 words. Use at least four relative clauses.
+    check: ["Is there a comma before and after each relative clause?", "Is the verb at the end of each clause?", "Does the pronoun have the right case for its job inside the clause?"]
+    model: "Meine Tante Rosa ist ein Mensch, den ich sehr bewundere. Sie hat ein kleines Café, das sie allein aufgebaut hat. Die Gäste, die zu ihr kommen, bleiben oft stundenlang. Rosa ist jemand, mit dem man über alles reden kann. Sie hört zu und sagt ehrlich, was sie denkt. Wenn ich ein Problem habe, das ich nicht lösen kann, fahre ich zu ihr."
+
+- title: How things are done
+  goal: Understand instructions, processes and reports.
+  grammar:
+    - heading: The passive
+      text: "Use the passive when the action matters more than the person. Take a form of werden and put the participle at the end. If you want to say who does it, use von and the dative."
+      table:
+        - [time, passive]
+        - [present, "Das Brot wird gebacken."]
+        - [simple past, "Das Brot wurde gebacken."]
+        - [perfect, "Das Brot ist gebacken worden."]
+        - [with a modal, "Das Brot muss gebacken werden."]
+      examples:
+        - "Hier wird Deutsch gesprochen. = German is spoken here."
+        - "Die Brücke wurde 1901 gebaut. = The bridge was built in 1901."
+        - "Das Haus wird von Studenten bewohnt. = The house is occupied by students."
+    - heading: The active alternative
+      text: "In everyday German, man (one, people) often replaces the passive. The verb has the er form."
+      examples:
+        - "Man trennt hier den Müll. = Rubbish is sorted here."
+  words:
+    nouns: ["Umwelt [no plural] = environment", "Müll [no plural] = rubbish", Papier = paper, Flasche = bottle, Fabrik = factory, Maschine = machine, Produkt = product, Energie = energy, "Strom [no plural] = electricity", Verpackung = packaging]
+    verbs: ["herstellen (stellte her, hat hergestellt) = to produce", "bauen (baute, hat gebaut) = to build", "reparieren (reparierte, hat repariert) = to repair", "trennen (trennte, hat getrennt) = to separate", "sammeln (sammelte, hat gesammelt) = to collect", "verwenden (verwendete, hat verwendet) = to use"]
+    other: [nützlich = useful, überall = everywhere, umweltfreundlich = environmentally friendly]
+  exercises:
+    - {gap: "Hier ___ Autos repariert.", hint: werden (present), a: werden, why: "Autos is plural: werden."}
+    - {gap: "Das Haus ___ 1950 gebaut.", hint: werden (simple past), a: wurde, why: "The date is in the past, and Haus is singular: wurde."}
+    - {choose: "Die Flaschen müssen gesammelt ___.", of: [werden, worden, wurden], why: "After a modal verb, the basic form werden goes to the end."}
+    - {choose: "Der Brief ist gestern geschickt ___.", of: [worden, geworden, werden], why: "In the passive perfect, use worden without ge-."}
+    - {choose: "Das Essen wurde ___ meinem Vater gekocht.", of: [von, bei, mit], why: "The person who acts comes after von."}
+    - {gap: "___ spricht hier Deutsch.", hint: one / people, a: Man, why: "Man replaces the passive and takes the er form."}
+    - {order: "In dieser Fabrik wird Papier hergestellt.", en: "Paper is produced in this factory.", why: "Wird is second and the participle is last."}
+    - {order: "Die alten Geräte können noch repariert werden.", en: "The old devices can still be repaired.", why: "Modal verb second, participle and werden at the end."}
+  reading:
+    title: Das zweite Leben einer Flasche
+    text:
+      - "In Deutschland zahlt man für viele Flaschen und Dosen ein Pfand. Das ist ein kleiner Betrag, den man zurückbekommt, wenn man die leere Flasche wieder abgibt."
+      - "Im Supermarkt steht dafür meistens ein Automat. Die Flaschen werden hineingelegt und gescannt. Am Ende wird ein Bon gedruckt, mit dem man an der Kasse bezahlen kann oder Geld bekommt."
+      - "Was passiert danach? Glasflaschen, die mehrmals benutzt werden können, werden gewaschen und wieder gefüllt. Einwegflaschen aus Plastik werden gepresst und zu neuem Material verarbeitet. Daraus können zum Beispiel neue Flaschen gemacht werden."
+      - "Manche Menschen lassen ihre Flaschen im Park neben dem Mülleimer stehen. So können sie von Leuten mitgenommen werden, die das Pfand brauchen."
+    help: [die Dose = can, das Pfand = deposit, der Betrag = amount, abgeben = to hand in, der Bon = receipt, die Einwegflasche = single-use bottle, der Mülleimer = bin]
+    questions:
+      - {q: "What do you get from the machine?", of: ["A receipt worth the deposit", "A new bottle", "A bag for rubbish"]}
+      - {q: "What happens to reusable glass bottles?", of: ["They are washed and filled again", "They are melted at once", "They are thrown away"]}
+      - {q: "Why do some people leave bottles next to the bin?", of: ["So that people who need the money can take them", "Because the bin is full", "Because the machine is broken"]}
+  writing:
+    task: Explain in about 80 words how something is made or done, for example a dish, a repair or a process at work. Use the passive at least four times.
+    check: ["Does each passive have a form of werden and a participle?", "Is the participle at the end, or just before werden after a modal verb?", "Did you put the steps in order with zuerst, dann and am Ende?"]
+    model: "So wird bei uns Apfelkuchen gemacht. Zuerst werden die Äpfel gewaschen und klein geschnitten. Dann wird aus Mehl, Butter, Zucker und Eiern ein Teig gemacht. Der Teig muss eine halbe Stunde in den Kühlschrank gestellt werden. Danach wird er in eine Form gelegt, und die Äpfel werden darauf verteilt. Am Ende wird der Kuchen vierzig Minuten gebacken. Er wird am besten warm gegessen."
+
+- title: What if
+  goal: Talk about wishes, dreams and unreal situations.
+  grammar:
+    - heading: Unreal situations
+      text: "Konjunktiv II describes what is not real. For most verbs, use würde and the basic form. For haben, sein and the modal verbs, use their own forms."
+      table:
+        - ["", werden, haben, sein, können]
+        - ["ich, er, sie, es", würde, hätte, wäre, könnte]
+        - [du, würdest, hättest, wärst, könntest]
+        - ["wir, sie, Sie", würden, hätten, wären, könnten]
+        - [ihr, würdet, hättet, wärt, könntet]
+      examples:
+        - "Wenn ich Zeit hätte, würde ich mehr lesen. = If I had time, I would read more."
+        - "An deiner Stelle würde ich warten. = If I were you, I would wait."
+    - heading: Wishes and the past
+      text: "For a wish, use wenn with doch or nur. For something that did not happen in the past, use hätte or wäre with a participle."
+      examples:
+        - "Wenn es doch wärmer wäre! = If only it were warmer!"
+        - "Ich hätte dich angerufen, aber mein Akku war leer. = I would have called you, but my battery was flat."
+        - "Wir wären fast zu spät gekommen. = We almost arrived too late."
+  words:
+    nouns: [Wunsch = wish, Möglichkeit = possibility, Entscheidung = decision, Chance = chance, "Glück [no plural] = luck, happiness", Freiheit = freedom, Gefahr = danger, Lösung = solution, "Rat [no plural] = advice"]
+    verbs: ["sich wünschen (wünschte sich, hat sich gewünscht) = to wish for", "sich entscheiden (entschied sich, hat sich entschieden) = to decide", "gewinnen (gewann, hat gewonnen) = to win", "verzichten (verzichtete, hat verzichtet) = to do without", "sich vorstellen (stellte sich vor, hat sich vorgestellt) = to imagine, to introduce oneself"]
+    other: [reich = rich, unmöglich = impossible, mutig = brave, eigentlich = actually]
+  exercises:
+    - {gap: "Wenn ich reich ___, würde ich weniger arbeiten.", hint: sein, a: wäre, why: "The situation is not real: wäre."}
+    - {gap: "Wenn wir mehr Platz ___, könntest du hier schlafen.", hint: haben, a: hätten, why: "Wir hätten is the unreal form of haben."}
+    - {choose: "An deiner Stelle ___ ich den Job nehmen.", of: [würde, werde, wurde], why: "Advice with an deiner Stelle uses würde."}
+    - {choose: "Ich ___ gern gekommen, aber ich war krank.", of: [wäre, hätte, würde], why: "Kommen uses sein in the perfect, so it is wäre."}
+    - {choose: "Ich ___ dir geholfen, aber ich wusste nichts davon.", of: [hätte, wäre, würde], why: "Helfen uses haben in the perfect, so it is hätte."}
+    - {gap: "Wenn du doch hier sein ___!", hint: können, a: könntest, why: "Du könntest is the unreal form of können."}
+    - {order: "Wenn ich Zeit hätte, würde ich dich besuchen.", en: "If I had time, I would visit you.", why: "Hätte is last in the first part, and würde follows the comma."}
+    - {order: "Was würdest du mit einer Million Euro machen?", en: "What would you do with a million euros?", why: "Würdest is second, and machen is last."}
+  reading:
+    title: Ein Jahr ohne Arbeit
+    text:
+      - "Stellen Sie sich vor, Sie müssten ein Jahr lang nicht arbeiten und würden trotzdem Geld bekommen. Was würden Sie tun?"
+      - "Nadja, Krankenpflegerin: Im ersten Monat würde ich nur schlafen! Danach würde ich eine Sprache lernen. Ganz aufhören könnte ich aber nicht. Mir würden die Kolleginnen fehlen."
+      - "Anton, Bäcker: Ich hätte endlich Zeit für meine Kinder. Wir könnten morgens zusammen frühstücken. Das haben wir noch nie gemacht, weil ich um drei Uhr aufstehen muss."
+      - "Frau Dr. Sauer, Anwältin: Ehrlich gesagt hätte ich Angst davor. Vor zehn Jahren hatte ich die Chance auf eine lange Pause und habe Nein gesagt. Wenn ich damals mutiger gewesen wäre, wäre ich nach Island gegangen. Heute würde ich mich vielleicht anders entscheiden."
+    help: [die Krankenpflegerin = nurse (female), aufhören = to stop, "mir fehlt jemand = I miss someone", die Anwältin = lawyer (female), Angst haben = to be afraid]
+    questions:
+      - {q: "Why would Nadja not stop working for ever?", of: ["She would miss her colleagues", "She needs the money", "She does not like sleeping"]}
+      - {q: "What would Anton enjoy most?", of: ["Having breakfast with his children", "Getting up at three", "Opening a new bakery"]}
+      - {q: "What did Frau Dr. Sauer do ten years ago?", of: ["She turned down a long break", "She went to Iceland", "She changed her job"]}
+  writing:
+    task: Imagine you could live anywhere for one year. Write about 80 words. Where would you go, what would you do and what would you miss?
+    check: ["Did you use würde with most verbs?", "Did you use wäre, hätte and könnte without würde?", "Is the verb at the end after wenn?"]
+    model: "Wenn ich ein Jahr lang frei wählen könnte, würde ich auf einer kleinen Insel leben. Ich hätte ein Haus am Meer und würde jeden Morgen schwimmen. Am Nachmittag könnte ich schreiben oder den Fischern helfen. Natürlich wäre es im Winter ein bisschen einsam. Meine Freunde würden mir fehlen. Aber sie könnten mich besuchen, und wir würden zusammen am Feuer sitzen. Nach einem Jahr wäre ich sicher ein anderer Mensch."
+
+- title: Goals and intentions
+  goal: Explain what you want to achieve and why.
+  grammar:
+    - heading: Infinitive with zu
+      text: "After many verbs, nouns and adjectives, a second verb takes zu and goes to the end. In separable verbs, zu goes in the middle: anzurufen. There is no zu after modal verbs, werden, lassen, sehen and hören."
+      examples:
+        - "Ich versuche, jeden Tag zu üben. = I try to practise every day."
+        - "Es ist schwer, früh aufzustehen. = It is hard to get up early."
+        - "Hast du Lust, ins Kino zu gehen? = Do you feel like going to the cinema?"
+    - heading: Um … zu and damit
+      text: "Both express a purpose. Use um … zu when both parts have the same subject. Use damit when the subjects are different. Ohne … zu means without doing something, and statt … zu means instead of doing something."
+      table:
+        - [subjects, example]
+        - [the same, "Ich spare, um ein Auto zu kaufen."]
+        - [different, "Ich spare, damit mein Sohn studieren kann."]
+      examples:
+        - "Er ging, ohne etwas zu sagen. = He left without saying anything."
+        - "Statt zu lernen, schläft sie. = Instead of studying, she is sleeping."
+  words:
+    nouns: ["Ziel = goal, destination", Erfolg = success, Erfahrung = experience, Ausbildung = vocational training, Fortschritt = progress, Mühe = effort, "Zweck = purpose", Fähigkeit = ability, Übung = exercise]
+    verbs: ["versuchen (versuchte, hat versucht) = to try", "erreichen (erreichte, hat erreicht) = to reach, to achieve", "üben (übte, hat geübt) = to practise", "aufgeben (gab auf, hat aufgegeben) = to give up", "sparen (sparte, hat gespart) = to save", "beschließen (beschloss, hat beschlossen) = to resolve, to decide firmly"]
+    other: [fleißig = hard-working, faul = lazy, notwendig = necessary, sogar = even]
+  exercises:
+    - {gap: "Ich habe vergessen, dich ___.", hint: anrufen, a: anzurufen, why: "In separable verbs, zu goes in the middle: anzurufen."}
+    - {choose: "Sie lernt Deutsch, ___ in Zürich zu arbeiten.", of: [um, damit, weil], why: "The subject is the same in both parts, and there is zu: um … zu."}
+    - {choose: "Ich spreche langsam, ___ du mich verstehst.", of: [damit, um, dass], why: "The subjects are different (ich and du): damit."}
+    - {choose: "Du musst heute nicht ___.", of: [kochen, zu kochen, gekocht], why: "There is no zu after a modal verb."}
+    - {gap: "Er hat das Haus verlassen, ___ die Tür zu schließen.", hint: without, a: ohne, why: "Without doing something: ohne … zu."}
+    - {choose: "Es macht Spaß, neue Leute ___.", of: [kennenzulernen, zu kennenlernen, kennen lernen], why: "Kennenlernen is separable, so zu goes in the middle."}
+    - {order: "Ich habe keine Zeit, das Buch zu lesen.", en: "I have no time to read the book.", why: "Zu and the verb go to the end."}
+    - {order: "Wir sparen, um eine lange Reise zu machen.", en: "We are saving to go on a long trip.", why: "Um starts the part, and zu machen ends it."}
+  reading:
+    title: Mit fünfzig noch einmal von vorn
+    text:
+      - "Jahrelang verkaufte Dirk Hansen Versicherungen. Mit fünfzig beschloss er, eine Ausbildung zum Tischler zu machen. „Meine Familie dachte, ich mache einen Scherz“, sagt er."
+      - "Es war nicht einfach, einen Betrieb zu finden. Viele Chefs hatten Angst, dass er zu alt ist. Erst die siebte Firma gab ihm eine Chance. In der Berufsschule saß er neben Achtzehnjährigen. Um die Prüfungen zu schaffen, lernte er oft bis Mitternacht."
+      - "„Am Anfang wollte ich zweimal aufgeben“, erzählt Hansen. „Aber meine Frau hat mehr gearbeitet, damit wir genug Geld haben. Da konnte ich nicht einfach aufhören.“"
+      - "Heute baut er Möbel nach Wunsch. Er verdient weniger als früher. „Dafür gehe ich morgens zur Arbeit, ohne auf die Uhr zu sehen.“"
+    help: [die Versicherung = insurance, der Tischler = carpenter, der Scherz = joke, der Betrieb = company, schaffen = to manage, dafür = in return]
+    questions:
+      - {q: "Why was it hard to find a company?", of: ["Many bosses thought he was too old", "He had bad marks", "There were no companies nearby"]}
+      - {q: "How did his wife help?", of: ["She worked more", "She studied with him", "She found the company"]}
+      - {q: "How does he feel about his work today?", of: ["He enjoys it, although he earns less", "He wants his old job back", "He works only for the money"]}
+  writing:
+    task: Write about a goal you have, in about 80 words. Say what you want to achieve, what you are doing to get there and what is difficult.
+    check: ["Did you use um … zu for the same subject, and damit for different subjects?", "Is zu in the middle of separable verbs?", "Did you leave out zu after können, müssen and wollen?"]
+    model: "Mein Ziel ist es, im nächsten Jahr einen Halbmarathon zu laufen. Um das zu schaffen, trainiere ich dreimal pro Woche. Am Anfang war es sehr schwer, bei Regen aus dem Haus zu gehen. Deshalb laufe ich jetzt mit einer Freundin, damit wir beide nicht aufgeben. Außerdem versuche ich, gesünder zu essen, ohne auf alles zu verzichten. Ich habe schon viel Fortschritt gemacht und freue mich darauf, das Ziel zu erreichen."
+
+- title: Opinions and contrasts
+  goal: Give your opinion, agree, disagree and argue both sides.
+  grammar:
+    - heading: Although, nevertheless, therefore
+      text: "Obwohl sends the verb to the end. Trotzdem, deshalb, deswegen and außerdem take the first place in a main sentence, so the verb follows directly."
+      table:
+        - [word, example]
+        - [obwohl, "Er geht spazieren, obwohl es regnet."]
+        - [trotzdem, "Es regnet. Trotzdem geht er spazieren."]
+        - [deshalb, "Es regnet. Deshalb bleibt er zu Hause."]
+      examples:
+        - "Ich bin dagegen, obwohl ich das Problem verstehe. = I am against it, although I understand the problem."
+    - heading: Pairs that belong together
+      text: "These pairs link two ideas of equal weight."
+      table:
+        - [pair, meaning]
+        - [nicht nur … sondern auch, not only … but also]
+        - [sowohl … als auch, both … and]
+        - [entweder … oder, either … or]
+        - [weder … noch, neither … nor]
+        - [zwar … aber, "it is true that …, but"]
+      examples:
+        - "Das ist zwar teuer, aber es hält lange. = It may be expensive, but it lasts a long time."
+        - "Ich mag weder Fisch noch Fleisch. = I like neither fish nor meat."
+  words:
+    nouns: [Vorteil = advantage, Nachteil = disadvantage, "Argument = argument", Diskussion = discussion, Vorschlag = suggestion, Gesellschaft = society, Beispiel = example, Folge = consequence, Unterschied = difference]
+    verbs: ["zustimmen (stimmte zu, hat zugestimmt) = to agree", "ablehnen (lehnte ab, hat abgelehnt) = to reject", "behaupten (behauptete, hat behauptet) = to claim", "überzeugen (überzeugte, hat überzeugt) = to convince", "vorschlagen (schlug vor, hat vorgeschlagen) = to suggest"]
+    other: [dagegen = against it, dafür = for it, außerdem = besides, einerseits = on the one hand, andererseits = on the other hand]
+  exercises:
+    - {choose: "Er ist müde. ___ arbeitet er weiter.", of: [Trotzdem, Obwohl, Deshalb], why: "The second fact is unexpected, and the verb follows directly: trotzdem."}
+    - {choose: "Sie kauft das Kleid, ___ es zu teuer ist.", of: [obwohl, trotzdem, deshalb], why: "The verb is at the end: obwohl."}
+    - {choose: "Ich habe mein Geld verloren. ___ muss ich zu Fuß gehen.", of: [Deshalb, Trotzdem, Weil], why: "The second sentence is the result: deshalb."}
+    - {gap: "Er spricht nicht nur Deutsch, ___ auch Türkisch.", hint: but, a: sondern, why: "The pair is nicht nur … sondern auch."}
+    - {gap: "Wir haben weder Zeit ___ Geld.", hint: nor, a: noch, why: "The pair is weder … noch."}
+    - {gap: "Entweder kommst du mit, ___ du bleibst hier.", hint: or, a: oder, why: "The pair is entweder … oder."}
+    - {order: "Obwohl es kalt war, sind wir schwimmen gegangen.", en: "Although it was cold, we went swimming.", why: "War is last in the first part, and sind follows the comma."}
+    - {order: "Meiner Meinung nach ist das ein guter Vorschlag.", en: "In my opinion, that is a good suggestion.", why: "Meiner Meinung nach takes the first place, so the verb comes next."}
+  reading:
+    title: Handys in der Schule, ja oder nein?
+    text:
+      - "Pro: Birgit Nolte, Lehrerin"
+      - "Ich bin dafür, dass Handys während der Schulzeit in der Tasche bleiben. Seit wir diese Regel haben, sprechen die Kinder in der Pause wieder miteinander. Außerdem können sie sich besser konzentrieren. Natürlich brauchen Schüler digitale Fähigkeiten. Dafür haben wir aber Computer im Unterricht."
+      - "Contra: Samuel Acker, Schülersprecher"
+      - "Ein Verbot löst das Problem nicht. Zwar stimmt es, dass manche zu oft auf das Handy schauen, aber wir müssen lernen, vernünftig damit umzugehen. Wo sollen wir das lernen, wenn nicht in der Schule? Außerdem ist das Handy praktisch: Man kann schnell ein Wort nachschlagen oder die Eltern erreichen. Ich schlage deshalb vor, Handys weder ganz zu verbieten noch überall zu erlauben. Klare Regeln, die Lehrer und Schüler gemeinsam machen, wären besser."
+    help: [während der Schulzeit = during school hours, das Verbot = ban, vernünftig = sensible, mit etwas umgehen = to handle something, nachschlagen = to look up, erlauben = to allow]
+    questions:
+      - {q: "What has changed since the rule, according to Birgit Nolte?", of: ["The children talk to each other again", "The children have no computers", "The breaks are longer"]}
+      - {q: "What does Samuel Acker admit?", of: ["Some people look at their phone too often", "Phones are too expensive", "The teachers are right about everything"]}
+      - {q: "What does he suggest?", of: ["Clear rules made together", "A complete ban", "Phones everywhere without rules"]}
+  writing:
+    task: "Should shops be open on Sundays? Write about 100 words. Give one argument for, one against, and your own opinion."
+    check: ["Did you use einerseits and andererseits, or zwar and aber?", "Is the verb right after trotzdem, deshalb and außerdem?", "Did you state your opinion clearly and give a reason?"]
+    model: "In vielen Ländern sind die Geschäfte am Sonntag geöffnet. Einerseits ist das praktisch, weil viele Menschen in der Woche keine Zeit zum Einkaufen haben. Andererseits müssten dann mehr Leute am Wochenende arbeiten, obwohl sie Familie haben. Meiner Meinung nach sollte der Sonntag ein ruhiger Tag bleiben. Ich kaufe zwar auch manchmal zu spät ein, aber das ist mein eigener Fehler. Außerdem gibt es Bäckereien und Tankstellen, die geöffnet sind. Deshalb bin ich dagegen, alle Geschäfte am Sonntag zu öffnen."
+
+- title: Applying for a job
+  goal: Apply for a job and write formal letters.
+  grammar:
+    - heading: The genitive
+      text: "The genitive shows what something belongs to. Masculine and neuter nouns add -s or -es. In conversation, many people use von and the dative instead."
+      table:
+        - ["", masculine, feminine, neuter, plural]
+        - [the, des Chefs, der Firma, des Büros, der Kunden]
+        - [a, eines Chefs, einer Firma, eines Büros, von Kunden]
+      examples:
+        - "Der Name der Firma ist neu. = The name of the company is new."
+        - "Am Ende des Jahres höre ich auf. = I’m stopping at the end of the year."
+    - heading: Prepositions with the genitive, and nouns with -n
+      text: "Wegen (because of), während (during), trotz (despite) and statt (instead of) take the genitive. Some masculine nouns, such as Kollege, Kunde, Herr and Student, add -n or -en in every case except the nominative singular."
+      examples:
+        - "Während der Arbeit telefoniere ich nicht. = I don’t make private calls during work."
+        - "Trotz des Regens kamen alle. = Everyone came despite the rain."
+        - "Ich schreibe Herrn Vogt. = I am writing to Mr Vogt."
+  words:
+    nouns: [Bewerbung = application, "Stelle = job, position", Lebenslauf = CV, Firma = company, "Kunde [m] = customer (male)", Vertrag = contract, "Gehalt [n] = salary", Vorstellungsgespräch = job interview, Kenntnis = knowledge, Aufgabe = task]
+    verbs: ["sich bewerben (bewarb sich, hat sich beworben) = to apply", "kündigen (kündigte, hat gekündigt) = to resign, to give notice", "verdienen (verdiente, hat verdient) = to earn", "einstellen (stellte ein, hat eingestellt) = to employ", "leiten (leitete, hat geleitet) = to manage"]
+    other: ["selbstständig = independent, self-employed", arbeitslos = unemployed, während = during, wegen = because of]
+  exercises:
+    - {gap: "Das ist das Büro ___ Chefs.", hint: of the, a: des, why: "Chef is masculine: genitive des, and the noun adds -s."}
+    - {choose: "Die Adresse ___ Firma steht im Brief.", of: [der, des, die], why: "Firma is feminine: genitive der."}
+    - {choose: "Trotz ___ Wetters war die Reise schön.", of: [des schlechten, dem schlechtem, das schlechte], why: "Trotz takes the genitive: des schlechten Wetters."}
+    - {gap: "Ich habe mit dem ___ gesprochen.", hint: Kollege, a: Kollegen, why: "Kollege adds -n in every case except the nominative singular."}
+    - {choose: "___ der Pause trinken wir Kaffee. (during the break)", of: [Während, Wegen, Trotz], why: "Während means during."}
+    - {choose: "How do you begin a formal letter when you do not know the name?", of: ["Sehr geehrte Damen und Herren,", "Hallo zusammen,", "Liebe Firma,"], why: "This is the standard formal greeting."}
+    - {order: "Ich bewerbe mich um die Stelle als Verkäufer.", en: "I am applying for the position of salesman.", why: "Sich bewerben um takes the accusative."}
+    - {order: "Wegen eines Unfalls hatte der Zug Verspätung.", en: "The train was delayed because of an accident.", why: "Wegen takes the genitive, and the verb is in second place."}
+  reading:
+    title: Eine Bewerbung
+    text:
+      - "Sehr geehrter Herr Vogt,"
+      - "auf der Internetseite Ihrer Firma habe ich gelesen, dass Sie zum 1. September eine Mitarbeiterin für den Kundendienst suchen. Hiermit bewerbe ich mich um diese Stelle."
+      - "Nach meiner Ausbildung habe ich vier Jahre im Büro eines kleinen Reiseveranstalters gearbeitet. Während dieser Zeit habe ich nicht nur Kunden beraten, sondern auch die Arbeit von zwei Kolleginnen organisiert. Wegen eines Umzugs meiner Familie musste ich die Stelle leider aufgeben."
+      - "Ich arbeite gern selbstständig und bleibe auch bei schwierigen Gesprächen ruhig. Neben Deutsch spreche ich Englisch und Italienisch. Ab August könnte ich bei Ihnen anfangen."
+      - "Über eine Einladung zu einem persönlichen Gespräch würde ich mich sehr freuen."
+      - "Mit freundlichen Grüßen, Giulia Marino"
+    help: [der Kundendienst = customer service, hiermit = with this letter, der Reiseveranstalter = tour operator, beraten = to advise, ab August = from August]
+    questions:
+      - {q: "Why did Giulia leave her last job?", of: ["Her family moved", "She was unhappy", "The company closed"]}
+      - {q: "What did she do besides advising customers?", of: ["She organised the work of two colleagues", "She wrote the website", "She managed the whole company"]}
+      - {q: "When could she start?", of: ["From August", "Only in September", "Immediately"]}
+  writing:
+    task: Write a short application of about 100 words for a job you would like. Say where you saw the advert, describe your experience, and ask for an interview.
+    check: ["Did you use a formal greeting and Mit freundlichen Grüßen?", "Are Sie, Ihnen and Ihre written with a capital letter?", "Did you use the genitive at least twice?"]
+    model: "Sehr geehrte Damen und Herren, in der Zeitung habe ich gelesen, dass Sie einen Techniker suchen. Hiermit bewerbe ich mich um diese Stelle. Während meines Studiums habe ich in der Werkstatt eines großen Betriebs gearbeitet. Dort habe ich Maschinen repariert und Kunden beraten. Wegen dieser Erfahrung kann ich Probleme schnell erkennen und lösen. Ich bin zuverlässig und arbeite gern im Team. Über eine Einladung zu einem Gespräch würde ich mich sehr freuen. Mit freundlichen Grüßen, Lukas Winter"
+
+- title: Before and after
+  goal: Put events in order, and use verbs with fixed prepositions.
+  grammar:
+    - heading: What had happened first
+      text: "The past perfect (Plusquamperfekt) shows that one past event came before another. Use hatte or war with the participle. After nachdem (after), it is almost always needed when the story is in the past. After bevor (before), it is not."
+      examples:
+        - "Nachdem wir gegessen hatten, gingen wir spazieren. = After we had eaten, we went for a walk."
+        - "Bevor ich schlafen gehe, lese ich. = Before I go to sleep, I read."
+        - "Der Zug war schon abgefahren. = The train had already left."
+    - heading: Verbs with fixed prepositions
+      text: "Learn these verbs together with their preposition and its case. For things, use wo(r)- in questions and da(r)- in answers. For people, use the preposition and a pronoun."
+      table:
+        - [verb, example]
+        - [warten auf + acc., "Worauf wartest du? Auf den Bus."]
+        - [denken an + acc., "Ich denke oft daran."]
+        - [sich freuen auf + acc., "Wir freuen uns darauf."]
+        - [sich interessieren für + acc., "Wofür interessierst du dich?"]
+        - [Angst haben vor + dat., "Sie hat Angst vor ihm."]
+        - [träumen von + dat., "Er träumt davon."]
+      examples:
+        - "Auf wen wartest du? Auf sie. = Who are you waiting for? For her."
+  words:
+    nouns: [Gesetz = law, Wahl = election, "Politik [no plural] = politics", Veränderung = change, Zeitung = newspaper, Krieg = war, "Frieden [no plural] = peace", Bürger = citizen (male), Grenze = border, Jahrhundert = century]
+    verbs: ["sich erinnern an (erinnerte sich, hat sich erinnert) = to remember", "sich interessieren für (interessierte sich, hat sich interessiert) = to be interested in", "träumen von (träumte, hat geträumt) = to dream of", "teilnehmen an (nahm teil, hat teilgenommen) = to take part in", "entstehen (entstand, ist entstanden) = to come into being"]
+    other: [nachdem = after, bevor = before, bereits = already, allmählich = gradually]
+  exercises:
+    - {gap: "Nachdem er gekocht ___, rief er die Kinder.", hint: haben, a: hatte, why: "The cooking came first: past perfect with hatte."}
+    - {gap: "Als wir ankamen, ___ der Film schon angefangen.", hint: haben, a: hatte, why: "The film started before you arrived: hatte angefangen."}
+    - {choose: "Nachdem sie nach Hause gekommen ___, ging sie ins Bett.", of: [war, hatte, ist], why: "Kommen uses sein, so the past perfect needs war."}
+    - {choose: "___ du gehst, mach bitte das Licht aus.", of: [Bevor, Nachdem, Seit], why: "The light goes off first, so it is bevor."}
+    - {choose: "___ freust du dich? Auf den Sommer.", of: [Worauf, Wovon, Auf wen], why: "Sich freuen auf, and the summer is a thing: worauf."}
+    - {gap: "Interessierst du dich für Politik? Ja, ich interessiere mich ___.", hint: in it, a: dafür, why: "Sich interessieren für, and it refers to a thing: dafür."}
+    - {order: "Nachdem ich gegessen hatte, las ich die Zeitung.", en: "After I had eaten, I read the newspaper.", why: "Hatte is last in the first part, and las follows the comma."}
+    - {order: "Ich erinnere mich gern an meine Schulzeit.", en: "I like to remember my school days.", why: "Sich erinnern an takes the accusative."}
+  reading:
+    title: Das Dorf, das umziehen musste
+    text:
+      - "Wer heute durch Neu-Lindau geht, sieht breite Straßen und moderne Häuser. Nichts erinnert daran, dass der Ort erst vor vierzig Jahren entstanden ist."
+      - "Das alte Lindau lag drei Kilometer weiter westlich, bis man dort Braunkohle fand. Nachdem die Regierung den Abbau erlaubt hatte, mussten alle 600 Bewohner ihre Häuser verlassen. Manche hatten schon ihr ganzes Leben dort verbracht."
+      - "„Bevor die Bagger kamen, haben wir ein letztes Fest gefeiert“, erinnert sich Gerda Thoma, 82. „Wir haben gelacht und geweint. Mein Mann träumte noch jahrelang von unserem Garten.“"
+      - "Die Kirche wurde abgebaut und am neuen Ort wieder aufgebaut, doch vieles ging verloren. Heute ist dort, wo das alte Dorf stand, ein See. Im Sommer schwimmen Touristen über den Straßen, auf denen Gerda als Kind gespielt hat. „Ich gehe selten hin“, sagt sie. „Aber ich freue mich, dass die jungen Leute dort Spaß haben.“"
+      - "Dieses Dorf ist erfunden. Ähnliche Geschichten gibt es in Deutschland aber wirklich."
+    help: [die Braunkohle = brown coal, die Regierung = government, der Abbau = mining, der Bewohner = resident, der Bagger = excavator, wieder aufbauen = to rebuild, erfunden = invented]
+    questions:
+      - {q: "Why did the people have to leave?", of: ["Coal was found under the village", "There was a flood", "The church had burnt down"]}
+      - {q: "What happened before the excavators came?", of: ["The people held one last party", "The people moved the lake", "The people sold the church"]}
+      - {q: "How does Gerda feel about the lake?", of: ["She rarely goes, but is glad that others enjoy it", "She swims there every day", "She wants it closed"]}
+  writing:
+    task: Write about 100 words on a change in your town, your country or your own life. Say what things were like before, what happened, and what is different now.
+    check: ["Did you use hatte or war with a participle for the earlier event?", "Did you use nachdem and bevor with the verb at the end?", "Did you use at least one verb with a fixed preposition?"]
+    model: "Bevor die neue Straßenbahn kam, war unser Viertel sehr laut. Jeden Morgen standen Hunderte Autos im Stau. Viele Bewohner hatten Angst vor den Bauarbeiten und protestierten. Nachdem man drei Jahre lang gebaut hatte, fuhr endlich die erste Bahn. Allmählich hat sich alles verändert. Es gibt jetzt weniger Verkehr, neue Bäume und kleine Cafés. Ich erinnere mich noch gut an den Lärm von früher. Heute sitze ich oft draußen und freue mich über die Ruhe. Nur die Mieten sind leider gestiegen."

@@ -1,16 +1,20 @@
 import { useState } from 'react'
-import type { LessonPack } from '../content'
-import { FILTERS, findWords, groupByTopic, pluralText, type Filter } from '../words'
+import type { Module } from '../content'
+import { FILTERS, findWords, type Filter } from '../words'
+import { WordTable } from './ModuleScreen'
 
-export function Words({ pack }: { pack: LessonPack }) {
+export function Words({ modules }: { modules: Module[] }) {
   const [search, setSearch] = useState('')
   const [filter, setFilter] = useState<Filter>('All')
-  const found = findWords(pack.words, search, filter)
+  const groups = modules
+    .map((module) => ({ module, words: findWords(module.words, search, filter) }))
+    .filter((group) => group.words.length > 0)
+  const count = groups.reduce((sum, group) => sum + group.words.length, 0)
 
   return (
     <>
-      <h1>{pack.level} words</h1>
-      <label className="search">
+      <h1>Words</h1>
+      <label>
         Search in German or English
         <input
           type="search"
@@ -21,32 +25,21 @@ export function Words({ pack }: { pack: LessonPack }) {
           spellCheck={false}
         />
       </label>
-      <div className="filters" role="group" aria-label="Show">
+      <div className="choices" role="group" aria-label="Show">
         {FILTERS.map((name) => (
           <button key={name} aria-pressed={filter === name} onClick={() => setFilter(name)}>
             {name}
           </button>
         ))}
       </div>
-      <p className="count" role="status">
-        {found.length === 1 ? '1 word' : `${found.length} words`}
-      </p>
-      {found.length === 0 && <p>No match. Try a shorter search, or choose All.</p>}
-      {groupByTopic(found).map(([topic, words]) => (
-        <section key={topic}>
-          <h2>{topic}</h2>
-          <ul className="words">
-            {words.map((word) => (
-              <li key={word.id}>
-                <span className="german" lang="de">
-                  {word.article && <span className={word.article}>{word.article} </span>}
-                  {word.lemma}
-                </span>
-                <span className="meaning">{word.meaning}</span>
-                {pluralText(word) && <span className="plural">{pluralText(word)}</span>}
-              </li>
-            ))}
-          </ul>
+      <p role="status">{count === 1 ? '1 word' : `${count} words`}</p>
+      {count === 0 && <p>No match. Try a shorter search, or choose All.</p>}
+      {groups.map(({ module, words }) => (
+        <section key={module.id}>
+          <h2>
+            {module.level}: {module.title}
+          </h2>
+          <WordTable words={words} />
         </section>
       ))}
     </>
